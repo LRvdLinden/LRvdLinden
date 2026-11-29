@@ -44,7 +44,7 @@
             "size": "2,2 MB",
             "languages": "NL",
             "nlOnly": true,
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1
         },
         {
@@ -228,9 +228,15 @@
             "nlOnly": true,
             "added": "2026-11-08",
             "size": "23,4 MB",
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 2,
-            "featured": true
+            "featured": true,
+            "chart": {
+                "nl": {
+                    "rank": 141,
+                    "genre": "Nieuws"
+                }
+            }
         },
         {
             "id": "nl-lrvdlinden-pasr",
@@ -254,6 +260,17 @@
                 "appstore": "https://apps.apple.com/nl/app/pasr-klantenkaarten/id6829229123"
             },
             "history": [
+                {
+                    "version": "1.0.5",
+                    "date": "2026-11-28",
+                    "notes": {
+                        "en": "Pasr is a free wallet app for loyalty cards, gift cards and vouchers for Dutch stores. No ads, no in-app purchases, no tracking. The app is in Dutch.\n\nHow to test:\n1. Open the app and go through the welcome screens. An account is optional; tap \"Ga verder zonder account\" to continue without one.\n2. Tap + > \"Kaart toevoegen\", choose a store (for example \"Albert Heijn\"), enter a number (for example 2620123456782) and save. Or tap \"Scan je kaart\" to scan any barcode.\n3. Tap a card: it comes forward and shows the barcode at full screen brightness. \"Voeg toe aan Apple Wallet\" creates a signed Wallet pass via our server; nothing is stored there.\n4. Import: + > \"Importeren uit andere app\" > choose a screen recording (or screenshots) that shows barcodes. Everything is read on the device.\n5. Filter: the filter button next to + filters by card type (loyalty, gift cards, favourites, shared).\n6. Temporary sharing: tap a card > share > \"Tijdelijk\", choose a period and share. The receiver adds the card in Pasr; after the end date the code is hidden and the link stops working. Settings > \"Tijdelijk gedeeld\" lets you extend, shorten, expire or stop it.\n7. Shared Pasr (needs the demo account): Settings > \"Gedeelde Pasr\" > create a group and invite an email address. Members see the group's cards; when adding or editing a card, \"Bewaren in\" chooses private or the group.\n8. Request a store (needs the demo account): + > \"Kaart toevoegen\" > \"Mis je een winkel?\" at the bottom. Added stores appear in the list without an app update, and the requester gets a push notification.\n\n9. Tickets and business cards (demo account): open https://pasr.nl/add/e/7e5a1c2d-4b6f-4c1a-9d3e-0a1b2c3d4e01, register; the ticket appears in the stack in Wallet style, swipe between tickets of one event. https://pasr.nl/add/m/7e5a1c2d-4b6f-4c1a-9d3e-0a1b2c3d4e02 adds a business loyalty card with barcode, discount and savings. Any pasr.nl/add/... link opens a confirmation sheet first.\nDemo account (sign-in fields in App Store Connect): already contains three cards and a shared Pasr \"Gezin\" with two cards, so Shared Pasr can be checked right away. Sign in via Settings > Account > \"Inloggen of account maken\".\n\nPermissions:\n- Camera: scanning barcodes (asked when scanning).\n- Photos: only the photos or screen recording the user picks for import or a logo.\n- Location (When In Use): only when the user turns on \"Kaart tonen bij de winkel\", sorts by \"Dichtstbij eerst\", taps \"Ik sta hier\" or picks Wallet branches. Used to find nearby branches in Apple Maps and to set local location notifications (UNLocationNotificationTrigger).\n- Location (Always, optional): Settings > Meldingen > \"Ook als Pasr dicht is\". With it, significant-location-change monitoring wakes Pasr after the user has moved about a kilometre, so it can replace the 20 monitored stores with the ones around the new position (iOS allows 20 per app). No continuous tracking, no background location mode. The location never leaves the device.\n- Notifications: local reminders; push only for \"your requested store was added\", (opt-in) \"new stores\", and for added tickets/business cards (reminder, change, waiting list, new discount).\n- Face ID: optional lock for the app or single cards.\n\nScreenshot protection: codes of temporarily shared cards (and, if the user enables it, all codes) appear blank in screenshots and screen recordings, so a shared card really stops working after its end date.\n\nThe app also runs as an iPad app on Mac and Apple Vision Pro; camera scanning is hidden there.\nA review prompt is shown at most once a week after the first hours of use. Settings contains a card \"Meer apps van de ontwikkelaar\" linking to the developer's website.\nStore logos are shown only to help users recognise their own cards. Pasr is not affiliated with these stores.",
+                        "nl": "Pasr is een gratis wallet-app voor loyaliteitskaarten, cadeaukaarten en waardebonnen voor Nederlandse winkels. Geen advertenties, geen in-app-aankopen, geen tracking. De app is in het Nederlands.\n\nZo test je het:\n1. Open de app en loop door de welkomstschermen. Een account is optioneel; tik op \"Ga verder zonder account\" om zonder account door te gaan.\n2. Tik op + > \"Kaart toevoegen\", kies een winkel (bijvoorbeeld \"Albert Heijn\"), voer een nummer in (bijvoorbeeld 2620123456782) en sla op. Of tik op \"Scan je kaart\" om een willekeurige barcode te scannen.\n3. Tik op een kaart: die komt naar voren en toont de barcode op volle schermhelderheid. \"Voeg toe aan Apple Wallet\" maakt via onze server een ondertekende Wallet-pas; daar wordt niets opgeslagen.\n4. Importeren: + > \"Importeren uit andere app\" > kies een schermopname (of screenshots) met barcodes. Alles wordt op het apparaat gelezen.\n5. Filter: de filterknop naast + filtert op kaarttype (loyaliteit, cadeaukaarten, favorieten, gedeeld).\n6. Tijdelijk delen: tik op een kaart > delen > \"Tijdelijk\", kies een periode en deel. De ontvanger voegt de kaart toe in Pasr; na de einddatum wordt de code verborgen en stopt de link met werken. Instellingen > \"Tijdelijk gedeeld\" laat je verlengen, verkorten, laten verlopen of stoppen.\n7. Gedeelde Pasr (vereist het demo-account): Instellingen > \"Gedeelde Pasr\" > maak een groep aan en nodig een e-mailadres uit. Leden zien de kaarten van de groep; bij het toevoegen of bewerken van een kaart kies je met \"Bewaren in\" privé of de groep.\n8. Een winkel aanvragen (vereist het demo-account): + > \"Kaart toevoegen\" > \"Mis je een winkel?\" onderaan. Toegevoegde winkels verschijnen in de lijst zonder app-update, en de aanvrager krijgt een pushmelding.\n\n9. Tickets en zakelijke kaarten (demo-account): open https://pasr.nl/add/e/7e5a1c2d-4b6f-4c1a-9d3e-0a1b2c3d4e01 en registreer; het ticket verschijnt in de stapel in Wallet-stijl, veeg tussen tickets van één evenement. https://pasr.nl/add/m/7e5a1c2d-4b6f-4c1a-9d3e-0a1b2c3d4e02 voegt een zakelijke loyaliteitskaart toe met barcode, korting en besparing. Elke pasr.nl/add/...-link opent eerst een bevestigingsvenster.\nDemo-account (inloggegevens in App Store Connect): bevat al drie kaarten en een gedeelde Pasr \"Gezin\" met twee kaarten, zodat Gedeelde Pasr meteen gecontroleerd kan worden. Log in via Instellingen > Account > \"Inloggen of account maken\".\n\nToestemmingen:\n- Camera: barcodes scannen (wordt gevraagd bij het scannen).\n- Foto's: alleen de foto's of schermopname die de gebruiker kiest voor import of een logo.\n- Locatie (Tijdens gebruik): alleen wanneer de gebruiker \"Kaart tonen bij de winkel\" aanzet, sorteert op \"Dichtstbij eerst\", tikt op \"Ik sta hier\" of Wallet-filialen kiest. Gebruikt om nabije filialen in Apple Kaarten te vinden en om locatiemeldingen in te stellen (UNLocationNotificationTrigger).\n- Locatie (Altijd, optioneel): Instellingen > Meldingen > \"Ook als Pasr dicht is\". Daarmee wekt monitoring van significante locatiewijzigingen Pasr op nadat de gebruiker ongeveer een kilometer is verplaatst, zodat de 20 gemonitorde winkels kunnen worden vervangen door die rond de nieuwe positie (iOS staat 20 per app toe). Geen continue tracking, geen achtergrondlocatiemodus. De locatie verlaat nooit het apparaat.\n- Meldingen: lokale herinneringen; push alleen voor \"je aangevraagde winkel is toegevoegd\", (opt-in) \"nieuwe winkels\", en voor toegevoegde tickets/zakelijke kaarten (herinnering, wijziging, wachtlijst, nieuwe korting).\n- Face ID: optionele vergrendeling voor de app of afzonderlijke kaarten.\n\nSchermafbeeldingsbeveiliging: codes van tijdelijk gedeelde kaarten (en, als de gebruiker dat aanzet, alle codes) verschijnen leeg in screenshots en schermopnames, zodat een gedeelde kaart na de einddatum echt niet meer werkt.\n\nDe app draait ook als iPad-app op Mac en Apple Vision Pro; cameroscannen is daar verborgen.\nEen beoordelingsverzoek wordt na de eerste uren gebruik hooguit één keer per week getoond. Instellingen bevat een kaart \"Meer apps van de ontwikkelaar\" met een link naar de website van de ontwikkelaar.\nWinkellogo's worden alleen getoond om gebruikers hun eigen kaarten te laten herkennen. Pasr is niet verbonden met deze winkels."
+                    },
+                    "_src": {
+                        "en": "Pasr is a free wallet app for loyalty cards, gift cards and vouchers for Dutch stores. No ads, no in-app purchases, no tracking. The app is in Dutch.\n\nHow to test:\n1. Open the app and go through the welcome screens. An account is optional; tap \"Ga verder zonder account\" to continue without one.\n2. Tap + > \"Kaart toevoegen\", choose a store (for example \"Albert Heijn\"), enter a number (for example 2620123456782) and save. Or tap \"Scan je kaart\" to scan any barcode.\n3. Tap a card: it comes forward and shows the barcode at full screen brightness. \"Voeg toe aan Apple Wallet\" creates a signed Wallet pass via our server; nothing is stored there.\n4. Import: + > \"Importeren uit andere app\" > choose a screen recording (or screenshots) that shows barcodes. Everything is read on the device.\n5. Filter: the filter button next to + filters by card type (loyalty, gift cards, favourites, shared).\n6. Temporary sharing: tap a card > share > \"Tijdelijk\", choose a period and share. The receiver adds the card in Pasr; after the end date the code is hidden and the link stops working. Settings > \"Tijdelijk gedeeld\" lets you extend, shorten, expire or stop it.\n7. Shared Pasr (needs the demo account): Settings > \"Gedeelde Pasr\" > create a group and invite an email address. Members see the group's cards; when adding or editing a card, \"Bewaren in\" chooses private or the group.\n8. Request a store (needs the demo account): + > \"Kaart toevoegen\" > \"Mis je een winkel?\" at the bottom. Added stores appear in the list without an app update, and the requester gets a push notification.\n\n9. Tickets and business cards (demo account): open https://pasr.nl/add/e/7e5a1c2d-4b6f-4c1a-9d3e-0a1b2c3d4e01, register; the ticket appears in the stack in Wallet style, swipe between tickets of one event. https://pasr.nl/add/m/7e5a1c2d-4b6f-4c1a-9d3e-0a1b2c3d4e02 adds a business loyalty card with barcode, discount and savings. Any pasr.nl/add/... link opens a confirmation sheet first.\nDemo account (sign-in fields in App Store Connect): already contains three cards and a shared Pasr \"Gezin\" with two cards, so Shared Pasr can be checked right away. Sign in via Settings > Account > \"Inloggen of account maken\".\n\nPermissions:\n- Camera: scanning barcodes (asked when scanning).\n- Photos: only the photos or screen recording the user picks for import or a logo.\n- Location (When In Use): only when the user turns on \"Kaart tonen bij de winkel\", sorts by \"Dichtstbij eerst\", taps \"Ik sta hier\" or picks Wallet branches. Used to find nearby branches in Apple Maps and to set local location notifications (UNLocationNotificationTrigger).\n- Location (Always, optional): Settings > Meldingen > \"Ook als Pasr dicht is\". With it, significant-location-change monitoring wakes Pasr after the user has moved about a kilometre, so it can replace the 20 monitored stores with the ones around the new position (iOS allows 20 per app). No continuous tracking, no background location mode. The location never leaves the device.\n- Notifications: local reminders; push only for \"your requested store was added\", (opt-in) \"new stores\", and for added tickets/business cards (reminder, change, waiting list, new discount).\n- Face ID: optional lock for the app or single cards.\n\nScreenshot protection: codes of temporarily shared cards (and, if the user enables it, all codes) appear blank in screenshots and screen recordings, so a shared card really stops working after its end date.\n\nThe app also runs as an iPad app on Mac and Apple Vision Pro; camera scanning is hidden there.\nA review prompt is shown at most once a week after the first hours of use. Settings contains a card \"Meer apps van de ontwikkelaar\" linking to the developer's website.\nStore logos are shown only to help users recognise their own cards. Pasr is not affiliated with these stores."
+                    }
+                },
                 {
                     "version": "1.0.4",
                     "date": "2026-11-25",
@@ -312,10 +329,10 @@
                 "nl": "Al je pasjes in één app",
                 "en": "All your cards in one app"
             },
-            "size": "16,0 MB",
+            "size": "18,3 MB",
             "nlOnly": true,
             "added": "2026-11-02",
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 3,
             "featured": true
         },
@@ -342,6 +359,17 @@
                 "appstore": "https://apps.apple.com/us/app/weekdot/id6826670273"
             },
             "history": [
+                {
+                    "version": "1.0.6",
+                    "date": "2026-11-28",
+                    "notes": {
+                        "en": "What's New in This Version\n\nNew:\n• iPhone Duo: Weekdot adapts as you fold and unfold it. On the large display, Month & List shows the month next to the list.\n• Weather: Apple Weather attribution with the official mark and legal link in Settings › Weather.\n• Fixed: editing a repeating event could make it show up twice, every day.\n\nWe're continuously improving Weekdot to make managing your calendar easier and more enjoyable.",
+                        "nl": "Wat is er nieuw in deze versie\n\nNieuw:\n• iPhone Duo: Weekdot past zich aan wanneer je hem vouwt en ontvouwt. Op het grote scherm toont Maand & Lijst de maand naast de lijst.\n• Weer: Apple Weer-vermelding met het officiële logo en de juridische link in Instellingen › Weer.\n• Opgelost: het bewerken van een terugkerende afspraak kon ervoor zorgen dat die elke dag dubbel verscheen.\n\nWe verbeteren Weekdot voortdurend om het beheren van je agenda makkelijker en prettiger te maken."
+                    },
+                    "_src": {
+                        "en": "What's New in This Version\n\nNew:\n• iPhone Duo: Weekdot adapts as you fold and unfold it. On the large display, Month & List shows the month next to the list.\n• Weather: Apple Weather attribution with the official mark and legal link in Settings › Weather.\n• Fixed: editing a repeating event could make it show up twice, every day.\n\nWe're continuously improving Weekdot to make managing your calendar easier and more enjoyable."
+                    }
+                },
                 {
                     "version": "1.0.5",
                     "date": "2026-11-20",
@@ -457,9 +485,9 @@
                 "nl": "Live tv, films en series uit je eigen IPTV-abonnement of mediaserver. Ondersteunt Xtream Codes, M3U, MAC Portal, Plex, Jellyfin, Emby, Stremio, NAS via SMB en XMLTV. Met tv-gids, profielen, Multiview tot vier streams en synchronisatie tussen je apparaten.",
                 "en": "Live TV, movies and series from your own IPTV subscription or media server. Supports Xtream Codes, M3U, MAC Portal, Plex, Jellyfin, Emby, Stremio, NAS over SMB and XMLTV. With a TV guide, profiles, Multiview for up to four streams and sync across your devices."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 5,
-            "size": "120,2 MB",
+            "size": "120,4 MB",
             "languages": "NL + 10",
             "links": {
                 "appstore": "https://apps.apple.com/nl/app/bingr/id6821401598",
@@ -467,6 +495,17 @@
                 "testflight": "https://testflight.apple.com/join/JW915fdA"
             },
             "history": [
+                {
+                    "version": "1.1.2",
+                    "date": "2026-11-28",
+                    "notes": {
+                        "en": "We're working hard to improve the app so you can focus on what really matters: what you want to watch, when you want to watch it, and how you want to enjoy it.\nWe know there's a lot to choose from. In this version, we've made several improvements to the gallery, making it even easier to discover and find the content you love to watch.\n\nChanges:\n• Downloads now work with providers that allow only one connection: downloads wait in a queue and run one at a time.\n• New PIN screen with your round profile photo, four separate boxes and a \"Forgot PIN?\" link.\n• Apple TV: the long list of audio and subtitle tracks now scrolls and can be selected with the Siri Remote. Tracks with the same name are numbered.\n• Player: the buttons now sit below the progress bar, with text next to the icon on iPhone and iPad.\n• Mark intro: the buttons are no longer red.\n• Movie or series page on the phone: Download is a wide dark-grey button below Play.",
+                        "nl": "We werken hard aan de app zodat je je kunt richten op wat echt telt: wat je wilt kijken, wanneer je wilt kijken en hoe je ervan wilt genieten.\nWe weten dat er veel te kiezen is. In deze versie hebben we de galerij op verschillende punten verbeterd, zodat je nog makkelijker de content ontdekt en vindt waar je van houdt om naar te kijken.\n\nWijzigingen:\n• Downloads werken nu ook met providers die maar één verbinding toestaan: downloads wachten in een wachtrij en lopen één voor één.\n• Nieuw pincodescherm met je ronde profielfoto, vier afzonderlijke vakjes en een link \"PIN vergeten?\".\n• Apple TV: de lange lijst met audio- en ondertiteltracks scrolt nu en kan met de Siri Remote worden geselecteerd. Tracks met dezelfde naam worden genummerd.\n• Speler: de knoppen staan nu onder de voortgangsbalk, met tekst naast het pictogram op iPhone en iPad.\n• Intro markeren: de knoppen zijn niet meer rood.\n• Film- of seriepagina op de telefoon: Download is een brede donkergrijze knop onder Afspelen."
+                    },
+                    "_src": {
+                        "en": "We're working hard to improve the app so you can focus on what really matters: what you want to watch, when you want to watch it, and how you want to enjoy it.\nWe know there's a lot to choose from. In this version, we've made several improvements to the gallery, making it even easier to discover and find the content you love to watch.\n\nChanges:\n• Downloads now work with providers that allow only one connection: downloads wait in a queue and run one at a time.\n• New PIN screen with your round profile photo, four separate boxes and a \"Forgot PIN?\" link.\n• Apple TV: the long list of audio and subtitle tracks now scrolls and can be selected with the Siri Remote. Tracks with the same name are numbered.\n• Player: the buttons now sit below the progress bar, with text next to the icon on iPhone and iPad.\n• Mark intro: the buttons are no longer red.\n• Movie or series page on the phone: Download is a wide dark-grey button below Play."
+                    }
+                },
                 {
                     "version": "1.1.1",
                     "date": "2026-11-24",
@@ -623,7 +662,7 @@
                     }
                 }
             ],
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 2,
             "promo": {
                 "image": {
@@ -726,8 +765,8 @@
             "reviews": 0,
             "promo": {
                 "image": {
-                    "nl": "img/promo-devtools-nl.webp",
-                    "en": "img/promo-devtools-en.webp"
+                    "nl": "app-content/devtools/promo-nl.webp",
+                    "en": "app-content/devtools/promo-en.webp"
                 },
                 "show": true
             },
@@ -803,7 +842,7 @@
                 "nl": "Evenementen en activiteiten in Park Zuidbroek: kinderevents, festivals, thema-avonden en kerstmarkten in Apeldoorn.",
                 "en": "Events and activities in Park Zuidbroek: kids' events, festivals, theme nights and Christmas markets in Apeldoorn."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "size": "23,1 MB",
             "languages": "EN",
@@ -849,7 +888,7 @@
                 "nl": "Doorzoek wereldwijd onderzeese kabels met gedetailleerde netwerk- en providerprofielen.",
                 "en": "Browse submarine cables worldwide with detailed network and provider profiles."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 15,
             "size": "15,3 MB",
             "languages": "EN",
@@ -1422,7 +1461,7 @@
                 "nl": "Leer schaken op een eenvoudige manier. Met dark mode en verschillende bordthema's.",
                 "en": "Learn chess the easy way. With dark mode and several board themes."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 3,
             "size": "1,7 MB",
             "languages": "NL + 3",
@@ -1518,7 +1557,7 @@
             "added": "2026-11-13",
             "size": "2,9 MB",
             "languages": "NL + 1",
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1
         },
         {
@@ -1567,7 +1606,13 @@
                 }
             },
             "size": "7,1 MB",
-            "languages": "NL"
+            "languages": "NL",
+            "chart": {
+                "nl": {
+                    "rank": 1,
+                    "genre": "Nieuws"
+                }
+            }
         },
         {
             "id": "app-lrvdlinden-pasr-zakelijk",
@@ -1631,7 +1676,7 @@
                     "nl": "app-content/pasr-zakelijk/promo-nl.webp"
                 }
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1
         },
         {
@@ -2836,7 +2881,7 @@
             "links": {
                 "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.lifeliner/"
             },
-            "rating": 5,
+            "rating": 5.0,
             "history": [
                 {
                     "version": "6.1.3",
@@ -3139,7 +3184,7 @@
             "links": {
                 "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.knmi-weerwaarschuwing/"
             },
-            "rating": 5,
+            "rating": 5.0,
             "history": [
                 {
                     "version": "4.3.5",
