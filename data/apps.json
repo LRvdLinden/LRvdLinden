@@ -233,7 +233,7 @@
             "featured": true,
             "chart": {
                 "nl": {
-                    "rank": 166,
+                    "rank": 185,
                     "genre": "Nieuws"
                 }
             }
@@ -740,6 +740,17 @@
             },
             "history": [
                 {
+                    "version": "1.0.3",
+                    "date": "2026-11-29",
+                    "notes": {
+                        "en": "We're constantly working to make our app even better! With every update, we focus on improving speed, stability, and usability. We fix bugs, optimize performance, and regularly introduce enhancements to deliver an even better experience.",
+                        "nl": "We blijven ons best doen om onze app nog beter te maken! Met elke update richten we ons op het verbeteren van de snelheid, stabiliteit en gebruiksvriendelijkheid. We lossen bugs op, optimaliseren de prestaties en voegen regelmatig verbeteringen toe, zodat je een nog betere ervaring krijgt."
+                    },
+                    "_src": {
+                        "en": "We're constantly working to make our app even better! With every update, we focus on improving speed, stability, and usability. We fix bugs, optimize performance, and regularly introduce enhancements to deliver an even better experience."
+                    }
+                },
+                {
                     "version": "1.0.2",
                     "date": "2026-11-02",
                     "notes": {
@@ -770,7 +781,7 @@
                 },
                 "show": true
             },
-            "size": "16,2 MB",
+            "size": "13,0 MB",
             "languages": "NL + 8",
             "added": "2026-10-24"
         },
@@ -1612,7 +1623,9 @@
                     "rank": 1,
                     "genre": "Nieuws"
                 }
-            }
+            },
+            "rating": 5.0,
+            "reviews": 1
         },
         {
             "id": "app-lrvdlinden-pasr-zakelijk",
