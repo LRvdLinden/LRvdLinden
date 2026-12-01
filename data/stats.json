@@ -2,38 +2,38 @@
   "repos": 63,
   "stars": 23,
   "followers": 63,
-  "contributions": 1692,
+  "contributions": 1720,
   "languages": [
     {
       "name": "Swift",
-      "pct": 0.2606297063924322,
+      "pct": 0.2606258575819154,
       "color": "#F05138"
     },
     {
       "name": "HTML",
-      "pct": 0.24426955670771497,
+      "pct": 0.24418023252439783,
       "color": "#e34c26"
     },
     {
       "name": "JavaScript",
-      "pct": 0.16215869819222448,
+      "pct": 0.16210402826175452,
       "color": "#f1e05a"
     },
     {
       "name": "Kotlin",
-      "pct": 0.1173240387056034,
+      "pct": 0.11755414114129799,
       "color": "#A97BFF"
     },
     {
       "name": "Python",
-      "pct": 0.06805764641876039,
+      "pct": 0.0679921038209912,
       "color": "#3572A5"
     },
     {
       "name": "TypeScript",
-      "pct": 0.057750651867712055,
+      "pct": 0.05781686071335892,
       "color": "#3178c6"
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }
