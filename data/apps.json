@@ -615,7 +615,7 @@
             },
             "rating": 5.0,
             "reviews": 5,
-            "size": "121,2 MB",
+            "size": "121,4 MB",
             "languages": "NL + 10",
             "links": {
                 "appstore": "https://apps.apple.com/nl/app/bingr/id6821401598",
@@ -623,6 +623,17 @@
                 "testflight": "https://testflight.apple.com/join/JW915fdA"
             },
             "history": [
+                {
+                    "version": "1.1.5",
+                    "date": "2026-12-01",
+                    "notes": {
+                        "en": "We're working hard to make the app better, so you can focus on what really matters: what you want to watch, when you want to watch it, and how you want to enjoy it.\n\nWe know there's plenty to choose from. In this version we made it easier to keep watching, even when one of your servers is at its limit.\n\nNew\n\n• Busy servers, handled automatically\nIf a stream on one of your servers is busy because the provider's connection limit is reached, Bingr now looks for the same channel, movie or episode on your other servers and plays it there. A short notice tells you which server it switched to.\n\n• \"All streams busy\" message\nIf every stream on every server is busy, Bingr tells you so. Whatever you're already watching keeps playing and is never paused.",
+                        "nl": "We werken hard aan het verbeteren van de app, zodat je kunt focussen op wat echt belangrijk is: wat je wilt kijken, wanneer je wilt kijken en hoe je ervan wilt genieten.\n\nWe weten dat er genoeg te kiezen is. In deze versie hebben we het makkelijker gemaakt om door te kijken, ook wanneer een van je servers zijn limiet heeft bereikt.\n\nNieuw\n\n• Drukke servers, automatisch afgehandeld\nAls een stream op een van je servers bezet is omdat de verbindingslimiet van de aanbieder is bereikt, zoekt Bingr nu naar hetzelfde kanaal, dezelfde film of aflevering op je andere servers en speelt het daar af. Een korte melding laat je zien naar welke server het is overgeschakeld.\n\n• Bericht \"Alle streams bezet\"\nAls elke stream op elke server bezet is, laat Bingr je dat weten. Wat je al aan het kijken bent, blijft gewoon doorspelen en wordt nooit onderbroken."
+                    },
+                    "_src": {
+                        "en": "We're working hard to make the app better, so you can focus on what really matters: what you want to watch, when you want to watch it, and how you want to enjoy it.\n\nWe know there's plenty to choose from. In this version we made it easier to keep watching, even when one of your servers is at its limit.\n\nNew\n\n• Busy servers, handled automatically\nIf a stream on one of your servers is busy because the provider's connection limit is reached, Bingr now looks for the same channel, movie or episode on your other servers and plays it there. A short notice tells you which server it switched to.\n\n• \"All streams busy\" message\nIf every stream on every server is busy, Bingr tells you so. Whatever you're already watching keeps playing and is never paused."
+                    }
+                },
                 {
                     "version": "1.1.4",
                     "date": "2026-11-30",
@@ -772,7 +783,7 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/c4/1d/afc41daa-9023-d60a-1686-e92931586c03/05_categories_1206x2622.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/7a/09/2c7a0930-77bf-9901-186f-59fd202613b6/06_devices_1206x2622.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-11-30"
+                "date": "2026-12-01"
             },
             "storeText": {
                 "en": "BINGR – YOUR IPTV. EVERY SCREEN.\n\nTurn your own IPTV subscription or media server into a beautiful, modern streaming experience. Try Bingr Premium free for 3 days, then choose a monthly, 6-month or yearly plan, or unlock Bingr forever with a one-time Lifetime purchase.\n\nBring live TV, movies, series and your personal media library together in one intuitive app. Enjoy a Netflix-style interface, personalized profiles, a powerful TV guide and seamless syncing across your Apple devices.\n\nYOUR CONTENT. YOUR EXPERIENCE.\n\nConnect your existing IPTV provider or personal media server.\n\nSupported sources:\n- Xtream Codes API\n- M3U and M3U8 playlists\n- MAC Portal / Stalker\n- Plex, Jellyfin and Emby\n- Stremio\n- WebDAV\n- Local NAS media via SMB\n- XMLTV electronic program guides (EPG)\n\nLIVE TV MADE SIMPLE\n\nBrowse channels by category, explore the TV guide up to 7 days ahead and see what's on now or coming next. Watch earlier programmes from the start with catch-up, pause or rewind live TV, set reminders and zap quickly with a searchable channel list. Follow what you're watching on the Lock Screen and in the Dynamic Island.\n\nMOVIES & SERIES, BEAUTIFULLY ORGANIZED\n\nDiscover your collection with posters, artwork, cast information and ratings from IMDb, Rotten Tomatoes, Metacritic, Letterboxd, Trakt and TMDB. Explore New & Popular, Top 10 and a personal For You row based on your thumbs up and down. Save titles to My List, skip intros and recaps, and keep track of your progress.\n\nSPORT\n\nSee live matches from your TV guide with live scores, standings, club logos and your favourite teams.\n\nMULTIVIEW – WATCH MORE AT ONCE\n\nWatch up to four live streams simultaneously on supported Apple devices. Choose which stream plays audio and switch between views.\n\nPERSONALIZED PROFILES\n\nCreate individual profiles for everyone in your household, with separate watchlists, viewing history and Continue Watching. Kids profiles offer age restrictions, and channels, movies and series can be locked with a PIN.\n\nSEAMLESS SYNCING\n\nStart watching on one device and continue on another. Your profiles, servers, watchlists, viewing progress and preferences stay synchronized through your Bingr account.\n\nMADE FOR YOUR APPLE DEVICES\n\nEnjoy Bingr on iPhone, iPad, Apple TV and Mac, with interfaces designed for each screen, iPhone Duo support, AirPlay and quick TV sign-in via QR code.\n\nBINGR PREMIUM\n\nBingr Premium unlocks everything:\n- Live TV, movies and series from your own sources\n- Multiple simultaneous streams and devices\n- Unlimited servers and playlists\n- Viewing statistics, Trakt integration and themes\n- One account on iPhone, iPad, Apple TV and Mac\n\nChoose monthly, every 6 months or yearly. New accounts get the first 3 days free. Prefer to pay once? Bingr Lifetime is a one-time purchase with no recurring payments. Your servers, profiles and settings are always kept.\n\nPayment is charged to your Apple Account. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. You can manage or cancel your subscription in Settings > Apple Account > Subscriptions. Any unused part of a free trial is forfeited when you purchase a subscription.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://bingr.online/privacy\n\nIMPORTANT INFORMATION\n\nBingr is a media player only. It does not provide, sell, host or distribute TV channels, movies, series, IPTV subscriptions or media content.\n\nYou must supply your own legally obtained IPTV subscription, playlist or personal media server. You are responsible for having the necessary rights to access and play your content.\n\nSome features depend on your provider, server capabilities and device.\n\nYOUR CONTENT. YOUR RULES. YOUR BINGR.\n\nLearn more: https://bingr.online/\nSupport: https://support.bingr.online/",
@@ -1991,7 +2002,7 @@
             "languages": "NL",
             "chart": {
                 "nl": {
-                    "rank": 1,
+                    "rank": 22,
                     "genre": "Nieuws"
                 }
             },
