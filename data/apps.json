@@ -411,7 +411,7 @@
             "nlOnly": true,
             "added": "2026-11-02",
             "rating": 5.0,
-            "reviews": 2,
+            "reviews": 3,
             "featured": true,
             "storeShots": {
                 "nl": [
@@ -614,7 +614,7 @@
                 "en": "Live TV, movies and series from your own IPTV subscription or media server. Supports Xtream Codes, M3U, MAC Portal, Plex, Jellyfin, Emby, Stremio, NAS over SMB and XMLTV. With a TV guide, profiles, Multiview for up to four streams and sync across your devices."
             },
             "rating": 5.0,
-            "reviews": 4,
+            "reviews": 5,
             "size": "121,4 MB",
             "languages": "NL + 10",
             "links": {
@@ -623,6 +623,17 @@
                 "testflight": "https://testflight.apple.com/join/JW915fdA"
             },
             "history": [
+                {
+                    "version": "1.1.6",
+                    "date": "2026-12-02",
+                    "notes": {
+                        "en": "We're working hard to make the app better, so you can focus on what really matters: what you want to watch, when you want to watch it, and how you want to enjoy it.\n\nWe know there's plenty to choose from. In this version we made it easier to keep watching, even when one of your servers is at its limit.\n\nWhat's new in Bingr 1.1.6\n\n• Filter by genre: on the category page, pick one or more genres next to Sort (for example Comedy and Action) and only see titles that have all of them, with a count per genre. Missing genres are filled in on the background.\n\nImproved\n• The TV guide (Live TV, TV & guide) on Apple TV now shows 3 channels side by side instead of 6, with a larger preview image and larger text, so titles and times are easy to read on the TV.\n• The intro and the sign-in screen now show the real covers of this week's 10 most popular movies and 10 most popular series, even if you don't have a playlist yet. The list refreshes every day.",
+                        "nl": "We werken hard aan het verbeteren van de app, zodat je je kunt richten op wat echt telt: wat je wilt kijken, wanneer je het wilt kijken en hoe je ervan wilt genieten.\n\nWe weten dat er heel veel te kiezen is. In deze versie hebben we het makkelijker gemaakt om door te blijven kijken, ook wanneer een van je servers zijn limiet bereikt.\n\nWat is er nieuw in Bingr 1.1.6\n\n• Filteren op genre: kies op de categoriepagina naast Sorteren een of meer genres (bijvoorbeeld Komedie en Actie) en zie alleen titels die ze allemaal hebben, met een aantal per genre. Ontbrekende genres worden op de achtergrond aangevuld.\n\nVerbeterd\n• De tv-gids (Live TV, TV & gids) op Apple TV toont nu 3 zenders naast elkaar in plaats van 6, met een grotere voorbeeldafbeelding en grotere tekst, zodat titels en tijden makkelijk leesbaar zijn op de tv.\n• De intro en het inlogscherm tonen nu de echte covers van de 10 populairste films en 10 populairste series van deze week, ook als je nog geen afspeellijst hebt. De lijst wordt elke dag ververst."
+                    },
+                    "_src": {
+                        "en": "We're working hard to make the app better, so you can focus on what really matters: what you want to watch, when you want to watch it, and how you want to enjoy it.\n\nWe know there's plenty to choose from. In this version we made it easier to keep watching, even when one of your servers is at its limit.\n\nWhat's new in Bingr 1.1.6\n\n• Filter by genre: on the category page, pick one or more genres next to Sort (for example Comedy and Action) and only see titles that have all of them, with a count per genre. Missing genres are filled in on the background.\n\nImproved\n• The TV guide (Live TV, TV & guide) on Apple TV now shows 3 channels side by side instead of 6, with a larger preview image and larger text, so titles and times are easy to read on the TV.\n• The intro and the sign-in screen now show the real covers of this week's 10 most popular movies and 10 most popular series, even if you don't have a playlist yet. The list refreshes every day."
+                    }
+                },
                 {
                     "version": "1.1.5",
                     "date": "2026-12-01",
@@ -783,7 +794,7 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/c4/1d/afc41daa-9023-d60a-1686-e92931586c03/05_categories_1206x2622.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/7a/09/2c7a0930-77bf-9901-186f-59fd202613b6/06_devices_1206x2622.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-01"
+                "date": "2026-12-02"
             },
             "storeText": {
                 "en": "BINGR – YOUR IPTV. EVERY SCREEN.\n\nTurn your own IPTV subscription or media server into a beautiful, modern streaming experience. Try Bingr Premium free for 3 days, then choose a monthly, 6-month or yearly plan, or unlock Bingr forever with a one-time Lifetime purchase.\n\nBring live TV, movies, series and your personal media library together in one intuitive app. Enjoy a Netflix-style interface, personalized profiles, a powerful TV guide and seamless syncing across your Apple devices.\n\nYOUR CONTENT. YOUR EXPERIENCE.\n\nConnect your existing IPTV provider or personal media server.\n\nSupported sources:\n- Xtream Codes API\n- M3U and M3U8 playlists\n- MAC Portal / Stalker\n- Plex, Jellyfin and Emby\n- Stremio\n- WebDAV\n- Local NAS media via SMB\n- XMLTV electronic program guides (EPG)\n\nLIVE TV MADE SIMPLE\n\nBrowse channels by category, explore the TV guide up to 7 days ahead and see what's on now or coming next. Watch earlier programmes from the start with catch-up, pause or rewind live TV, set reminders and zap quickly with a searchable channel list. Follow what you're watching on the Lock Screen and in the Dynamic Island.\n\nMOVIES & SERIES, BEAUTIFULLY ORGANIZED\n\nDiscover your collection with posters, artwork, cast information and ratings from IMDb, Rotten Tomatoes, Metacritic, Letterboxd, Trakt and TMDB. Explore New & Popular, Top 10 and a personal For You row based on your thumbs up and down. Save titles to My List, skip intros and recaps, and keep track of your progress.\n\nSPORT\n\nSee live matches from your TV guide with live scores, standings, club logos and your favourite teams.\n\nMULTIVIEW – WATCH MORE AT ONCE\n\nWatch up to four live streams simultaneously on supported Apple devices. Choose which stream plays audio and switch between views.\n\nPERSONALIZED PROFILES\n\nCreate individual profiles for everyone in your household, with separate watchlists, viewing history and Continue Watching. Kids profiles offer age restrictions, and channels, movies and series can be locked with a PIN.\n\nSEAMLESS SYNCING\n\nStart watching on one device and continue on another. Your profiles, servers, watchlists, viewing progress and preferences stay synchronized through your Bingr account.\n\nMADE FOR YOUR APPLE DEVICES\n\nEnjoy Bingr on iPhone, iPad, Apple TV and Mac, with interfaces designed for each screen, iPhone Duo support, AirPlay and quick TV sign-in via QR code.\n\nBINGR PREMIUM\n\nBingr Premium unlocks everything:\n- Live TV, movies and series from your own sources\n- Multiple simultaneous streams and devices\n- Unlimited servers and playlists\n- Viewing statistics, Trakt integration and themes\n- One account on iPhone, iPad, Apple TV and Mac\n\nChoose monthly, every 6 months or yearly. New accounts get the first 3 days free. Prefer to pay once? Bingr Lifetime is a one-time purchase with no recurring payments. Your servers, profiles and settings are always kept.\n\nPayment is charged to your Apple Account. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. You can manage or cancel your subscription in Settings > Apple Account > Subscriptions. Any unused part of a free trial is forfeited when you purchase a subscription.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://bingr.online/privacy\n\nIMPORTANT INFORMATION\n\nBingr is a media player only. It does not provide, sell, host or distribute TV channels, movies, series, IPTV subscriptions or media content.\n\nYou must supply your own legally obtained IPTV subscription, playlist or personal media server. You are responsible for having the necessary rights to access and play your content.\n\nSome features depend on your provider, server capabilities and device.\n\nYOUR CONTENT. YOUR RULES. YOUR BINGR.\n\nLearn more: https://bingr.online/\nSupport: https://support.bingr.online/",
@@ -1810,7 +1821,7 @@
                 "en": "Learn chess the easy way. With dark mode and several board themes."
             },
             "rating": 5.0,
-            "reviews": 3,
+            "reviews": 4,
             "size": "1,7 MB",
             "languages": "NL + 3",
             "links": {
@@ -2002,7 +2013,7 @@
             "languages": "NL",
             "chart": {
                 "nl": {
-                    "rank": 22,
+                    "rank": 26,
                     "genre": "Nieuws"
                 }
             },
