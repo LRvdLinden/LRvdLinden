@@ -411,7 +411,7 @@
             "nlOnly": true,
             "added": "2026-11-02",
             "rating": 5.0,
-            "reviews": 3,
+            "reviews": 2,
             "featured": true,
             "storeShots": {
                 "nl": [
@@ -614,7 +614,7 @@
                 "en": "Live TV, movies and series from your own IPTV subscription or media server. Supports Xtream Codes, M3U, MAC Portal, Plex, Jellyfin, Emby, Stremio, NAS over SMB and XMLTV. With a TV guide, profiles, Multiview for up to four streams and sync across your devices."
             },
             "rating": 5.0,
-            "reviews": 5,
+            "reviews": 4,
             "size": "121,4 MB",
             "languages": "NL + 10",
             "links": {
