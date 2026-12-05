@@ -328,6 +328,16 @@
             },
             "history": [
                 {
+                    "version": "1.0.8",
+                    "date": "2026-12-04",
+                    "notes": {
+                        "nl": "We werken Pasr regelmatig bij om je kaarten nog makkelijker bij de hand te hebben."
+                    },
+                    "_src": {
+                        "nl": "We werken Pasr regelmatig bij om je kaarten nog makkelijker bij de hand te hebben."
+                    }
+                },
+                {
                     "version": "1.0.7",
                     "date": "2026-11-30",
                     "notes": {
@@ -424,7 +434,7 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/8a/d8/0c8ad880-0851-81a6-1ef9-e58a0c086e30/07.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/99/26/609926cd-2cf7-23b0-56a5-08ea786a0237/08.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-11-30"
+                "date": "2026-12-04"
             },
             "storeText": {
                 "nl": "Pasr is de gratis app voor al je klantenkaarten, cadeaukaarten en vouchers. Geen stapel plastic meer in je portemonnee: je pasjes staan in één app, in de stijl van Apple Wallet. Zonder reclame, zonder abonnement en zonder dat iemand meekijkt.\n\nTOEVOEGEN IN SECONDEN\n• Scan je kaart met de camera: Pasr leest de barcode of QR-code en herkent de winkel.\n• Kies uit ruim 300 winkels met het juiste logo en de juiste kleur, of maak je eigen kaart.\n• Mis je een winkel of cadeaukaart? Vraag hem aan in de app; hij komt erbij zonder update en je krijgt een melding.\n\nOVERSTAPPEN IN ÉÉN MINUUT\n• Neem je scherm op terwijl je in je oude kaarten-app je kaarten langsgaat. Pasr vindt ze allemaal.\n• Of kies screenshots, tot 50 tegelijk. Alles wordt op je eigen iPhone gelezen.\n\nAAN DE KASSA\n• Eén tik en je kaart komt naar voren, met de code op volle helderheid.\n• Alle gangbare codes: EAN-13, EAN-8, UPC-A, Code 128, Code 39, ITF, QR, PDF417 en Aztec.\n• Alles op alfabet, met zoeken, favorieten en een filter op soort kaart.\n\nSAMEN OF EVEN DELEN\n• Gedeelde Pasr: deel kaarten met je gezin of huisgenoten, tot 6 personen, elk met een eigen account.\n• Tijdelijk delen: leen een kaart uit via WhatsApp of mail tot een einddatum. Daarna verdwijnt de code vanzelf. Verlengen of eerder stoppen kan altijd.\n• Of deel een kaart blijvend met een link of QR-code.\n\nAPPLE WALLET EN MELDINGEN\n• Zet een kaart in Apple Wallet. iOS toont hem op je toegangsscherm als je bij die winkel bent.\n• Of laat Pasr je kaart tonen zodra je een winkel binnenloopt, ook als de app dicht is. Zet je vaste filiaal zelf vast.\n• Een herinnering voordat een voucher of cadeaukaart verloopt.\n\nCADEAUKAARTEN EN VOUCHERS\n• Houd saldo, pincode en vervaldatum bij. Na het tonen vraagt Pasr wat je uitgaf, zodat je het tegoed ziet afnemen.\n• Geschiedenis per kaart: wanneer en waar je hem gebruikte, zoals in Apple Wallet.\n• Zie in één oogopslag wat je nog tegoed hebt.\n\nIPHONE, IPAD, APPLE WATCH EN MAC\n• Je kaarten op je Apple Watch: draai je pols en laat de code scannen.\n• Widgets voor je beginscherm met je meest gebruikte kaarten.\n• Werkt ook op je Mac met Apple-chip en op Apple Vision Pro.\n• Licht, donker of automatisch.\n• Alles synchroniseert via je eigen iCloud of je gratis Pasr-account.\n\nPRIVÉ EN VEILIG\n• Geen reclame, geen tracking en geen verkoop van gegevens.\n• Vergrendel de app of losse kaarten met Face ID.\n• Blokkeer screenshots van je codes; tijdelijk gedeelde kaarten zijn altijd zo beschermd.\n• Optioneel een gratis Pasr-account, waarin je kaarten versleuteld (AES-256) worden bewaard.\n• Maak een back-up, versleuteld met je eigen wachtwoord.\n\nPasr is gemaakt in Nederland, voor Nederlandse winkels. Vragen? Kijk op pasr.nl.\n\nPasr is niet verbonden aan de winkels in de app. Merknamen en logo's zijn van hun eigenaren en worden alleen gebruikt om je eigen kaarten te herkennen.",
@@ -2126,6 +2136,78 @@
             "storeText": {
                 "nl": "Pasr is de gratis app voor al je klantenkaarten, cadeaukaarten en vouchers. Geen stapel plastic meer in je portemonnee: je pasjes staan in één app, in de stijl van Apple Wallet. Zonder reclame, zonder abonnement en zonder dat iemand meekijkt.\n\nTOEVOEGEN IN SECONDEN\n• Scan je kaart met de camera: Pasr leest de barcode of QR-code en herkent de winkel.\n• Kies uit ruim 300 winkels met het juiste logo en de juiste kleur, of maak je eigen kaart.\n• Mis je een winkel of cadeaukaart? Vraag hem aan in de app; hij komt erbij zonder update en je krijgt een melding.\n\nOVERSTAPPEN IN ÉÉN MINUUT\n• Neem je scherm op terwijl je in je oude kaarten-app je kaarten langsgaat. Pasr vindt ze allemaal.\n• Of kies screenshots, tot 50 tegelijk. Alles wordt op je eigen iPhone gelezen.\n\nAAN DE KASSA\n• Eén tik en je kaart komt naar voren, met de code op volle helderheid.\n• Alle gangbare codes: EAN-13, EAN-8, UPC-A, Code 128, Code 39, ITF, QR, PDF417 en Aztec.\n• Alles op alfabet, met zoeken, favorieten en een filter op soort kaart.\n\nSAMEN OF EVEN DELEN\n• Gedeelde Pasr: deel kaarten met je gezin of huisgenoten, tot 6 personen, elk met een eigen account.\n• Tijdelijk delen: leen een kaart uit via WhatsApp of mail tot een einddatum. Daarna verdwijnt de code vanzelf. Verlengen of eerder stoppen kan altijd.\n• Of deel een kaart blijvend met een link of QR-code.\n\nAPPLE WALLET EN MELDINGEN\n• Zet een kaart in Apple Wallet. iOS toont hem op je toegangsscherm als je bij die winkel bent.\n• Of laat Pasr je kaart tonen zodra je een winkel binnenloopt, ook als de app dicht is. Zet je vaste filiaal zelf vast.\n• Een herinnering voordat een voucher of cadeaukaart verloopt.\n\nCADEAUKAARTEN EN VOUCHERS\n• Houd saldo, pincode en vervaldatum bij. Na het tonen vraagt Pasr wat je uitgaf, zodat je het tegoed ziet afnemen.\n• Geschiedenis per kaart: wanneer en waar je hem gebruikte, zoals in Apple Wallet.\n• Zie in één oogopslag wat je nog tegoed hebt.\n\nVAN JE FAVORIETE ZAAK\n• Tickets: meld je gratis aan voor een event van een zaak. Je ticket staat in Pasr in de stijl van Apple Wallet, met datum, tijd, locatie, route en een grote QR-code. Meerdere tickets voor hetzelfde event staan samen; veeg naar het volgende.\n• Klantenkaart van een zaak: laat de barcode scannen, zie of er nu korting is en hoe ver je spaart. Met een melding bij nieuwe korting.\n• Stempelkaarten: spaar stempels tot je beloning. De zaak zet de stempels, Pasr toont altijd de stand.\n• Voeg toe aan Pasr: tik op de knop op de site van een zaak of scan de QR-code, en de kaart, het ticket of de kortingsbon staat in Pasr.\n\nIPHONE, IPAD, APPLE WATCH EN MAC\n• Je kaarten op je Apple Watch: draai je pols en laat de code scannen.\n• Widgets voor je beginscherm met je meest gebruikte kaarten.\n• Werkt ook op je Mac met Apple-chip en op Apple Vision Pro.\n• Licht, donker of automatisch.\n• Alles synchroniseert via je eigen iCloud of je gratis Pasr-account.\n\nPRIVÉ EN VEILIG\n• Geen reclame, geen tracking en geen verkoop van gegevens.\n• Vergrendel de app of losse kaarten met Face ID.\n• Blokkeer screenshots van je codes; tijdelijk gedeelde kaarten zijn altijd zo beschermd.\n• Optioneel een gratis Pasr-account, waarin je kaarten versleuteld (AES-256) worden bewaard.\n• Maak een back-up, versleuteld met je eigen wachtwoord.\n\nPasr is gemaakt in Nederland, voor Nederlandse winkels. Vragen? Mail naar support@pasr.nl of kijk op pasr.nl.\n\nPasr is niet verbonden aan de winkels in de app. Merknamen en logo's zijn van hun eigenaren en worden alleen gebruikt om je eigen kaarten te herkennen.",
                 "promo_nl": "Digitale stempelkaarten voor je zaak. Scan de QR-code van je klant, kies het aantal stempels en wissel beloningen in. Met medewerkers, afkoeltijd en logboek."
+            }
+        },
+        {
+            "id": "bingrtrack",
+            "name": "BingrTrack",
+            "section": "ios",
+            "status": "live",
+            "description": {
+                "nl": "BingrTrack houdt bij wat je in Bingr kijkt, toont nieuwe afleveringen en bewaart je watchlist. Koppelen met Trakt is optioneel.",
+                "en": "BingrTrack keeps track of what you watch in Bingr, shows new episodes and saves your watchlist. Linking Trakt is optional."
+            },
+            "links": {
+                "appstore": "https://apps.apple.com/us/app/bingrtrack/id6839515804",
+                "website": "https://track.bingr.online"
+            },
+            "history": [
+                {
+                    "version": "1.0.0",
+                    "date": "2026-12-04",
+                    "notes": []
+                }
+            ],
+            "added": "2026-12-04",
+            "category": "entertainment",
+            "platforms": [
+                "iPhone",
+                "iPad",
+                "Web"
+            ],
+            "icon": "img/bingrtrack.png",
+            "subtitle": {
+                "nl": "Kijkbijhouder voor Bingr",
+                "en": "Watch tracker for Bingr"
+            },
+            "reviews": 0,
+            "size": "3,2 MB",
+            "languages": "NL + 10",
+            "storeShots": {
+                "nl": [
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/aa/d7/a6aad7bd-a6a2-852e-83f7-ee76640d61c7/01_welkom_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/a3/60/95a36047-6718-a949-680d-f15a487ed0fe/02_vandaag_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/8f/42/048f4202-1ab9-bdfb-d7d2-2aabed97f080/03_agenda_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/fe/09/83fe0943-c35a-5fe6-812f-0041e9bf366d/04_ontdekken_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/81/99/e4819972-3c2a-62c5-491e-7da0ac091862/05_lijsten_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/7a/60/487a60e8-9c3e-e8d2-b47f-612be549f0f4/06_beoordelingen_1206x2622.png/1290x2796bb.jpg"
+                ],
+                "en": [
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/aa/d7/a6aad7bd-a6a2-852e-83f7-ee76640d61c7/01_welkom_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/a3/60/95a36047-6718-a949-680d-f15a487ed0fe/02_vandaag_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/8f/42/048f4202-1ab9-bdfb-d7d2-2aabed97f080/03_agenda_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/fe/09/83fe0943-c35a-5fe6-812f-0041e9bf366d/04_ontdekken_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/81/99/e4819972-3c2a-62c5-491e-7da0ac091862/05_lijsten_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/7a/60/487a60e8-9c3e-e8d2-b47f-612be549f0f4/06_beoordelingen_1206x2622.png/1290x2796bb.jpg"
+                ],
+                "date": "2026-12-04"
+            },
+            "storeText": {
+                "en": "BingrTrack is the companion to Bingr for iPhone and iPad. You watch in Bingr; BingrTrack keeps track of what you watch, shows what’s new and what you still want to see. Everything you follow, in one place.\n\nYou sign in with your Bingr account and pick your Bingr profile. Trakt is optional: you link it once in the Bingr app (My Bingr, Trakt) and BingrTrack uses that link automatically. Without a Trakt link you can still look around, discover titles, view ratings and keep a watchlist: it is saved as My List in your Bingr account and stays in sync with Bingr. Other personal Trakt data stays empty until you link Trakt.\n\nWHAT BINGRTRACK DOES\n• Today: continue watching, start watching, your calendar and recommendations\n• Calendar: a week strip with episodes airing this week, with watched checkmarks\n• Discover: trending, releases and anticipated, for shows and movies\n• Lists: watchlist, history, library, your own and shared lists; your watchlist and My List in Bingr stay in sync\n• Ratings from Trakt, IMDb, TMDB and Rotten Tomatoes on a title page, also per season and episode\n• “Watched in Bingr”: see what you have already watched in Bingr; BingrTrack never changes Bingr\n• Open titles in Bingr with one tap\n• Face ID can optionally be used to restore your session\n• 11 languages: English, Dutch, German, French, Spanish, Italian, Portuguese, Turkish, Polish, Arabic and Simplified Chinese\n\nPLEASE NOTE\nBingrTrack needs a Bingr account and does not play anything itself. Linking Trakt is a Lifetime feature of Bingr. There are no ads and no in-app purchases.\n\nTitle information and images come from Trakt and TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB. BingrTrack is not affiliated with or endorsed by Trakt or TMDB.\n\nPRIVACY\nNo ads, no tracking and no analytics. More at bingr.online/privacy.html.\n\nNeed help? Visit support.bingr.online.\n\nBingrTrack is an app by PixelForges. Find more apps from the developer at lrvdlinden.app.",
+                "promo_en": "Bingr’s companion: see what you follow, what airs this week and what you still want to watch. Sign in with your Bingr account; you link Trakt in Bingr.",
+                "nl": "BingrTrack is de companion-app voor Bingr op iPhone en iPad. Je kijkt in Bingr; BingrTrack houdt bij wat je kijkt, toont wat er nieuw is en wat je nog wilt zien. Alles wat je volgt, op één plek.\n\nJe meldt je aan met je Bingr-account en kiest je Bingr-profiel. Trakt is optioneel: je koppelt het één keer in de Bingr-app (Mijn Bingr, Trakt) en BingrTrack gebruikt die koppeling automatisch. Zonder Trakt-koppeling kun je nog steeds rondkijken, titels ontdekken, beoordelingen bekijken en een kijklijst bijhouden: die wordt opgeslagen als Mijn Lijst in je Bingr-account en blijft synchroon met Bingr. Andere persoonlijke Trakt-gegevens blijven leeg totdat je Trakt koppelt.\n\nWAT BINGRTRACK DOET\n• Vandaag: verder kijken, beginnen met kijken, je agenda en aanbevelingen\n• Agenda: een weekstrook met afleveringen die deze week worden uitgezonden, met vinkjes voor wat je hebt gezien\n• Ontdekken: trending, nieuwe releases en verwachte titels, voor series en films\n• Lijsten: kijklijst, geschiedenis, bibliotheek, je eigen lijsten en gedeelde lijsten; je kijklijst en Mijn Lijst in Bingr blijven synchroon\n• Beoordelingen van Trakt, IMDb, TMDB en Rotten Tomatoes op een titelpagina, ook per seizoen en aflevering\n• “Gezien in Bingr”: bekijk wat je al in Bingr hebt gezien; BingrTrack wijzigt Bingr nooit\n• Open titels in Bingr met één tik\n• Face ID kan optioneel worden gebruikt om je sessie te herstellen\n• 11 talen: Engels, Nederlands, Duits, Frans, Spaans, Italiaans, Portugees, Turks, Pools, Arabisch en vereenvoudigd Chinees\n\nLET OP\nBingrTrack vereist een Bingr-account en speelt zelf niets af. Trakt koppelen is een Lifetime-functie van Bingr. Er zijn geen advertenties en geen in-app-aankopen.\n\nTitelinformatie en afbeeldingen komen van Trakt en TMDB. Dit product gebruikt de TMDB API maar wordt niet door TMDB goedgekeurd of gecertificeerd. BingrTrack is niet gelieerd aan Trakt of TMDB en wordt er ook niet door goedgekeurd.\n\nPRIVACY\nGeen advertenties, geen tracking en geen analyse. Meer info op bingr.online/privacy.html.\n\nHulp nodig? Bezoek support.bingr.online.\n\nBingrTrack is een app van PixelForges. Vind meer apps van de ontwikkelaar op lrvdlinden.app.",
+                "promo_nl": "De companion van Bingr: zie wat je volgt, wat er deze week uitkomt en wat je nog wilt kijken. Meld je aan met je Bingr-account; je koppelt Trakt in Bingr.",
+                "_src": {
+                    "nl": "BingrTrack is the companion to Bingr for iPhone and iPad. You watch in Bingr; BingrTrack keeps track of what you watch, shows what’s new and what you still want to see. Everything you follow, in one place.\n\nYou sign in with your Bingr account and pick your Bingr profile. Trakt is optional: you link it once in the Bingr app (My Bingr, Trakt) and BingrTrack uses that link automatically. Without a Trakt link you can still look around, discover titles, view ratings and keep a watchlist: it is saved as My List in your Bingr account and stays in sync with Bingr. Other personal Trakt data stays empty until you link Trakt.\n\nWHAT BINGRTRACK DOES\n• Today: continue watching, start watching, your calendar and recommendations\n• Calendar: a week strip with episodes airing this week, with watched checkmarks\n• Discover: trending, releases and anticipated, for shows and movies\n• Lists: watchlist, history, library, your own and shared lists; your watchlist and My List in Bingr stay in sync\n• Ratings from Trakt, IMDb, TMDB and Rotten Tomatoes on a title page, also per season and episode\n• “Watched in Bingr”: see what you have already watched in Bingr; BingrTrack never changes Bingr\n• Open titles in Bingr with one tap\n• Face ID can optionally be used to restore your session\n• 11 languages: English, Dutch, German, French, Spanish, Italian, Portuguese, Turkish, Polish, Arabic and Simplified Chinese\n\nPLEASE NOTE\nBingrTrack needs a Bingr account and does not play anything itself. Linking Trakt is a Lifetime feature of Bingr. There are no ads and no in-app purchases.\n\nTitle information and images come from Trakt and TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB. BingrTrack is not affiliated with or endorsed by Trakt or TMDB.\n\nPRIVACY\nNo ads, no tracking and no analytics. More at bingr.online/privacy.html.\n\nNeed help? Visit support.bingr.online.\n\nBingrTrack is an app by PixelForges. Find more apps from the developer at lrvdlinden.app.",
+                    "promo_nl": "Bingr’s companion: see what you follow, what airs this week and what you still want to watch. Sign in with your Bingr account; you link Trakt in Bingr."
+                }
+            },
+            "promo": {
+                "image": {
+                    "nl": "img/promo-bingrtrack-nl.webp",
+                    "en": "app-content/bingrtrack/promo-en.webp"
+                },
+                "show": true
             }
         },
         {
