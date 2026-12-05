@@ -780,7 +780,7 @@
                     "en": "New app"
                 },
                 "image": {
-                    "nl": "img/promo-bingr-nl.webp",
+                    "nl": "app-content/bingr/promo-nl.webp",
                     "en": "app-content/bingr/promo-en.webp"
                 },
                 "show": true
