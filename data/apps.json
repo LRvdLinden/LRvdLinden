@@ -1985,6 +1985,16 @@
             },
             "history": [
                 {
+                    "version": "1.0.2",
+                    "date": "2026-12-05",
+                    "notes": {
+                        "nl": "We werken 112Heli regelmatig bij, zodat de app snel, stabiel en betrouwbaar blijft. In deze versie komen de posities betrouwbaarder binnen: valt een bron weg, dan neemt een andere het over.\n\nNieuw: overal ter wereld\n- Toestellen van Defensie, het regeringsvliegtuig en de jet van Max Verstappen zie je nu overal ter wereld, ook boven de Noordzee.\n\nNieuwe toestellen, elk met een eigen tekening\n- Defensie: de MQ-9 Reaper-drone, de C-390, de Caracal en de Gulfstream.\n- NAVO-toestellen waar Nederland aan meedoet: het AWACS-radarvliegtuig, de A330-tankvliegtuigen, de C-17 Globemaster en de RQ-4D Phoenix.\n- F-35's worden beter herkend, met hun eigen staartnummer.\n- Kies bij Instellingen of je een melding wilt als een NAVO-toestel opstijgt.\n\nTevreden over 112Heli? Laat een beoordeling achter in de App Store, dat helpt ons enorm. Dat kan nu ook direct via Instellingen › Schrijf een review. Vragen of tips? Je vindt ons via Instellingen › Support en contact."
+                    },
+                    "_src": {
+                        "nl": "We werken 112Heli regelmatig bij, zodat de app snel, stabiel en betrouwbaar blijft. In deze versie komen de posities betrouwbaarder binnen: valt een bron weg, dan neemt een andere het over.\n\nNieuw: overal ter wereld\n- Toestellen van Defensie, het regeringsvliegtuig en de jet van Max Verstappen zie je nu overal ter wereld, ook boven de Noordzee.\n\nNieuwe toestellen, elk met een eigen tekening\n- Defensie: de MQ-9 Reaper-drone, de C-390, de Caracal en de Gulfstream.\n- NAVO-toestellen waar Nederland aan meedoet: het AWACS-radarvliegtuig, de A330-tankvliegtuigen, de C-17 Globemaster en de RQ-4D Phoenix.\n- F-35's worden beter herkend, met hun eigen staartnummer.\n- Kies bij Instellingen of je een melding wilt als een NAVO-toestel opstijgt.\n\nTevreden over 112Heli? Laat een beoordeling achter in de App Store, dat helpt ons enorm. Dat kan nu ook direct via Instellingen › Schrijf een review. Vragen of tips? Je vindt ons via Instellingen › Support en contact."
+                    }
+                },
+                {
                     "version": "1.0.1",
                     "date": "2026-12-01",
                     "notes": {
@@ -2019,7 +2029,7 @@
                     "nl": "app-content/112heli/promo-nl.webp"
                 }
             },
-            "size": "11,1 MB",
+            "size": "12,8 MB",
             "languages": "NL",
             "chart": {
                 "nl": {
@@ -2031,15 +2041,15 @@
             "reviews": 1,
             "storeShots": {
                 "nl": [
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/25/a0/4925a03e-7e82-71e4-e47e-07401a11ff4c/01_kaart_1206x2622.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/af/55/f3af552e-86b3-1f87-5180-7174419d2673/02_kaart_kaart_1206x2622.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/a1/98/f3a198b8-3e43-98c8-2c80-2599a6f6e67c/03_toegangsscherm_1206x2622.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/f7/f9/0bf7f9f2-46fd-3072-51ee-c1be079d9c31/04_toestellen_1206x2622.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/cf/06/50cf06ca-5c9b-edba-9cd1-4adf8405eb28/05_instellingen_1206x2622.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/99/5a/62995aae-c6fc-0352-e5fa-2e6d0e541b8f/06_historie_1206x2622.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/c8/19/adc8196c-4a19-6f38-2b40-fe12ac285a83/07_max_1206x2622.png/1290x2796bb.jpg"
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/21/76/0621767d-4ab9-87a2-c631-756898c235e1/01_kaart_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/8d/59/d38d59e8-542d-a0cc-9876-a319734be313/02_kaart_kaart_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/17/52/951752e9-014d-3a15-16c9-747449f5426c/03_toegangsscherm_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/40/d5/7f40d5a9-b185-8041-0391-13a15cf2ba43/04_toestellen_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/25/c2/3525c2a6-5c33-e578-36fa-34348307bff7/05_instellingen_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/f2/28/8df228ce-36ab-a423-571e-49b050fc6f34/06_historie_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/95/46/5f95462b-8157-33e2-68c3-8232d3189ef3/07_max_1206x2622.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-01"
+                "date": "2026-12-05"
             },
             "storeText": {
                 "nl": "Hoor je een helikopter en vraag je je af waar hij heen gaat? Met 112Heli zie je live alles wat voor de hulpdiensten vliegt boven Nederland: de Lifeliners (traumahelikopters), de politiehelikopters (Zulu), de Kustwacht, Defensie, de Marechaussee en het regeringsvliegtuig. En voor de lol ook de jet van Max Verstappen.\n\nLIVE KAART\n• Alle toestellen op Apple Kaarten, met hun eigen tekening en naam\n• Tik op een toestel voor koers, hoogte en snelheid, en waar het nu boven vliegt\n• Bekijk de route van deze vlucht, de laatste 30 minuten of 2 uur, en speel de vlucht terug\n• Waar geweest: een lijst van plaatsen met tijden, en de laatste vluchten met duur en afstand\n• Ziekenhuizen en helikopterbases op de kaart\n• Verberg toestellen die niet vliegen met één tik\n\nMELDINGEN\n• Een melding als een Lifeliner of Zulu opstijgt in jouw gebied\n• Eigen zones: een melding als er iets boven je wijk of plaats vliegt\n• Een melding bij meerdere helikopters op één plek, vaak bij een groot incident\n• Favorieten: een melding als ze opstijgen of landen, en als ze van roepnaam wisselen\n• Een eigen helikoptergeluid\n\nMEER\n• Lijst van alle toestellen: in de lucht, op de basis, op de grond of uit beeld\n• Historie van 30 dagen, met de landingsplek: ziekenhuis, basis of op locatie\n• Volg een toestel op je toegangsscherm met een Live Activity\n• Widgets voor wat er in de lucht is en voor je favorieten\n• Weer dat vliegen beperkt (KNMI)\n• Ook op iPad en binnenkort ook op Mac en Apple TV\n\nPRIVACY\nGeen account, geen advertenties en geen tracking. Je locatie wordt alleen gebruikt als je dat toestaat, afgerond op ongeveer een kilometer.\n\nGOED OM TE WETEN\n112Heli toont signalen die toestellen zelf openbaar uitzenden (ADS-B, via adsb.lol). Een toestel dat zijn positie niet uitzendt, staat niet op de kaart. 112Heli is een onafhankelijke app en hoort niet bij de politie, de ANWB, de Kustwacht of Defensie.",
