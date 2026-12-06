@@ -223,6 +223,16 @@
             },
             "history": [
                 {
+                    "version": "2.0.6",
+                    "date": "2026-12-06",
+                    "notes": {
+                        "nl": "We werken A-Alerts regelmatig bij, zodat de app snel, stabiel en betrouwbaar blijft. In deze versie hebben we de snelheid en de stabiliteit verbeterd, de pushmeldingen betrouwbaarder gemaakt en kleine foutjes opgelost.\n\nTevreden over A-Alerts? Laat een beoordeling achter in de App Store, dat helpt ons enorm. Vragen of tips? Je vindt ons via Instellingen › Hulp in de app."
+                    },
+                    "_src": {
+                        "nl": "We werken A-Alerts regelmatig bij, zodat de app snel, stabiel en betrouwbaar blijft. In deze versie hebben we de snelheid en de stabiliteit verbeterd, de pushmeldingen betrouwbaarder gemaakt en kleine foutjes opgelost.\n\nTevreden over A-Alerts? Laat een beoordeling achter in de App Store, dat helpt ons enorm. Vragen of tips? Je vindt ons via Instellingen › Hulp in de app."
+                    }
+                },
+                {
                     "version": "2.0.5",
                     "date": "2026-12-01",
                     "notes": {
@@ -283,7 +293,7 @@
             "languages": "NL + 1",
             "nlOnly": true,
             "added": "2026-11-08",
-            "size": "24,3 MB",
+            "size": "26,5 MB",
             "rating": 5.0,
             "reviews": 2,
             "featured": true,
@@ -298,7 +308,7 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/96/81/e8968156-5109-acb6-a700-1ec95ab11e5b/07_statistieken_1206x2622.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/97/02/f49702e6-5324-874f-c2c7-aaae14201106/08_instellingen_1206x2622.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-01"
+                "date": "2026-12-06"
             },
             "storeText": {
                 "nl": "A-Alerts laat live zien wat er gebeurt in de gemeente Apeldoorn en Teuge: meldingen van brandweer, ambulance, politie en traumahelikopter, samen met NL-Alert, Burgernet, AMBER Alert, Vermist Kind Alert, VNOG-incidenten, KNMI-weerwaarschuwingen, het verkeer en het laatste nieuws.\n\nLIVE PAGER\n• Alle P2000-meldingen van 26 plaatsen en buurtschappen, per dag gegroepeerd\n• NL-Alert, Burgernet en VNOG-incidenten tussen de meldingen, met de tijd van de melding\n• KNMI-waarschuwing (code geel, oranje of rood) als balk bovenaan zolang hij geldt\n• Alle waarschuwingen van de laatste 30 dagen terug te lezen\n• Verberg meldingen die je al hebt gezien: ben je overal bij, dan zie je ‘Je bent helemaal bij’\n\nNIEUWS\n• Politieberichten over Apeldoorn, de dorpen en buurtschappen (bron politie.nl)\n• 112 Nieuws per plaats, met een link naar het volledige artikel\n• Liveblogs bij Burgernet, AMBER Alert, Vermist Kind Alert, NL-Alert en VNOG: een tijdlijn met het nieuwste bericht bovenaan\n\nAMBER ALERT EN VERMIST KIND ALERT\n• De oproepen van de politie bij een vermist kind, met foto en signalement zolang de oproep loopt\n• Eigen pushmelding, een balk bovenaan en een knop om direct te bellen\n• Na afloop verdwijnen foto en beschrijving automatisch\n\nVERKEER\n• Files, ongevallen, afsluitingen, werkzaamheden en vaste flitsers: op de A1, de A50 en in de dorpen\n• Met richting, traject en vertraging, elke minuut bijgewerkt\n\nVNOG-INCIDENTEN\n• Grote incidenten waarover de Veiligheidsregio Noord- en Oost-Gelderland bericht, met elke update, de GRIP en de afsluiting\n• Op de kaart gekoppeld aan de P2000-meldingen van het incident\n\nKAART MET LAGEN EN FILTERS\n• Filter met één tik op brandweer, ambulance, politie, traumaheli, Burgernet, NL-Alert en VNOG\n• Zet zelf aan of uit: verkeer, flitsers, KNMI-gebieden, grens werkgebied, kazernes, ziekenhuizen en vliegbases\n• Lifeliners, Medic 01, politiehelikopters, kustwacht en Nederlandse militaire toestellen live, met koers, hoogte en snelheid\n\nHELIKOPTERS EN VLIEGTUIGEN\n• Routespoor van deze vlucht, de laatste 30 minuten of 2 uur\n• Waarschijnlijke bestemming: het ziekenhuis of de basis waar hij naartoe vliegt, met aankomsttijd\n• Vluchten terugspelen op 30× tot 300× snelheid\n• Pushmelding wanneer een Lifeliner opstijgt voor een melding in Apeldoorn\n\nALLES OVER DE MELDING\n• Grote kaart met Look Around en 3D\n• Gealarmeerde kazernes met hun route en een geschatte aankomsttijd\n• De Lifeliner van de melding live op de kaart, met zijn route\n• Verloop: alle meldingen van hetzelfde incident als tijdlijn, de nieuwste bovenaan\n• Capcodes, voertuigen en het weer op het moment van de melding\n• Route via Apple Kaarten of Google Maps, en delen met één tik\n\nWAARSCHUWINGEN\n• Dezelfde detailpagina voor NL-Alert, Burgernet, VNOG en KNMI: kaart met gebied of plek, het bericht en het weer\n• KNMI zoals op knmi.nl: kop, omschrijving, risico's en advies, en het verloop per code\n• Het weer live bij een weercode; opgeheven waarschuwingen tonen code groen, met de code die gold\n\nPUSHMELDINGEN\n• Tot vijf meldingsprofielen met eigen plaatsen, disciplines, prioriteiten, waarschuwingen en tijden\n• Volg een capcode met een ster, bijvoorbeeld je eigen kazerne, ook buiten je plaatsen en straal\n• KNMI: ook een melding een uur voordat de code ingaat en als hij wordt opgeheven\n• Pushmelding met een kaartje van de plek en knoppen voor Bewaar en Apple Kaarten\n• Mijn buurt: alleen meldingen binnen een straal rond jou\n\nOVERAL\n• iPhone, iPad, Mac, Apple Watch en Apple TV (meldkamerweergave)\n• Widgets, iCloud-synchronisatie van je instellingen en Face ID-vergrendeling\n• Status van alle onderdelen in Instellingen en op a-alerts.nl/status\n\nGeen account nodig, geen advertenties en geen tracking.\n\nA-Alerts is onafhankelijk en geen officiële dienst van hulpdiensten of overheid. Niet alle meldingen gaan via P2000. Bel bij nood altijd 112.\n\nGemaakt door PixelForges. Meer apps van de ontwikkelaar vind je in de app onder Instellingen.",
@@ -2033,7 +2043,7 @@
             "languages": "NL",
             "chart": {
                 "nl": {
-                    "rank": 34,
+                    "rank": 38,
                     "genre": "Nieuws"
                 }
             },
@@ -2180,7 +2190,7 @@
                 "nl": "Kijkbijhouder voor Bingr",
                 "en": "Watch tracker for Bingr"
             },
-            "reviews": 0,
+            "reviews": 1,
             "size": "3,2 MB",
             "languages": "NL + 10",
             "storeShots": {
@@ -2218,7 +2228,8 @@
                     "en": "app-content/bingrtrack/promo-en.webp"
                 },
                 "show": true
-            }
+            },
+            "rating": 5.0
         },
         {
             "id": "homey-appstoreconnect",
