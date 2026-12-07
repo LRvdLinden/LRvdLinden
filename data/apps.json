@@ -2,6 +2,25 @@
     "_uitleg": "Pas dit bestand aan om apps toe te voegen, platformen te wijzigen of de status te veranderen. status: live | beta | dev. section: ios | homey. featured: true zet een live app bovenaan in 'Nieuw en onderweg'. Makkelijker: open beheer.html.",
     "apps": [
         {
+            "id": "app-lrvdlinden-jigglr",
+            "name": "Jigglr: Mouse mover",
+            "section": "ios",
+            "status": "dev",
+            "added": "2026-12-07",
+            "category": "utilities",
+            "platforms": [
+                "Mac",
+                "Windows"
+            ],
+            "description": {
+                "nl": "",
+                "en": ""
+            },
+            "links": [],
+            "history": [],
+            "icon": "img/app-lrvdlinden-jigglr.webp"
+        },
+        {
             "id": "app-lrvdlinden-bekendr",
             "name": "bekendr",
             "added": "2026-11-11",
@@ -44,7 +63,7 @@
             "size": "2,2 MB",
             "languages": "NL",
             "nlOnly": true,
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -294,7 +313,7 @@
             "nlOnly": true,
             "added": "2026-11-08",
             "size": "26,5 MB",
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 2,
             "featured": true,
             "storeShots": {
@@ -430,7 +449,7 @@
             "size": "18,3 MB",
             "nlOnly": true,
             "added": "2026-11-02",
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 3,
             "featured": true,
             "storeShots": {
@@ -633,7 +652,7 @@
                 "nl": "Live tv, films en series uit je eigen IPTV-abonnement of mediaserver. Ondersteunt Xtream Codes, M3U, MAC Portal, Plex, Jellyfin, Emby, Stremio, NAS via SMB en XMLTV. Met tv-gids, profielen, Multiview tot vier streams en synchronisatie tussen je apparaten.",
                 "en": "Live TV, movies and series from your own IPTV subscription or media server. Supports Xtream Codes, M3U, MAC Portal, Plex, Jellyfin, Emby, Stremio, NAS over SMB and XMLTV. With a TV guide, profiles, Multiview for up to four streams and sync across your devices."
             },
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 5,
             "size": "121,4 MB",
             "languages": "NL + 10",
@@ -883,7 +902,7 @@
                     }
                 }
             ],
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 2,
             "promo": {
                 "image": {
@@ -1141,7 +1160,7 @@
                 "nl": "Evenementen en activiteiten in Park Zuidbroek: kinderevents, festivals, thema-avonden en kerstmarkten in Apeldoorn.",
                 "en": "Events and activities in Park Zuidbroek: kids' events, festivals, theme nights and Christmas markets in Apeldoorn."
             },
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 1,
             "size": "23,1 MB",
             "languages": "EN",
@@ -1199,7 +1218,7 @@
                 "nl": "Doorzoek wereldwijd onderzeese kabels met gedetailleerde netwerk- en providerprofielen.",
                 "en": "Browse submarine cables worldwide with detailed network and provider profiles."
             },
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 15,
             "size": "15,3 MB",
             "languages": "EN",
@@ -1824,6 +1843,11 @@
             "storeText": {
                 "nl": "Met de Vlagdagen-app blijf je altijd op de hoogte van wanneer je de Belgische vlag mag uithangen. Of het nu gaat om Koningsdag of een speciale herdenking, onze app biedt een compleet overzicht van officiële vlagdagen in België.\n\nBelangrijkste functies:\n- Agenda-integratie: Voeg vlagdagen eenvoudig toe aan je persoonlijke agenda.\n- Vlagadvies: Bekijk live weersomstandigheden en krijg advies over vlaggen bij sterke wind.\n- FAQ en richtlijnen: Alles wat je moet weten over het correct uithangen van de vlag, van wimpel gebruik tot halfstok regels.\n\nMet een duidelijke interface en actuele informatie is dit de perfecte app om nationale en Koninklijke momenten te vieren. Download nu en toon je trots!",
                 "promo_nl": "Bekijk alle vlagmomenten, regels en weersadvies. Mis nooit een gelegenheid om de Nederlandse vlag uit te hangen"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/vlagdagen-be/promo-nl.webp"
+                }
             }
         },
         {
@@ -1840,7 +1864,7 @@
                 "nl": "Leer schaken op een eenvoudige manier. Met dark mode en verschillende bordthema's.",
                 "en": "Learn chess the easy way. With dark mode and several board themes."
             },
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 4,
             "size": "1,7 MB",
             "languages": "NL + 3",
@@ -1957,7 +1981,7 @@
             "added": "2026-11-13",
             "size": "2,9 MB",
             "languages": "NL + 1",
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2047,7 +2071,7 @@
                     "genre": "Nieuws"
                 }
             },
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2138,7 +2162,7 @@
                     "nl": "app-content/pasr-zakelijk/promo-nl.webp"
                 }
             },
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2229,7 +2253,7 @@
                 },
                 "show": true
             },
-            "rating": 5.0
+            "rating": 5
         },
         {
             "id": "homey-appstoreconnect",
@@ -3433,7 +3457,7 @@
             "links": {
                 "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.lifeliner/"
             },
-            "rating": 5.0,
+            "rating": 5,
             "history": [
                 {
                     "version": "6.1.3",
@@ -3736,7 +3760,7 @@
             "links": {
                 "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.knmi-weerwaarschuwing/"
             },
-            "rating": 5.0,
+            "rating": 5,
             "history": [
                 {
                     "version": "4.3.5",
