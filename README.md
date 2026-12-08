@@ -7,6 +7,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-apps-dark.svg"><img alt="ls ~/apps" src="assets/h-apps-light.svg" width="100%"></picture>
 
+<a href="https://apps.apple.com/nl/app/splitr-bon-delen/id6843274771"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-splitr-bon-delen-dark.svg"><img alt="Splitr: Bon delen — Bonnen-splitser" src="assets/app-splitr-bon-delen-light.svg" width="49%"></picture></a>
 <a href="https://apps.apple.com/us/app/bingrtrack/id6839515804"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-bingrtrack-dark.svg"><img alt="BingrTrack — Watch tracker for Bingr" src="assets/app-bingrtrack-light.svg" width="49%"></picture></a>
 <a href="https://apps.apple.com/nl/app/pasr-zakelijk/id6837907454"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-app-lrvdlinden-pasr-zakelijk-dark.svg"><img alt="Pasr Zakelijk — Business stamp card app" src="assets/app-app-lrvdlinden-pasr-zakelijk-light.svg" width="49%"></picture></a>
 <a href="https://apps.apple.com/us/app/112heli/id6834746641"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-112heli-dark.svg"><img alt="112Heli — Helikoptervolger" src="assets/app-112heli-light.svg" width="49%"></picture></a>

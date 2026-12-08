@@ -3,7 +3,7 @@
     "apps": [
         {
             "id": "app-lrvdlinden-jigglr",
-            "name": "Jigglr: Mouse mover",
+            "name": "Jigglr: Mouse Mover",
             "section": "ios",
             "status": "dev",
             "added": "2026-12-07",
@@ -63,7 +63,7 @@
             "size": "2,2 MB",
             "languages": "NL",
             "nlOnly": true,
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -242,6 +242,16 @@
             },
             "history": [
                 {
+                    "version": "2.0.7",
+                    "date": "2026-12-07",
+                    "notes": {
+                        "nl": "We werken A-Alerts regelmatig bij, zodat de app snel, stabiel en betrouwbaar blijft. In deze versie hebben we de snelheid en de stabiliteit verbeterd, de pushmeldingen betrouwbaarder gemaakt en kleine foutjes opgelost.\n\nWat is nieuw in versie 2.0.7:\n\n- Reistijden op de A1 en A50 rond Apeldoorn: zie per rijrichting hoe lang je onderweg bent en hoeveel vertraging er is (+ minuten). Zet de kaartlaag Verkeer aan om ze te zien.\n- Nieuwe widget Reistijden voor je beginscherm, toegangsscherm en Apple Watch. Je ziet in één oogopslag of het druk is op de A1 en A50.\n- Files worden nu berekend uit de nieuwste meetgegevens van de wegbeheerders.\n- Kleine verbeteringen en foutjes opgelost.\n\nTevreden over A-Alerts? Laat een beoordeling achter in de App Store, dat helpt ons enorm. Vragen of tips? Je vindt ons via Instellingen › Hulp in de app."
+                    },
+                    "_src": {
+                        "nl": "We werken A-Alerts regelmatig bij, zodat de app snel, stabiel en betrouwbaar blijft. In deze versie hebben we de snelheid en de stabiliteit verbeterd, de pushmeldingen betrouwbaarder gemaakt en kleine foutjes opgelost.\n\nWat is nieuw in versie 2.0.7:\n\n- Reistijden op de A1 en A50 rond Apeldoorn: zie per rijrichting hoe lang je onderweg bent en hoeveel vertraging er is (+ minuten). Zet de kaartlaag Verkeer aan om ze te zien.\n- Nieuwe widget Reistijden voor je beginscherm, toegangsscherm en Apple Watch. Je ziet in één oogopslag of het druk is op de A1 en A50.\n- Files worden nu berekend uit de nieuwste meetgegevens van de wegbeheerders.\n- Kleine verbeteringen en foutjes opgelost.\n\nTevreden over A-Alerts? Laat een beoordeling achter in de App Store, dat helpt ons enorm. Vragen of tips? Je vindt ons via Instellingen › Hulp in de app."
+                    }
+                },
+                {
                     "version": "2.0.6",
                     "date": "2026-12-06",
                     "notes": {
@@ -312,8 +322,8 @@
             "languages": "NL + 1",
             "nlOnly": true,
             "added": "2026-11-08",
-            "size": "26,5 MB",
-            "rating": 5,
+            "size": "26,8 MB",
+            "rating": 5.0,
             "reviews": 2,
             "featured": true,
             "storeShots": {
@@ -327,7 +337,7 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/96/81/e8968156-5109-acb6-a700-1ec95ab11e5b/07_statistieken_1206x2622.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/97/02/f49702e6-5324-874f-c2c7-aaae14201106/08_instellingen_1206x2622.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-06"
+                "date": "2026-12-07"
             },
             "storeText": {
                 "nl": "A-Alerts laat live zien wat er gebeurt in de gemeente Apeldoorn en Teuge: meldingen van brandweer, ambulance, politie en traumahelikopter, samen met NL-Alert, Burgernet, AMBER Alert, Vermist Kind Alert, VNOG-incidenten, KNMI-weerwaarschuwingen, het verkeer en het laatste nieuws.\n\nLIVE PAGER\n• Alle P2000-meldingen van 26 plaatsen en buurtschappen, per dag gegroepeerd\n• NL-Alert, Burgernet en VNOG-incidenten tussen de meldingen, met de tijd van de melding\n• KNMI-waarschuwing (code geel, oranje of rood) als balk bovenaan zolang hij geldt\n• Alle waarschuwingen van de laatste 30 dagen terug te lezen\n• Verberg meldingen die je al hebt gezien: ben je overal bij, dan zie je ‘Je bent helemaal bij’\n\nNIEUWS\n• Politieberichten over Apeldoorn, de dorpen en buurtschappen (bron politie.nl)\n• 112 Nieuws per plaats, met een link naar het volledige artikel\n• Liveblogs bij Burgernet, AMBER Alert, Vermist Kind Alert, NL-Alert en VNOG: een tijdlijn met het nieuwste bericht bovenaan\n\nAMBER ALERT EN VERMIST KIND ALERT\n• De oproepen van de politie bij een vermist kind, met foto en signalement zolang de oproep loopt\n• Eigen pushmelding, een balk bovenaan en een knop om direct te bellen\n• Na afloop verdwijnen foto en beschrijving automatisch\n\nVERKEER\n• Files, ongevallen, afsluitingen, werkzaamheden en vaste flitsers: op de A1, de A50 en in de dorpen\n• Met richting, traject en vertraging, elke minuut bijgewerkt\n\nVNOG-INCIDENTEN\n• Grote incidenten waarover de Veiligheidsregio Noord- en Oost-Gelderland bericht, met elke update, de GRIP en de afsluiting\n• Op de kaart gekoppeld aan de P2000-meldingen van het incident\n\nKAART MET LAGEN EN FILTERS\n• Filter met één tik op brandweer, ambulance, politie, traumaheli, Burgernet, NL-Alert en VNOG\n• Zet zelf aan of uit: verkeer, flitsers, KNMI-gebieden, grens werkgebied, kazernes, ziekenhuizen en vliegbases\n• Lifeliners, Medic 01, politiehelikopters, kustwacht en Nederlandse militaire toestellen live, met koers, hoogte en snelheid\n\nHELIKOPTERS EN VLIEGTUIGEN\n• Routespoor van deze vlucht, de laatste 30 minuten of 2 uur\n• Waarschijnlijke bestemming: het ziekenhuis of de basis waar hij naartoe vliegt, met aankomsttijd\n• Vluchten terugspelen op 30× tot 300× snelheid\n• Pushmelding wanneer een Lifeliner opstijgt voor een melding in Apeldoorn\n\nALLES OVER DE MELDING\n• Grote kaart met Look Around en 3D\n• Gealarmeerde kazernes met hun route en een geschatte aankomsttijd\n• De Lifeliner van de melding live op de kaart, met zijn route\n• Verloop: alle meldingen van hetzelfde incident als tijdlijn, de nieuwste bovenaan\n• Capcodes, voertuigen en het weer op het moment van de melding\n• Route via Apple Kaarten of Google Maps, en delen met één tik\n\nWAARSCHUWINGEN\n• Dezelfde detailpagina voor NL-Alert, Burgernet, VNOG en KNMI: kaart met gebied of plek, het bericht en het weer\n• KNMI zoals op knmi.nl: kop, omschrijving, risico's en advies, en het verloop per code\n• Het weer live bij een weercode; opgeheven waarschuwingen tonen code groen, met de code die gold\n\nPUSHMELDINGEN\n• Tot vijf meldingsprofielen met eigen plaatsen, disciplines, prioriteiten, waarschuwingen en tijden\n• Volg een capcode met een ster, bijvoorbeeld je eigen kazerne, ook buiten je plaatsen en straal\n• KNMI: ook een melding een uur voordat de code ingaat en als hij wordt opgeheven\n• Pushmelding met een kaartje van de plek en knoppen voor Bewaar en Apple Kaarten\n• Mijn buurt: alleen meldingen binnen een straal rond jou\n\nOVERAL\n• iPhone, iPad, Mac, Apple Watch en Apple TV (meldkamerweergave)\n• Widgets, iCloud-synchronisatie van je instellingen en Face ID-vergrendeling\n• Status van alle onderdelen in Instellingen en op a-alerts.nl/status\n\nGeen account nodig, geen advertenties en geen tracking.\n\nA-Alerts is onafhankelijk en geen officiële dienst van hulpdiensten of overheid. Niet alle meldingen gaan via P2000. Bel bij nood altijd 112.\n\nGemaakt door PixelForges. Meer apps van de ontwikkelaar vind je in de app onder Instellingen.",
@@ -449,7 +459,7 @@
             "size": "18,3 MB",
             "nlOnly": true,
             "added": "2026-11-02",
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 3,
             "featured": true,
             "storeShots": {
@@ -583,7 +593,7 @@
             },
             "languages": "NL + 32",
             "size": "33,7 MB",
-            "reviews": 11,
+            "reviews": 12,
             "rating": 4.8,
             "added": "2026-10-25",
             "featured": true,
@@ -652,12 +662,14 @@
                 "nl": "Live tv, films en series uit je eigen IPTV-abonnement of mediaserver. Ondersteunt Xtream Codes, M3U, MAC Portal, Plex, Jellyfin, Emby, Stremio, NAS via SMB en XMLTV. Met tv-gids, profielen, Multiview tot vier streams en synchronisatie tussen je apparaten.",
                 "en": "Live TV, movies and series from your own IPTV subscription or media server. Supports Xtream Codes, M3U, MAC Portal, Plex, Jellyfin, Emby, Stremio, NAS over SMB and XMLTV. With a TV guide, profiles, Multiview for up to four streams and sync across your devices."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 5,
             "size": "121,4 MB",
             "languages": "NL + 10",
             "links": {
                 "appstore": "https://apps.apple.com/nl/app/bingr/id6821401598",
+                "android": "https://beheer.bingr.online/dl.php?app=android",
+                "windows": "https://beheer.bingr.online/dl.php?app=windows",
                 "website": "https://bingr.online",
                 "testflight": "https://testflight.apple.com/join/JW915fdA"
             },
@@ -902,8 +914,8 @@
                     }
                 }
             ],
-            "rating": 5,
-            "reviews": 2,
+            "rating": 5.0,
+            "reviews": 3,
             "promo": {
                 "image": {
                     "nl": "app-content/healthsync/promo-nl.webp",
@@ -1160,7 +1172,7 @@
                 "nl": "Evenementen en activiteiten in Park Zuidbroek: kinderevents, festivals, thema-avonden en kerstmarkten in Apeldoorn.",
                 "en": "Events and activities in Park Zuidbroek: kids' events, festivals, theme nights and Christmas markets in Apeldoorn."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "size": "23,1 MB",
             "languages": "EN",
@@ -1218,8 +1230,8 @@
                 "nl": "Doorzoek wereldwijd onderzeese kabels met gedetailleerde netwerk- en providerprofielen.",
                 "en": "Browse submarine cables worldwide with detailed network and provider profiles."
             },
-            "rating": 5,
-            "reviews": 15,
+            "rating": 5.0,
+            "reviews": 16,
             "size": "15,3 MB",
             "languages": "EN",
             "links": {
@@ -1355,6 +1367,16 @@
             },
             "history": [
                 {
+                    "version": "2.0.2",
+                    "date": "2026-12-07",
+                    "notes": {
+                        "nl": "We blijven onze app continu verbeteren! Met iedere update maken we de app sneller, stabieler en gebruiksvriendelijker. We lossen problemen op, optimaliseren de prestaties en voegen regelmatig verbeteringen toe voor een nog fijnere ervaring."
+                    },
+                    "_src": {
+                        "nl": "We blijven onze app continu verbeteren! Met iedere update maken we de app sneller, stabieler en gebruiksvriendelijker. We lossen problemen op, optimaliseren de prestaties en voegen regelmatig verbeteringen toe voor een nog fijnere ervaring."
+                    }
+                },
+                {
                     "version": "2.0.1",
                     "date": "2026-11-02",
                     "notes": {
@@ -1407,7 +1429,7 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/f2/e0/02f2e0d4-ddbb-b6fb-9667-0728b20c42f2/03.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/f6/8e/d4f68e9c-7088-b1c3-6616-9d46b32c18c9/04.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-11-02"
+                "date": "2026-12-07"
             },
             "storeText": {
                 "nl": "Mag de vlag vandaag uit? Met Vlagdagen weet je het altijd. De app volgt de officiële vlaginstructie van de Rijksoverheid en geeft je op de ochtend van elke vlagdag een seintje.\n\nJA OF NEE, IN ÉÉN OOGOPSLAG\nOpen de app en je ziet het meteen: Ja. of Nee. Is het een vlagdag, dan zie je ook hoe de vlag hoort te hangen: in top, met de oranje wimpel, of halfstok.\n\nAUTOMATISCH EEN MELDING\nKies hoe laat je de melding wilt krijgen. Op elke vlagdag krijg je dan automatisch een seintje, ook als de app gesloten is. Wil je de vlag de avond ervoor al klaarleggen? Zet dan het extra seintje om 20:00 aan. Op 4 mei krijg je om 17:45 een herinnering om de vlag halfstok te hangen, en zie je hoe laat de zon ondergaat. Per vlagdag zet je de melding aan of uit.\n\nALLE VLAGDAGEN IN JE AGENDA\nMet één tik abonneer je op alle vlagdagen in Apple Agenda, Google Agenda of Outlook. Het abonnement werkt zichzelf elk jaar bij.\n\nALTIJD DE JUISTE DATUM\nValt een vlagdag op een zondag of een christelijke feestdag? Dan wordt de dag erna gevlagd. Koningsdag gaat dan naar zaterdag 26 april. Vlagdagen rekent dit voor elk jaar zelf uit en laat zien wanneer een datum is verschoven.\n\nAFTELKLOK EN WIDGETS\nZie hoeveel dagen, uren en minuten het nog duurt tot de volgende vlagdag. Met de widgets voor het beginscherm en het toegangsscherm zie je het zelfs zonder de app te openen.\n\nVLAGADVIES\nWaait het hard, regent het of onweert het? Vlagdagen kijkt naar het actuele weer en geeft advies over of je de vlag beter binnen kunt laten.\n\nHANDLEIDING EN FAQ\nStap voor stap: de vlag hijsen, halfstok vlaggen en de wimpel bevestigen. Plus antwoorden op de meestgestelde vragen. Mag je op zondag vlaggen? Mag de vlag ’s nachts blijven hangen? Wat doe je met meerdere vlaggen?\n\nDE VLAGDAGEN\n• Verjaardag prinses Beatrix (31 januari, met wimpel)\n• Koningsdag (27 april, met wimpel)\n• Dodenherdenking (4 mei, halfstok van 18:00 tot zonsondergang)\n• Bevrijdingsdag (5 mei)\n• Verjaardag koningin Máxima (17 mei, met wimpel)\n• Veteranendag (laatste zaterdag van juni)\n• Formeel einde Tweede Wereldoorlog (15 augustus)\n• Prinsjesdag (derde dinsdag van september, alleen in Den Haag)\n• Verjaardag prinses Catharina-Amalia (7 december, met wimpel)\n• Koninkrijksdag (15 december)\n\nPRIVACY\nVlagdagen verzamelt geen persoonsgegevens. Meldingen worden op je eigen iPhone of iPad ingepland.\n\nVlagdagen is geen app van de Rijksoverheid. Bron van de vlaginstructie: rijksoverheid.nl.",
@@ -1426,7 +1448,8 @@
                 "en": "Your Weekdot calendar in Homey: Flows for your appointments and daily agenda, plus a calendar widget."
             },
             "links": {
-                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.weekdot/"
+                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.weekdot/",
+                "homeyTest": "https://homey.app/nl-nl/app/nl.lrvdlinden.weekdot/Weekdot/test/"
             },
             "promo": {
                 "image": {
@@ -1436,6 +1459,30 @@
                 "show": true
             },
             "history": [
+                {
+                    "version": "1.0.9",
+                    "date": "2026-12-07",
+                    "notes": {
+                        "nl": "Widgets: kies tot drie agenda's per widget, de datum staat nu ook achter Vandaag en Morgen, de periode toont het jaar, en Minimaand heeft ‹ › om naar andere maanden te gaan (tik op de maandnaam om terug te gaan).",
+                        "en": "Widgets: choose up to three calendars per widget, the date now also shows after Today and Tomorrow, the date range shows the year, and Mini Month has ‹ › to go to other months (tap the month name to go back)."
+                    },
+                    "_src": {
+                        "nl": "Widgets: kies tot drie agenda's per widget, de datum staat nu ook achter Vandaag en Morgen, de periode toont het jaar, en Minimaand heeft ‹ › om naar andere maanden te gaan (tik op de maandnaam om terug te gaan).",
+                        "en": "Widgets: choose up to three calendars per widget, the date now also shows after Today and Tomorrow, the date range shows the year, and Mini Month has ‹ › to go to other months (tap the month name to go back)."
+                    }
+                },
+                {
+                    "version": "1.0.8",
+                    "date": "2026-12-07",
+                    "notes": {
+                        "nl": "Nieuwe actiekaart: zet vanuit een Flow of Advanced Flow een afspraak in een van je agenda's (titel, datum, tijd, duur of hele dag, locatie, notitie; tags werken in elk veld). Weekdot 1.0.7 of nieuwer op je iPhone, iPad of Mac zet hem erin bij de volgende synchronisatie. Nieuwe triggers melden wanneer hij is toegevoegd of waarom dat niet lukte.",
+                        "en": "New action card: add an event to one of your calendars from a Flow or Advanced Flow (title, date, time, duration or all day, location, notes; tags work in every field). Weekdot 1.0.7 or later on your iPhone, iPad or Mac adds it at its next sync. New triggers tell you when it was added or why it could not be."
+                    },
+                    "_src": {
+                        "nl": "Nieuwe actiekaart: zet vanuit een Flow of Advanced Flow een afspraak in een van je agenda's (titel, datum, tijd, duur of hele dag, locatie, notitie; tags werken in elk veld). Weekdot 1.0.7 of nieuwer op je iPhone, iPad of Mac zet hem erin bij de volgende synchronisatie. Nieuwe triggers melden wanneer hij is toegevoegd of waarom dat niet lukte.",
+                        "en": "New action card: add an event to one of your calendars from a Flow or Advanced Flow (title, date, time, duration or all day, location, notes; tags work in every field). Weekdot 1.0.7 or later on your iPhone, iPad or Mac adds it at its next sync. New triggers tell you when it was added or why it could not be."
+                    }
+                },
                 {
                     "version": "1.0.7",
                     "date": "2026-11-20",
@@ -1528,28 +1575,6 @@
                     },
                     "_src": {
                         "en": "Support Homey internationalization"
-                    }
-                },
-                {
-                    "version": "0.0.4",
-                    "date": "2026-10-30",
-                    "notes": {
-                        "en": "App icon",
-                        "nl": "App-icoon"
-                    },
-                    "_src": {
-                        "en": "App icon"
-                    }
-                },
-                {
-                    "version": "0.0.3",
-                    "date": "2026-10-30",
-                    "notes": {
-                        "en": "Fix homey auth",
-                        "nl": "Homey-authenticatie repareren"
-                    },
-                    "_src": {
-                        "en": "Fix homey auth"
                     }
                 }
             ],
@@ -1795,7 +1820,8 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-weekdot/161566",
                 "category": "tools",
-                "live": "1.0.7"
+                "live": "1.0.7",
+                "test": "1.1.0"
             },
             "added": "2026-10-30"
         },
@@ -1864,7 +1890,7 @@
                 "nl": "Leer schaken op een eenvoudige manier. Met dark mode en verschillende bordthema's.",
                 "en": "Learn chess the easy way. With dark mode and several board themes."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 4,
             "size": "1,7 MB",
             "languages": "NL + 3",
@@ -1981,7 +2007,7 @@
             "added": "2026-11-13",
             "size": "2,9 MB",
             "languages": "NL + 1",
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2067,11 +2093,11 @@
             "languages": "NL",
             "chart": {
                 "nl": {
-                    "rank": 38,
+                    "rank": 43,
                     "genre": "Nieuws"
                 }
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2162,7 +2188,7 @@
                     "nl": "app-content/pasr-zakelijk/promo-nl.webp"
                 }
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2253,7 +2279,56 @@
                 },
                 "show": true
             },
-            "rating": 5
+            "rating": 5.0
+        },
+        {
+            "id": "splitr-bon-delen",
+            "name": "Splitr: Bon delen",
+            "section": "ios",
+            "status": "live",
+            "description": {
+                "nl": "Splitr verdeelt een restaurantrekening eerlijk tot op de cent. Je scant de bon, wijst aan wie wat had en stuurt iedereen een eigen betaalverzoek via Tikkie of je bankapp."
+            },
+            "links": {
+                "appstore": "https://apps.apple.com/nl/app/splitr-bon-delen/id6843274771"
+            },
+            "history": [
+                {
+                    "version": "1.0.0",
+                    "date": "2026-12-07",
+                    "notes": []
+                }
+            ],
+            "added": "2026-12-07",
+            "nlOnly": true,
+            "category": "finance",
+            "platforms": [
+                "iPhone",
+                "iPad",
+                "Apple Watch"
+            ],
+            "icon": "img/splitr-bon-delen.png",
+            "subtitle": {
+                "nl": "Bonnen-splitser"
+            },
+            "size": "3,4 MB",
+            "languages": "NL + 2",
+            "storeShots": {
+                "nl": [
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/0f/49/380f49b7-50e6-4b9a-40fb-bb79a180d262/01_dashboard_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/eb/e8/e8ebe809-76b6-23ae-936b-de77c9967508/02_bon-scannen_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/46/d1/cd46d1bd-44ca-0179-3871-cf5d1852819a/03_wie-had-wat_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/7a/07/a47a0718-8b6d-93cb-5144-482f3047a39b/04_tikkie-per-persoon_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/68/b1/5368b168-6418-18f9-bd53-bfe7ad7ea612/05_per-persoon_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/d2/d8/83d2d8f1-c9ed-02c1-1e26-6c58644a5482/06_betaalapp_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/5d/b9/8c5db909-b457-6d02-224f-77428c60e35d/07_verwijderen_1206x2622.png/1290x2796bb.jpg"
+                ],
+                "date": "2026-12-07"
+            },
+            "storeText": {
+                "nl": "Uit eten met vrienden? Splitr verdeelt de rekening eerlijk, tot op de cent. Scan de bon, tik aan wie wat had en stuur iedereen een eigen betaalverzoek.\n\n• Scan, foto of PDF: scan een papieren bon of open een foto of PDF van een online bon. Splitr leest elke regel op je telefoon zelf.\n• Tik aan wie wat had: gedeelde gerechten worden gelijk verdeeld, de fooi naar verhouding van wat ieder had.\n• Een eigen Tikkie per persoon: Splitr kopieert het bedrag en opent Tikkie of je bankapp (ING, Rabobank, ABN AMRO, bunq, KBC of Belfius). Terug in Splitr plak je de link met één tik bij de goede persoon.\n• Eén bericht voor de groep: met ieders bedrag en eigen link, te delen via WhatsApp of elke andere app.\n• Bijhouden wie betaald heeft: vink betalingen af en zie op het dashboard wat nog openstaat, over al je bonnen samen.\n• Per persoon: alle open bonnen van iemand, alles in één keer afvinken of een herinnering sturen.\n• Herinneringen: een melding op je eigen telefoon als iemand na een paar dagen nog niet betaald heeft.\n• Opruimen: bonnen verwijderen, of iemand uit één bon of uit al je bonnen halen.\n• Apple Watch en widget: zie in één oogopslag wat je nog moet ontvangen en vink af vanaf je pols.\n• Delen-extensie: deel een bon direct vanuit Mail of Safari met Splitr.\n• Gesynchroniseerd via iCloud, zonder account. Vergrendel de app als je wilt met Face ID.\n\nPrivacy: Splitr verzamelt geen gegevens. Er is geen account, geen eigen server, geen reclame en geen tracking. Je bonnen staan alleen in je eigen iCloud. Splitr logt nergens in: het betaalverzoek maak je zelf in je eigen app.\n\nSplitr is gratis en gemaakt voor Nederland en België. Tikkie is een merk van ABN AMRO; Splitr is daar niet aan verbonden.\n\nMeer apps van de ontwikkelaar vind je op lrvdlinden.app.",
+                "promo_nl": "Scan de bon, tik aan wie wat had en stuur iedereen een eigen Tikkie. Splitr houdt bij wie al betaald heeft, tot op de cent."
+            }
         },
         {
             "id": "homey-appstoreconnect",
@@ -3457,7 +3532,7 @@
             "links": {
                 "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.lifeliner/"
             },
-            "rating": 5,
+            "rating": 5.0,
             "history": [
                 {
                     "version": "6.1.3",
@@ -3760,7 +3835,7 @@
             "links": {
                 "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.knmi-weerwaarschuwing/"
             },
-            "rating": 5,
+            "rating": 5.0,
             "history": [
                 {
                     "version": "4.3.5",
