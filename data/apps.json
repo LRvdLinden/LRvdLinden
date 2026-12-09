@@ -603,7 +603,7 @@
             },
             "languages": "NL + 32",
             "size": "33,7 MB",
-            "reviews": 12,
+            "reviews": 13,
             "rating": 4.8,
             "added": "2026-10-25",
             "featured": true,
@@ -894,6 +894,17 @@
             },
             "history": [
                 {
+                    "version": "1.0.3",
+                    "date": "2026-12-08",
+                    "notes": {
+                        "en": "We're constantly working to make our app even better! With every update, we focus on improving speed, stability, and usability. We fix bugs, optimize performance, and regularly introduce enhancements to deliver an even better experience.",
+                        "nl": "We werken er constant aan om onze app nog beter te maken! Bij elke update richten we ons op het verbeteren van snelheid, stabiliteit en gebruiksgemak. We herstellen bugs, optimaliseren de prestaties en voegen regelmatig verbeteringen toe, zodat je een nog betere ervaring krijgt."
+                    },
+                    "_src": {
+                        "en": "We're constantly working to make our app even better! With every update, we focus on improving speed, stability, and usability. We fix bugs, optimize performance, and regularly introduce enhancements to deliver an even better experience."
+                    }
+                },
+                {
                     "version": "1.0.2",
                     "date": "2026-11-02",
                     "notes": {
@@ -936,26 +947,30 @@
             "added": "2026-10-24",
             "storeShots": {
                 "nl": [
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/15/2f/7c152f79-6913-5c81-3be8-4219dfd507e5/01.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/18/e6/4f18e6ee-822c-586a-f21b-deb51294dcc6/02.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/11/e2/6a11e2aa-ef93-83df-b009-d05a43b308bc/03.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/55/2c/24552c9b-c514-163e-ce38-e8157e8175d6/06.png/1290x2796bb.jpg"
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/98/0a/0b980a36-e951-f7a4-2e2b-092839b1797a/01.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/6e/ef/3c6eef06-b6ab-0a6c-5dfb-ac5f00a9ee36/02.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/75/83/dc758305-ed65-7e44-1c11-ef129e7b90d9/03.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4c/f7/20/4cf720fd-7f96-ce44-b3f1-15aebb79d275/04.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/51/b4/4d51b412-4c8f-d3e6-6234-9fb279d72cad/05.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/d8/92/c2d89252-09d2-7e8a-c306-b9e03e20821b/06.png/1290x2796bb.jpg"
                 ],
                 "en": [
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/15/2f/7c152f79-6913-5c81-3be8-4219dfd507e5/01.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/18/e6/4f18e6ee-822c-586a-f21b-deb51294dcc6/02.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/11/e2/6a11e2aa-ef93-83df-b009-d05a43b308bc/03.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/55/2c/24552c9b-c514-163e-ce38-e8157e8175d6/06.png/1290x2796bb.jpg"
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/98/0a/0b980a36-e951-f7a4-2e2b-092839b1797a/01.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/6e/ef/3c6eef06-b6ab-0a6c-5dfb-ac5f00a9ee36/02.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/75/83/dc758305-ed65-7e44-1c11-ef129e7b90d9/03.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4c/f7/20/4cf720fd-7f96-ce44-b3f1-15aebb79d275/04.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/51/b4/4d51b412-4c8f-d3e6-6234-9fb279d72cad/05.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/d8/92/c2d89252-09d2-7e8a-c306-b9e03e20821b/06.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-11-02"
+                "date": "2026-12-08"
             },
             "storeText": {
-                "en": "HealthSync connects the health data on your iPhone to your Homey smart home. Steps, heart rate, sleep, workouts, blood oxygen and more than 180 other data types arrive in Homey as live values, so your home can respond to how you are doing.\n\nWHAT YOU CAN DO\n- Turn on the bedroom lights softly when you wake up\n- Start the coffee machine when your sleep is over\n- Play a sound when you close all three Activity rings\n- Get a notification when your heart rate goes above a value you choose\n- Show beautiful health widgets on your Homey dashboard\n- Keep history in Homey Insights\n\nHOW IT WORKS\n1. Install the free Apple Health app on your Homey and add the device.\n2. Copy the private Sync URL from the device settings.\n3. Paste it into Health Sync and choose which health data you want to share.\nThat's it. HealthSync sends new values to your Homey automatically.\n\nAUTOMATIC SYNC\nChoose to sync every 5, 10, 15, 20, 30 or 60 minutes. Heart rate, sleep and workouts are also sent as soon as iOS reports new data. iOS decides the exact moment of background syncs, depending on battery and usage.\n\n180+ HEALTH DATA TYPES\nActivity, heart, sleep, vitals, body measurements, nutrition, mindfulness, cycle tracking, hearing, mobility and workouts. You decide which types are shared.\n\nPRIVATE BY DESIGN\n- Read-only: Health Sync never writes or changes your health data\n- Data goes directly from your iPhone to your own Homey over HTTPS\n- No developer servers, no accounts, no ads, no analytics, no tracking\n- Your Sync URL is stored only in the iOS Keychain\n\nALSO\n- Light and dark mode\n- Available in 13 languages\n- Made by a Homey user, for Homey users\n\nREQUIREMENTS\n- A Homey Pro (2019 or later) or Homey Cloud\n- The free \"Apple Health\" app for Homey, available in the Homey App Store\n- iPhone with iOS 17 or later\n\nHealthSync is not a medical device and must not be used for diagnosis, treatment or emergencies. HealthSync is an independent app and is not affiliated with Apple Inc. or Athom B.V. Homey is a trademark of Athom B.V.",
+                "en": "HealthLink connects the health data on your iPhone to your Homey smart home. Steps, heart rate, sleep, workouts, blood oxygen and more than 180 other data types arrive in Homey as live values, so your home can respond to how you are doing.\n\nWHAT YOU CAN DO\n• Turn on the bedroom lights softly when you wake up\n• Start the coffee machine when your sleep is over\n• Play a sound when you close all three Activity rings\n• Get a notification when your heart rate goes above a value you choose\n• Show beautiful health widgets on your Homey dashboard\n• Keep history in Homey Insights\n\nHOW IT WORKS\n1. Install the free Apple Health app on your Homey and add the device.\n2. Copy the private Sync URL from the device settings.\n3. Paste it into HealthLink and choose which health data you want to share.\nThat's it. HealthLink sends new values to your Homey automatically.\n\nAUTOMATIC SYNC\nChoose to sync every 5, 10, 15, 20, 30 or 60 minutes. Heart rate, sleep and workouts are also sent as soon as iOS reports new data. iOS decides the exact moment of background syncs, depending on battery and usage.\n\n180+ HEALTH DATA TYPES\nActivity, heart, sleep, vitals, body measurements, nutrition, mindfulness, cycle tracking, hearing, mobility and workouts. You decide which types are shared.\n\nPRIVATE BY DESIGN\n• Read-only: HealthLink never writes or changes your health data\n• Data goes directly from your iPhone to your own Homey over HTTPS\n• No developer servers, no accounts, no ads, no analytics, no tracking\n• Your Sync URL is stored only in the iOS Keychain\n\nALSO\n• Light and dark mode\n• Available in 13 languages\n• Made by a Homey user, for Homey users\n\nREQUIREMENTS\n• A Homey Pro (2019 or later) or Homey Cloud\n• The free \"Apple Health\" app for Homey, available in the Homey App Store\n• iPhone with iOS 17 or later\n\nHealthLink is not a medical device and must not be used for diagnosis, treatment or emergencies. HealthLink is an independent app and is not affiliated with Apple Inc. or Athom B.V. Homey is a trademark of Athom B.V.",
                 "promo_en": "Steps, heart rate, sleep, workouts and 180+ health values in your Homey. Now with more accurate sleep tracking, just like Apple Health shows it.",
-                "nl": "HealthSync verbindt de gezondheidsgegevens op je iPhone met je Homey smart home. Stappen, hartslag, slaap, trainingen, zuurstofverzadiging in het bloed en meer dan 180 andere gegevenstypen komen als live waarden in Homey terecht, zodat je woning kan reageren op hoe het met je gaat.\n\nWAT JE KUNT DOEN\n- Zet de slaapkamerlampen zachtjes aan wanneer je wakker wordt\n- Start het koffiezetapparaat zodra je slaap voorbij is\n- Speel een geluid af wanneer je alle drie de Activiteitsringen sluit\n- Ontvang een melding wanneer je hartslag boven een waarde komt die je zelf kiest\n- Toon mooie gezondheidswidgets op je Homey-dashboard\n- Bewaar geschiedenis in Homey Insights\n\nHOE HET WERKT\n1. Installeer de gratis Apple Health-app op je Homey en voeg het apparaat toe.\n2. Kopieer de privé Sync-URL uit de apparaatinstellingen.\n3. Plak deze in Health Sync en kies welke gezondheidsgegevens je wilt delen.\nDat is alles. HealthSync stuurt nieuwe waarden automatisch naar je Homey.\n\nAUTOMATISCH SYNCHRONISEREN\nKies om elke 5, 10, 15, 20, 30 of 60 minuten te synchroniseren. Hartslag, slaap en trainingen worden ook verstuurd zodra iOS nieuwe gegevens meldt. iOS bepaalt het exacte moment van synchronisatie op de achtergrond, afhankelijk van batterij en gebruik.\n\n180+ GEZONDHEIDSGEGEVENSTYPEN\nActiviteit, hart, slaap, vitale functies, lichaamsmetingen, voeding, mindfulness, cyclusregistratie, gehoor, mobiliteit en trainingen. Jij bepaalt welke typen worden gedeeld.\n\nPRIVÉ BIJ ONTWERP\n- Alleen-lezen: Health Sync schrijft of wijzigt je gezondheidsgegevens nooit\n- Gegevens gaan rechtstreeks van je iPhone naar je eigen Homey via HTTPS\n- Geen servers van ontwikkelaars, geen accounts, geen advertenties, geen analyse, geen tracking\n- Je Sync-URL wordt alleen opgeslagen in de iOS-sleutelhanger\n\nOOK\n- Lichte en donkere modus\n- Beschikbaar in 13 talen\n- Gemaakt door een Homey-gebruiker, voor Homey-gebruikers\n\nVEREISTEN\n- Een Homey Pro (2019 of nieuwer) of Homey Cloud\n- De gratis app \"Apple Health\" voor Homey, beschikbaar in de Homey App Store\n- iPhone met iOS 17 of nieuwer\n\nHealthSync is geen medisch hulpmiddel en mag niet worden gebruikt voor diagnose, behandeling of noodgevallen. HealthSync is een onafhankelijke app en is niet verbonden met Apple Inc. of Athom B.V. Homey is een handelsmerk van Athom B.V.",
                 "promo_nl": "Stappen, hartslag, slaap, trainingen en meer dan 180 gezondheidswaarden in je Homey. Nu met nauwkeurigere slaapregistratie, precies zoals Apple Health die toont.",
+                "nl": "HealthLink verbindt de gezondheidsdata op je iPhone met je Homey smart home. Stappen, hartslag, slaap, trainingen, zuurstofgehalte in het bloed en meer dan 180 andere datatypes komen als live waarden in Homey binnen, zodat je huis kan reageren op hoe het met je gaat.\n\nWAT JE KUNT DOEN\n• Zet de slaapkamerlampen zacht aan wanneer je wakker wordt\n• Start de koffiemachine zodra je slaap voorbij is\n• Speel een geluid af wanneer je alle drie je Activiteitsringen sluit\n• Ontvang een melding wanneer je hartslag boven een waarde komt die je zelf kiest\n• Toon mooie gezondheidswidgets op je Homey-dashboard\n• Bewaar geschiedenis in Homey Insights\n\nHOE HET WERKT\n1. Installeer de gratis Apple Health-app op je Homey en voeg het apparaat toe.\n2. Kopieer de privé Sync URL uit de apparaatinstellingen.\n3. Plak deze in HealthLink en kies welke gezondheidsdata je wilt delen.\nDat is alles. HealthLink stuurt nieuwe waarden automatisch naar je Homey.\n\nAUTOMATISCH SYNCHRONISEREN\nKies om te synchroniseren elke 5, 10, 15, 20, 30 of 60 minuten. Hartslag, slaap en trainingen worden ook direct verzonden zodra iOS nieuwe data meldt. iOS bepaalt het exacte moment van synchronisaties op de achtergrond, afhankelijk van batterij en gebruik.\n\n180+ GEZONDHEIDSDATATYPES\nActiviteit, hart, slaap, vitale functies, lichaamsmetingen, voeding, mindfulness, cyclusregistratie, gehoor, mobiliteit en trainingen. Jij bepaalt welke datatypes worden gedeeld.\n\nPRIVÉ BY DESIGN\n• Alleen-lezen: HealthLink schrijft of wijzigt nooit je gezondheidsdata\n• Data gaat rechtstreeks van je iPhone naar je eigen Homey via HTTPS\n• Geen servers van ontwikkelaars, geen accounts, geen advertenties, geen analytics, geen tracking\n• Je Sync URL wordt alleen opgeslagen in de iOS Keychain\n\nOOK\n• Lichte en donkere modus\n• Beschikbaar in 13 talen\n• Gemaakt door een Homey-gebruiker, voor Homey-gebruikers\n\nVEREISTEN\n• Een Homey Pro (2019 of nieuwer) of Homey Cloud\n• De gratis \"Apple Health\"-app voor Homey, beschikbaar in de Homey App Store\n• iPhone met iOS 17 of nieuwer\n\nHealthLink is geen medisch hulpmiddel en mag niet worden gebruikt voor diagnose, behandeling of noodgevallen. HealthLink is een onafhankelijke app en is niet verbonden met Apple Inc. of Athom B.V. Homey is een handelsmerk van Athom B.V.",
                 "_src": {
-                    "nl": "HealthSync connects the health data on your iPhone to your Homey smart home. Steps, heart rate, sleep, workouts, blood oxygen and more than 180 other data types arrive in Homey as live values, so your home can respond to how you are doing.\n\nWHAT YOU CAN DO\n- Turn on the bedroom lights softly when you wake up\n- Start the coffee machine when your sleep is over\n- Play a sound when you close all three Activity rings\n- Get a notification when your heart rate goes above a value you choose\n- Show beautiful health widgets on your Homey dashboard\n- Keep history in Homey Insights\n\nHOW IT WORKS\n1. Install the free Apple Health app on your Homey and add the device.\n2. Copy the private Sync URL from the device settings.\n3. Paste it into Health Sync and choose which health data you want to share.\nThat's it. HealthSync sends new values to your Homey automatically.\n\nAUTOMATIC SYNC\nChoose to sync every 5, 10, 15, 20, 30 or 60 minutes. Heart rate, sleep and workouts are also sent as soon as iOS reports new data. iOS decides the exact moment of background syncs, depending on battery and usage.\n\n180+ HEALTH DATA TYPES\nActivity, heart, sleep, vitals, body measurements, nutrition, mindfulness, cycle tracking, hearing, mobility and workouts. You decide which types are shared.\n\nPRIVATE BY DESIGN\n- Read-only: Health Sync never writes or changes your health data\n- Data goes directly from your iPhone to your own Homey over HTTPS\n- No developer servers, no accounts, no ads, no analytics, no tracking\n- Your Sync URL is stored only in the iOS Keychain\n\nALSO\n- Light and dark mode\n- Available in 13 languages\n- Made by a Homey user, for Homey users\n\nREQUIREMENTS\n- A Homey Pro (2019 or later) or Homey Cloud\n- The free \"Apple Health\" app for Homey, available in the Homey App Store\n- iPhone with iOS 17 or later\n\nHealthSync is not a medical device and must not be used for diagnosis, treatment or emergencies. HealthSync is an independent app and is not affiliated with Apple Inc. or Athom B.V. Homey is a trademark of Athom B.V.",
+                    "nl": "HealthLink connects the health data on your iPhone to your Homey smart home. Steps, heart rate, sleep, workouts, blood oxygen and more than 180 other data types arrive in Homey as live values, so your home can respond to how you are doing.\n\nWHAT YOU CAN DO\n• Turn on the bedroom lights softly when you wake up\n• Start the coffee machine when your sleep is over\n• Play a sound when you close all three Activity rings\n• Get a notification when your heart rate goes above a value you choose\n• Show beautiful health widgets on your Homey dashboard\n• Keep history in Homey Insights\n\nHOW IT WORKS\n1. Install the free Apple Health app on your Homey and add the device.\n2. Copy the private Sync URL from the device settings.\n3. Paste it into HealthLink and choose which health data you want to share.\nThat's it. HealthLink sends new values to your Homey automatically.\n\nAUTOMATIC SYNC\nChoose to sync every 5, 10, 15, 20, 30 or 60 minutes. Heart rate, sleep and workouts are also sent as soon as iOS reports new data. iOS decides the exact moment of background syncs, depending on battery and usage.\n\n180+ HEALTH DATA TYPES\nActivity, heart, sleep, vitals, body measurements, nutrition, mindfulness, cycle tracking, hearing, mobility and workouts. You decide which types are shared.\n\nPRIVATE BY DESIGN\n• Read-only: HealthLink never writes or changes your health data\n• Data goes directly from your iPhone to your own Homey over HTTPS\n• No developer servers, no accounts, no ads, no analytics, no tracking\n• Your Sync URL is stored only in the iOS Keychain\n\nALSO\n• Light and dark mode\n• Available in 13 languages\n• Made by a Homey user, for Homey users\n\nREQUIREMENTS\n• A Homey Pro (2019 or later) or Homey Cloud\n• The free \"Apple Health\" app for Homey, available in the Homey App Store\n• iPhone with iOS 17 or later\n\nHealthLink is not a medical device and must not be used for diagnosis, treatment or emergencies. HealthLink is an independent app and is not affiliated with Apple Inc. or Athom B.V. Homey is a trademark of Athom B.V.",
                     "promo_nl": "Steps, heart rate, sleep, workouts and 180+ health values in your Homey. Now with more accurate sleep tracking, just like Apple Health shows it."
                 }
             }
@@ -1470,6 +1485,18 @@
             },
             "history": [
                 {
+                    "version": "1.1.0",
+                    "date": "2026-12-07",
+                    "notes": {
+                        "nl": "Weekdot is nu ook beschikbaar voor Android. De instellingenpagina, meldingen en widgets noemen nu ook Android, naast iPhone, iPad en Mac.",
+                        "en": "Weekdot is now also available for Android. The settings page, messages and widgets now mention Android too, next to iPhone, iPad and Mac."
+                    },
+                    "_src": {
+                        "nl": "Weekdot is nu ook beschikbaar voor Android. De instellingenpagina, meldingen en widgets noemen nu ook Android, naast iPhone, iPad en Mac.",
+                        "en": "Weekdot is now also available for Android. The settings page, messages and widgets now mention Android too, next to iPhone, iPad and Mac."
+                    }
+                },
+                {
                     "version": "1.0.9",
                     "date": "2026-12-07",
                     "notes": {
@@ -1575,17 +1602,6 @@
                     "_src": {
                         "en": "First release"
                     }
-                },
-                {
-                    "version": "0.0.7",
-                    "date": "2026-10-31",
-                    "notes": {
-                        "en": "Support Homey internationalization",
-                        "nl": "Ondersteuning voor Homey-internationalisering"
-                    },
-                    "_src": {
-                        "en": "Support Homey internationalization"
-                    }
                 }
             ],
             "homey": {
@@ -1596,8 +1612,8 @@
                             "nl": "Agenda",
                             "en": "Agenda"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/agenda/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/agenda/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/agenda/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/agenda/preview-dark.png"
                     },
                     {
                         "id": "countdown",
@@ -1605,8 +1621,8 @@
                             "nl": "Aftellen",
                             "en": "Countdown"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/countdown/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/countdown/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/countdown/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/countdown/preview-dark.png"
                     },
                     {
                         "id": "free_busy",
@@ -1614,8 +1630,8 @@
                             "nl": "Vrij of bezet",
                             "en": "Free or busy"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/free_busy/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/free_busy/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/free_busy/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/free_busy/preview-dark.png"
                     },
                     {
                         "id": "month",
@@ -1623,8 +1639,8 @@
                             "nl": "Minimaand",
                             "en": "Mini month"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/month/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/month/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/month/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/month/preview-dark.png"
                     },
                     {
                         "id": "month_list",
@@ -1632,8 +1648,8 @@
                             "nl": "Maandoverzicht",
                             "en": "Month overview"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/month_list/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/month_list/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/month_list/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/month_list/preview-dark.png"
                     },
                     {
                         "id": "next_call",
@@ -1641,8 +1657,8 @@
                             "nl": "Volgend videogesprek",
                             "en": "Next video call"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/next_call/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/next_call/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/next_call/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/next_call/preview-dark.png"
                     },
                     {
                         "id": "next_event",
@@ -1650,8 +1666,8 @@
                             "nl": "Volgende afspraak",
                             "en": "Next event"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/next_event/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/next_event/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/next_event/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/next_event/preview-dark.png"
                     },
                     {
                         "id": "timeline",
@@ -1659,8 +1675,8 @@
                             "nl": "Tijdlijn van vandaag",
                             "en": "Today's timeline"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/timeline/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/timeline/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/timeline/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/timeline/preview-dark.png"
                     },
                     {
                         "id": "week",
@@ -1668,8 +1684,8 @@
                             "nl": "Deze week",
                             "en": "This week"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/week/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/week/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/week/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/week/preview-dark.png"
                     },
                     {
                         "id": "week_list",
@@ -1677,8 +1693,8 @@
                             "nl": "Weekoverzicht",
                             "en": "Week overview"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/week_list/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/14/696c0f62-8290-4a98-b08f-fbd69ef5b82b/widgets/week_list/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/week_list/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/week_list/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -1709,6 +1725,20 @@
                             "title": {
                                 "nl": "Een videogesprek begint over … minuten",
                                 "en": "A video call starts in … minutes"
+                            }
+                        },
+                        {
+                            "id": "event_create_failed",
+                            "title": {
+                                "nl": "Een afspraak uit een Flow kon niet worden toegevoegd",
+                                "en": "An event from a Flow could not be added"
+                            }
+                        },
+                        {
+                            "id": "event_created",
+                            "title": {
+                                "nl": "Een afspraak uit een Flow staat in de agenda",
+                                "en": "An event from a Flow was added to the calendar"
                             }
                         },
                         {
@@ -1807,6 +1837,13 @@
                     ],
                     "actions": [
                         {
+                            "id": "create_event",
+                            "title": {
+                                "nl": "Zet een afspraak in een agenda",
+                                "en": "Add an event to a calendar"
+                            }
+                        },
+                        {
                             "id": "get_agenda",
                             "title": {
                                 "nl": "Haal de agenda op",
@@ -1830,8 +1867,8 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-weekdot/161566",
                 "category": "tools",
-                "live": "1.0.7",
-                "test": "1.1.0"
+                "live": "1.1.0",
+                "test": "1.1.1"
             },
             "added": "2026-10-30"
         },
@@ -1884,7 +1921,9 @@
                 "image": {
                     "nl": "app-content/vlagdagen-be/promo-nl.webp"
                 }
-            }
+            },
+            "rating": 5.0,
+            "reviews": 1
         },
         {
             "id": "simple-chess",
