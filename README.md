@@ -7,6 +7,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-apps-dark.svg"><img alt="ls ~/apps" src="assets/h-apps-light.svg" width="100%"></picture>
 
+<a href="https://apps.apple.com/us/app/docr-document-scanning/id6844955220"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-docr-document-scanning-dark.svg"><img alt="Docr: Document Scanning — Document Scanner" src="assets/app-docr-document-scanning-light.svg" width="49%"></picture></a>
 <a href="https://apps.apple.com/nl/app/splitr-bon-delen/id6843274771"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-splitr-bon-delen-dark.svg"><img alt="Splitr: Bon delen — Bonnen-splitser" src="assets/app-splitr-bon-delen-light.svg" width="49%"></picture></a>
 <a href="https://lrvdlinden.app/en/app/jigglr-mouse-mover/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-jigglr-dark.svg"><img alt="Jigglr: Mouse Mover — Houd je Mac of Pc wakker en actief" src="assets/app-jigglr-light.svg" width="49%"></picture></a>
 <a href="https://apps.apple.com/us/app/bingrtrack/id6839515804"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-bingrtrack-dark.svg"><img alt="BingrTrack — Watch tracker for Bingr" src="assets/app-bingrtrack-light.svg" width="49%"></picture></a>

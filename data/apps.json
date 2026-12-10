@@ -5,7 +5,7 @@
             "id": "jigglr",
             "name": "Jigglr: Mouse Mover",
             "section": "ios",
-            "status": "dev",
+            "status": "beta",
             "added": "2026-12-07",
             "category": "utilities",
             "platforms": [
@@ -73,7 +73,7 @@
             "size": "2,2 MB",
             "languages": "NL",
             "nlOnly": true,
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -333,7 +333,7 @@
             "nlOnly": true,
             "added": "2026-11-08",
             "size": "26,8 MB",
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 2,
             "featured": true,
             "storeShots": {
@@ -469,7 +469,7 @@
             "size": "18,3 MB",
             "nlOnly": true,
             "added": "2026-11-02",
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 3,
             "featured": true,
             "storeShots": {
@@ -513,6 +513,28 @@
                 "appstore": "https://apps.apple.com/us/app/weekdot/id6826670273"
             },
             "history": [
+                {
+                    "version": "1.0.10",
+                    "date": "2026-12-09",
+                    "notes": {
+                        "en": "What's new in Weekdot\n\n• Alerts per calendar: choose in Settings › Notifications › Weekdot Alerts which calendars Weekdot alerts you for, or switch it right in the calendar itself. All calendars are on by default, new ones too.\n• Date & Clock widget: today's date and the time with seconds, with your next events. Also on the Lock Screen.\n• Choose 24-hour or 12-hour time (AM/PM) in Settings › More › Time, for the whole app and the widgets.\n• Homey: events you create with a Flow in Homey are added by Weekdot to the calendar you choose.\n• Update notification: when a new version of Weekdot is in the App Store, you get a notification.\n• New: a link to rate Weekdot, under About Weekdot.\n\nWe're continuously improving Weekdot to make managing your calendar easier and more enjoyable.",
+                        "nl": "Wat is er nieuw in Weekdot\n\n• Waarschuwingen per agenda: kies in Instellingen › Meldingen › Weekdot-waarschuwingen voor welke agenda's Weekdot je waarschuwt, of schakel het direct in de agenda zelf in. Alle agenda's staan standaard aan, ook nieuwe.\n• Datum- en klokwidget: de datum van vandaag en de tijd met seconden, samen met je volgende afspraken. Ook op het vergrendelscherm.\n• Kies een 24-uursklok of 12-uursklok (AM/PM) in Instellingen › Meer › Tijd, voor de hele app en de widgets.\n• Homey: afspraken die je met een Flow in Homey maakt, voegt Weekdot toe aan de agenda die je kiest.\n• Updatemelding: wanneer een nieuwe versie van Weekdot in de App Store staat, krijg je een melding.\n• Nieuw: een link om Weekdot te beoordelen, onder Over Weekdot.\n\nWe verbeteren Weekdot voortdurend om je agenda makkelijker en leuker te beheren."
+                    },
+                    "_src": {
+                        "en": "What's new in Weekdot\n\n• Alerts per calendar: choose in Settings › Notifications › Weekdot Alerts which calendars Weekdot alerts you for, or switch it right in the calendar itself. All calendars are on by default, new ones too.\n• Date & Clock widget: today's date and the time with seconds, with your next events. Also on the Lock Screen.\n• Choose 24-hour or 12-hour time (AM/PM) in Settings › More › Time, for the whole app and the widgets.\n• Homey: events you create with a Flow in Homey are added by Weekdot to the calendar you choose.\n• Update notification: when a new version of Weekdot is in the App Store, you get a notification.\n• New: a link to rate Weekdot, under About Weekdot.\n\nWe're continuously improving Weekdot to make managing your calendar easier and more enjoyable."
+                    }
+                },
+                {
+                    "version": "1.0.9",
+                    "date": "2026-12-09",
+                    "notes": {
+                        "en": "What's new in Weekdot\n\n• Alerts per calendar: choose in Settings › Notifications › Weekdot Alerts which calendars Weekdot alerts you for, or switch it right in the calendar itself. All calendars are on by default, new ones too.\n• Date & Clock widget: today's date and the time with seconds, with your next events. Also on the Lock Screen.\n• Choose 24-hour or 12-hour time (AM/PM) in Settings › More › Time, for the whole app and the widgets.\n• Homey: events you create with a Flow in Homey are added by Weekdot to the calendar you choose.\n• Update notification: when a new version of Weekdot is in the App Store, you get a notification.\n• New: a link to rate Weekdot, under About Weekdot.\n\nWe're continuously improving Weekdot to make managing your calendar easier and more enjoyable.",
+                        "nl": "Wat is er nieuw in Weekdot\n\n• Meldingen per agenda: kies in Instellingen › Meldingen › Weekdot-meldingen voor welke agenda's Weekdot je meldingen stuurt, of schakel dit direct in de agenda zelf in. Alle agenda's staan standaard aan, ook nieuwe.\n• Datum- en klokwidget: de datum van vandaag en de tijd met seconden, met je volgende afspraken. Ook op het vergrendelscherm.\n• Kies 24-uurs- of 12-uurstijd (AM/PM) in Instellingen › Meer › Tijd, voor de hele app en de widgets.\n• Homey: afspraken die je met een Flow in Homey maakt, voegt Weekdot toe aan de agenda die je kiest.\n• Updatemelding: wanneer er een nieuwe versie van Weekdot in de App Store staat, krijg je een melding.\n• Nieuw: een link om Weekdot te beoordelen, onder Over Weekdot.\n\nWe verbeteren Weekdot voortdurend om het beheren van je agenda makkelijker en leuker te maken."
+                    },
+                    "_src": {
+                        "en": "What's new in Weekdot\n\n• Alerts per calendar: choose in Settings › Notifications › Weekdot Alerts which calendars Weekdot alerts you for, or switch it right in the calendar itself. All calendars are on by default, new ones too.\n• Date & Clock widget: today's date and the time with seconds, with your next events. Also on the Lock Screen.\n• Choose 24-hour or 12-hour time (AM/PM) in Settings › More › Time, for the whole app and the widgets.\n• Homey: events you create with a Flow in Homey are added by Weekdot to the calendar you choose.\n• Update notification: when a new version of Weekdot is in the App Store, you get a notification.\n• New: a link to rate Weekdot, under About Weekdot.\n\nWe're continuously improving Weekdot to make managing your calendar easier and more enjoyable."
+                    }
+                },
                 {
                     "version": "1.0.6",
                     "date": "2026-11-28",
@@ -602,7 +624,7 @@
                 "en": "New"
             },
             "languages": "NL + 32",
-            "size": "33,7 MB",
+            "size": "34,2 MB",
             "reviews": 13,
             "rating": 4.8,
             "added": "2026-10-25",
@@ -628,7 +650,7 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/09/64/d10964fa-a111-a2f6-fb0d-042b8f87cf9f/07-list.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/14/1b/f1141b8b-77fa-c153-5195-d3b1a25d4575/08-week-dark.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-11-28"
+                "date": "2026-12-09"
             },
             "storeText": {
                 "en": "YOUR WEEK, YOUR WAY\n\n• See seven days at once by default, or choose anywhere from one to seven days.\n• Switch between day, week, month, year and list views.\n• Drag events to another day, resize them and copy them in a tap.\n\nMAKE IT YOURS\n\n• Add your own colours and emoji to events.\n• Automatically apply them with title-based rules.\n• Save templates for events you plan often.\n• Create calendar sets to switch between work, family and more.\n\nALL YOUR CALENDARS TOGETHER\n\nUse the calendars already connected to Apple's Calendar app, including iCloud, Google and Outlook. Or create your own Weekdot calendars, synced through your iCloud. Subscribe to public holidays or any .ics calendar.\n\nON ALL YOUR APPLE DEVICES\n\nKeep track with Today, Up Next and Week widgets. On Apple Watch, see today's events, the week ahead and handy watch-face complications. On your Mac, use keyboard shortcuts to plan faster.\n\nWeekdot also includes recurring events, notifications, places with Apple Maps, optional weather, dark mode and more than 30 languages.\n\nNo Weekdot account, ads or tracking. Your calendar remains yours.",
@@ -672,8 +694,8 @@
                 "nl": "Live tv, films en series uit je eigen IPTV-abonnement of mediaserver. Ondersteunt Xtream Codes, M3U, MAC Portal, Plex, Jellyfin, Emby, Stremio, NAS via SMB en XMLTV. Met tv-gids, profielen, Multiview tot vier streams en synchronisatie tussen je apparaten.",
                 "en": "Live TV, movies and series from your own IPTV subscription or media server. Supports Xtream Codes, M3U, MAC Portal, Plex, Jellyfin, Emby, Stremio, NAS over SMB and XMLTV. With a TV guide, profiles, Multiview for up to four streams and sync across your devices."
             },
-            "rating": 5,
-            "reviews": 5,
+            "rating": 5.0,
+            "reviews": 6,
             "size": "121,4 MB",
             "languages": "NL + 10",
             "links": {
@@ -935,7 +957,7 @@
                     }
                 }
             ],
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 3,
             "promo": {
                 "image": {
@@ -1197,7 +1219,7 @@
                 "nl": "Evenementen en activiteiten in Park Zuidbroek: kinderevents, festivals, thema-avonden en kerstmarkten in Apeldoorn.",
                 "en": "Events and activities in Park Zuidbroek: kids' events, festivals, theme nights and Christmas markets in Apeldoorn."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "size": "23,1 MB",
             "languages": "EN",
@@ -1255,7 +1277,7 @@
                 "nl": "Doorzoek wereldwijd onderzeese kabels met gedetailleerde netwerk- en providerprofielen.",
                 "en": "Browse submarine cables worldwide with detailed network and provider profiles."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 16,
             "size": "15,3 MB",
             "languages": "EN",
@@ -1922,7 +1944,7 @@
                     "nl": "app-content/vlagdagen-be/promo-nl.webp"
                 }
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1
         },
         {
@@ -1939,7 +1961,7 @@
                 "nl": "Leer schaken op een eenvoudige manier. Met dark mode en verschillende bordthema's.",
                 "en": "Learn chess the easy way. With dark mode and several board themes."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 5,
             "size": "1,7 MB",
             "languages": "NL + 3",
@@ -2056,7 +2078,7 @@
             "added": "2026-11-13",
             "size": "2,9 MB",
             "languages": "NL + 1",
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2142,11 +2164,11 @@
             "languages": "NL",
             "chart": {
                 "nl": {
-                    "rank": 43,
+                    "rank": 52,
                     "genre": "Nieuws"
                 }
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2237,7 +2259,7 @@
                     "nl": "app-content/pasr-zakelijk/promo-nl.webp"
                 }
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2272,6 +2294,17 @@
             },
             "history": [
                 {
+                    "version": "1.0.1",
+                    "date": "2026-12-09",
+                    "notes": {
+                        "en": "We’re making Bingr Track easier to use, so you can spend less time deciding and more time watching.\n\nKeep track of what you’ve seen, save movies and shows to your watchlist, and pick up where you left off in your favorite series.",
+                        "nl": "We maken Bingr Track makkelijker in gebruik, zodat je minder tijd kwijt bent aan kiezen en meer tijd hebt om te kijken.\n\nHoud bij wat je al hebt gezien, bewaar films en series in je kijklijst, en pak je favoriete serie weer op waar je gebleven was."
+                    },
+                    "_src": {
+                        "en": "We’re making Bingr Track easier to use, so you can spend less time deciding and more time watching.\n\nKeep track of what you’ve seen, save movies and shows to your watchlist, and pick up where you left off in your favorite series."
+                    }
+                },
+                {
                     "version": "1.0.0",
                     "date": "2026-12-04",
                     "notes": []
@@ -2290,7 +2323,7 @@
                 "en": "Watch tracker for Bingr"
             },
             "reviews": 1,
-            "size": "3,2 MB",
+            "size": "4,0 MB",
             "languages": "NL + 10",
             "storeShots": {
                 "nl": [
@@ -2309,7 +2342,7 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/81/99/e4819972-3c2a-62c5-491e-7da0ac091862/05_lijsten_1206x2622.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/7a/60/487a60e8-9c3e-e8d2-b47f-612be549f0f4/06_beoordelingen_1206x2622.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-04"
+                "date": "2026-12-09"
             },
             "storeText": {
                 "en": "BingrTrack is the companion to Bingr for iPhone and iPad. You watch in Bingr; BingrTrack keeps track of what you watch, shows what’s new and what you still want to see. Everything you follow, in one place.\n\nYou sign in with your Bingr account and pick your Bingr profile. Trakt is optional: you link it once in the Bingr app (My Bingr, Trakt) and BingrTrack uses that link automatically. Without a Trakt link you can still look around, discover titles, view ratings and keep a watchlist: it is saved as My List in your Bingr account and stays in sync with Bingr. Other personal Trakt data stays empty until you link Trakt.\n\nWHAT BINGRTRACK DOES\n• Today: continue watching, start watching, your calendar and recommendations\n• Calendar: a week strip with episodes airing this week, with watched checkmarks\n• Discover: trending, releases and anticipated, for shows and movies\n• Lists: watchlist, history, library, your own and shared lists; your watchlist and My List in Bingr stay in sync\n• Ratings from Trakt, IMDb, TMDB and Rotten Tomatoes on a title page, also per season and episode\n• “Watched in Bingr”: see what you have already watched in Bingr; BingrTrack never changes Bingr\n• Open titles in Bingr with one tap\n• Face ID can optionally be used to restore your session\n• 11 languages: English, Dutch, German, French, Spanish, Italian, Portuguese, Turkish, Polish, Arabic and Simplified Chinese\n\nPLEASE NOTE\nBingrTrack needs a Bingr account and does not play anything itself. Linking Trakt is a Lifetime feature of Bingr. There are no ads and no in-app purchases.\n\nTitle information and images come from Trakt and TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB. BingrTrack is not affiliated with or endorsed by Trakt or TMDB.\n\nPRIVACY\nNo ads, no tracking and no analytics. More at bingr.online/privacy.html.\n\nNeed help? Visit support.bingr.online.\n\nBingrTrack is an app by PixelForges. Find more apps from the developer at lrvdlinden.app.",
@@ -2328,7 +2361,7 @@
                 },
                 "show": true
             },
-            "rating": 5
+            "rating": 5.0
         },
         {
             "id": "splitr-bon-delen",
@@ -2377,6 +2410,66 @@
             "storeText": {
                 "nl": "Uit eten met vrienden? Splitr verdeelt de rekening eerlijk, tot op de cent. Scan de bon, tik aan wie wat had en stuur iedereen een eigen betaalverzoek.\n\n• Scan, foto of PDF: scan een papieren bon of open een foto of PDF van een online bon. Splitr leest elke regel op je telefoon zelf.\n• Tik aan wie wat had: gedeelde gerechten worden gelijk verdeeld, de fooi naar verhouding van wat ieder had.\n• Een eigen Tikkie per persoon: Splitr kopieert het bedrag en opent Tikkie of je bankapp (ING, Rabobank, ABN AMRO, bunq, KBC of Belfius). Terug in Splitr plak je de link met één tik bij de goede persoon.\n• Eén bericht voor de groep: met ieders bedrag en eigen link, te delen via WhatsApp of elke andere app.\n• Bijhouden wie betaald heeft: vink betalingen af en zie op het dashboard wat nog openstaat, over al je bonnen samen.\n• Per persoon: alle open bonnen van iemand, alles in één keer afvinken of een herinnering sturen.\n• Herinneringen: een melding op je eigen telefoon als iemand na een paar dagen nog niet betaald heeft.\n• Opruimen: bonnen verwijderen, of iemand uit één bon of uit al je bonnen halen.\n• Apple Watch en widget: zie in één oogopslag wat je nog moet ontvangen en vink af vanaf je pols.\n• Delen-extensie: deel een bon direct vanuit Mail of Safari met Splitr.\n• Gesynchroniseerd via iCloud, zonder account. Vergrendel de app als je wilt met Face ID.\n\nPrivacy: Splitr verzamelt geen gegevens. Er is geen account, geen eigen server, geen reclame en geen tracking. Je bonnen staan alleen in je eigen iCloud. Splitr logt nergens in: het betaalverzoek maak je zelf in je eigen app.\n\nSplitr is gratis en gemaakt voor Nederland en België. Tikkie is een merk van ABN AMRO; Splitr is daar niet aan verbonden.\n\nMeer apps van de ontwikkelaar vind je op lrvdlinden.app.",
                 "promo_nl": "Scan de bon, tik aan wie wat had en stuur iedereen een eigen Tikkie. Splitr houdt bij wie al betaald heeft, tot op de cent."
+            }
+        },
+        {
+            "id": "docr-document-scanning",
+            "name": "Docr: Document Scanning",
+            "section": "ios",
+            "status": "live",
+            "description": {
+                "nl": "Docr zet papier om in een doorzoekbare PDF. Scan documenten, bonnen, ID-kaarten en visitekaartjes, en bewerk de scans daarna met een handtekening, markeringen of zwarte vlakken.",
+                "en": "Docr turns paper into a searchable PDF. Scan documents, receipts, ID cards and business cards, then edit the scans with a signature, highlights or black boxes."
+            },
+            "links": {
+                "appstore": "https://apps.apple.com/us/app/docr-document-scanning/id6844955220",
+                "website": "https://docr.lrvdlinden.app"
+            },
+            "history": [
+                {
+                    "version": "1.0.0",
+                    "date": "2026-12-09",
+                    "notes": []
+                }
+            ],
+            "added": "2026-12-09",
+            "category": "productivity",
+            "platforms": [
+                "iPhone",
+                "iPad"
+            ],
+            "icon": "img/docr-document-scanning.png",
+            "subtitle": {
+                "nl": "Documentscanner",
+                "en": "Document Scanner"
+            },
+            "reviews": 0,
+            "size": "2,6 MB",
+            "languages": "NL + 9",
+            "storeShots": {
+                "nl": [
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/3a/ff/4a3aff5a-49dc-7b8b-b52a-c664673a0e0d/01_documenten_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/38/38/64383802-18bf-1ebe-00cf-ce2e720d057d/02_scannen_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/21/59/f5215951-614c-e4ea-c07c-7b2b115afaac/03_zoeken_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/c1/74/74c174cc-e6c7-c67d-26e7-23581ace6e80/04_bewerken_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/f6/86/edf6863d-3267-df73-ef6d-b2fd17406560/05_delen_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/9d/6a/829d6ae5-13f2-9060-b164-6cd8e6fa6dc8/06_mappen_1206x2622.png/1290x2796bb.jpg"
+                ],
+                "en": [
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/66/5f/e9665fb4-f040-668e-c597-0f8e17d6c815/01_documenten_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/1a/dc/091adc32-7a99-a177-08c2-c9d5024f59f0/02_scannen_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/cc/c6/b7ccc660-85b6-d93c-920f-4a1decbb3c19/03_zoeken_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/e1/41/5ce14112-ba7a-4d06-71d3-c684594e43bd/04_bewerken_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/5a/74/9a5a7443-f607-979a-d45b-72c3e8070eb8/05_delen_1206x2622.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/c7/a3/9cc7a34c-c3f0-90cf-3cfb-59414b39e462/06_mappen_1206x2622.png/1290x2796bb.jpg"
+                ],
+                "date": "2026-12-09"
+            },
+            "storeText": {
+                "en": "Docr turns paper into a searchable PDF. Scan documents, receipts, ID cards, business cards, whiteboards and books, and find every word again later. Everything other scanner apps sell as a paid extra is simply included in Docr: free, with no account and no ads.\n\nSCANNING\n• Automatic edge detection and straightening\n• Six filters: original, auto, grayscale, black & white, whiteboard and photo\n• Reduce creases and shadows\n• Adjust crop and rotation afterwards\n• ID card: front and back together on one A4 page\n• Save a business card straight to Contacts\n• Import photos and PDFs, also from other apps via the share sheet\n\nTEXT\n• Text recognition (OCR) on your device, in many languages\n• Searchable PDFs and search across all your scans\n• Copy text and have it read aloud\n• Smart file names from the first line or the date\n\nPDF EDITING\n• Sign with a saved signature\n• Type on forms\n• Highlight and draw with your finger or Apple Pencil\n• Redact: the text underneath is really removed\n• Rotate, reorder, split and merge pages\n• Add scans to an existing document\n\nORGANISE AND SHARE\n• Folders with colour and icon, tags and favourites\n• Reminders, for example for an expiring ID card or warranty\n• Export as PDF, JPG, text, Word or PowerPoint\n• See the PDF size before sharing, with three compression levels\n• Workflows: one tap to a fixed email address, a folder or Files\n\nPRIVACY\n• No account, no ads and no trackers\n• Text recognition happens on your device\n• Sync between iPhone and iPad through your own iCloud\n• Lock the app with Face ID and protect PDFs with a password\n\nDocr is available in English, Dutch, German, French, Spanish, Italian, Swedish, Norwegian, Danish and Polish. Made by LRvdLinden; more apps by the developer at lrvdlinden.app.",
+                "promo_en": "Scan documents, receipts and ID cards into searchable PDFs. Sign, redact and export to Word. Completely free, with no account and no ads.",
+                "nl": "Docr maakt van papier een doorzoekbare PDF. Scan documenten, bonnen, ID-kaarten, visitekaartjes, whiteboards en boeken, en vind later elk woord terug. Alles wat andere scanner-apps als betaalde extra aanbieden, zit in Docr gewoon in: gratis, zonder account en zonder reclame.\n\nSCANNEN\n• Automatische randdetectie en rechtzetten\n• Zes filters: origineel, auto, grijstinten, zwart-wit, whiteboard en foto\n• Kreukels en schaduwen verminderen\n• Uitsnede en draaien achteraf aanpassen\n• ID-kaart: voor- en achterkant samen op één A4\n• Visitekaartje direct als contact bewaren\n• Foto’s en PDF’s importeren, ook vanuit andere apps via de deelknop\n\nTEKST\n• Tekstherkenning (OCR) op je toestel, ook in het Nederlands\n• Doorzoekbare PDF’s en zoeken in al je scans\n• Tekst kopiëren en laten voorlezen\n• Slimme bestandsnaam op basis van de eerste regel of de datum\n\nPDF BEWERKEN\n• Ondertekenen met een bewaarde handtekening\n• Tekst typen op formulieren\n• Markeren en tekenen met je vinger of Apple Pencil\n• Zwart maken: de tekst eronder wordt echt verwijderd\n• Pagina’s draaien, ordenen, splitsen en samenvoegen\n• Scans toevoegen aan een bestaand document\n\nORDENEN EN DELEN\n• Mappen met kleur en icoon, tags en favorieten\n• Herinneringen, bijvoorbeeld voor een verlopen ID-kaart of garantie\n• Exporteren als PDF, JPG, tekst, Word of PowerPoint\n• Vooraf zien hoe groot de PDF wordt, met drie compressieniveaus\n• Workflows: met één tik naar een vast mailadres, een map of Bestanden\n\nPRIVACY\n• Geen account, geen reclame en geen trackers\n• Tekstherkenning gebeurt op je toestel\n• Synchroniseren via je eigen iCloud tussen iPhone en iPad\n• App vergrendelen met Face ID en PDF’s beveiligen met een wachtwoord\n\nDocr is gemaakt door LRvdLinden. Meer apps van de ontwikkelaar vind je op lrvdlinden.app.",
+                "promo_nl": "Scan documenten, bonnen en ID-kaarten naar doorzoekbare PDF’s. Onderteken, maak zwart en exporteer naar Word. Helemaal gratis, zonder account en zonder reclame."
             }
         },
         {
@@ -3581,7 +3674,7 @@
             "links": {
                 "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.lifeliner/"
             },
-            "rating": 5,
+            "rating": 5.0,
             "history": [
                 {
                     "version": "6.1.3",
@@ -3884,7 +3977,7 @@
             "links": {
                 "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.knmi-weerwaarschuwing/"
             },
-            "rating": 5,
+            "rating": 5.0,
             "history": [
                 {
                     "version": "4.3.5",
