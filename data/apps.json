@@ -252,6 +252,16 @@
             },
             "history": [
                 {
+                    "version": "2.0.8",
+                    "date": "2026-12-10",
+                    "notes": {
+                        "nl": "We werken A-Alerts regelmatig bij, zodat de app snel, stabiel en betrouwbaar blijft. In deze versie hebben we de snelheid en de stabiliteit verbeterd, de pushmeldingen betrouwbaarder gemaakt en kleine foutjes opgelost.\n\nTevreden over A-Alerts? Laat een beoordeling achter in de App Store, dat helpt ons enorm. Vragen of tips? Je vindt ons via Instellingen › Hulp in de app."
+                    },
+                    "_src": {
+                        "nl": "We werken A-Alerts regelmatig bij, zodat de app snel, stabiel en betrouwbaar blijft. In deze versie hebben we de snelheid en de stabiliteit verbeterd, de pushmeldingen betrouwbaarder gemaakt en kleine foutjes opgelost.\n\nTevreden over A-Alerts? Laat een beoordeling achter in de App Store, dat helpt ons enorm. Vragen of tips? Je vindt ons via Instellingen › Hulp in de app."
+                    }
+                },
+                {
                     "version": "2.0.7",
                     "date": "2026-12-07",
                     "notes": {
@@ -347,11 +357,17 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/96/81/e8968156-5109-acb6-a700-1ec95ab11e5b/07_statistieken_1206x2622.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/97/02/f49702e6-5324-874f-c2c7-aaae14201106/08_instellingen_1206x2622.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-07"
+                "date": "2026-12-10"
             },
             "storeText": {
                 "nl": "A-Alerts laat live zien wat er gebeurt in de gemeente Apeldoorn en Teuge: meldingen van brandweer, ambulance, politie en traumahelikopter, samen met NL-Alert, Burgernet, AMBER Alert, Vermist Kind Alert, VNOG-incidenten, KNMI-weerwaarschuwingen, het verkeer en het laatste nieuws.\n\nLIVE PAGER\n• Alle P2000-meldingen van 26 plaatsen en buurtschappen, per dag gegroepeerd\n• NL-Alert, Burgernet en VNOG-incidenten tussen de meldingen, met de tijd van de melding\n• KNMI-waarschuwing (code geel, oranje of rood) als balk bovenaan zolang hij geldt\n• Alle waarschuwingen van de laatste 30 dagen terug te lezen\n• Verberg meldingen die je al hebt gezien: ben je overal bij, dan zie je ‘Je bent helemaal bij’\n\nNIEUWS\n• Politieberichten over Apeldoorn, de dorpen en buurtschappen (bron politie.nl)\n• 112 Nieuws per plaats, met een link naar het volledige artikel\n• Liveblogs bij Burgernet, AMBER Alert, Vermist Kind Alert, NL-Alert en VNOG: een tijdlijn met het nieuwste bericht bovenaan\n\nAMBER ALERT EN VERMIST KIND ALERT\n• De oproepen van de politie bij een vermist kind, met foto en signalement zolang de oproep loopt\n• Eigen pushmelding, een balk bovenaan en een knop om direct te bellen\n• Na afloop verdwijnen foto en beschrijving automatisch\n\nVERKEER\n• Files, ongevallen, afsluitingen, werkzaamheden en vaste flitsers: op de A1, de A50 en in de dorpen\n• Met richting, traject en vertraging, elke minuut bijgewerkt\n\nVNOG-INCIDENTEN\n• Grote incidenten waarover de Veiligheidsregio Noord- en Oost-Gelderland bericht, met elke update, de GRIP en de afsluiting\n• Op de kaart gekoppeld aan de P2000-meldingen van het incident\n\nKAART MET LAGEN EN FILTERS\n• Filter met één tik op brandweer, ambulance, politie, traumaheli, Burgernet, NL-Alert en VNOG\n• Zet zelf aan of uit: verkeer, flitsers, KNMI-gebieden, grens werkgebied, kazernes, ziekenhuizen en vliegbases\n• Lifeliners, Medic 01, politiehelikopters, kustwacht en Nederlandse militaire toestellen live, met koers, hoogte en snelheid\n\nHELIKOPTERS EN VLIEGTUIGEN\n• Routespoor van deze vlucht, de laatste 30 minuten of 2 uur\n• Waarschijnlijke bestemming: het ziekenhuis of de basis waar hij naartoe vliegt, met aankomsttijd\n• Vluchten terugspelen op 30× tot 300× snelheid\n• Pushmelding wanneer een Lifeliner opstijgt voor een melding in Apeldoorn\n\nALLES OVER DE MELDING\n• Grote kaart met Look Around en 3D\n• Gealarmeerde kazernes met hun route en een geschatte aankomsttijd\n• De Lifeliner van de melding live op de kaart, met zijn route\n• Verloop: alle meldingen van hetzelfde incident als tijdlijn, de nieuwste bovenaan\n• Capcodes, voertuigen en het weer op het moment van de melding\n• Route via Apple Kaarten of Google Maps, en delen met één tik\n\nWAARSCHUWINGEN\n• Dezelfde detailpagina voor NL-Alert, Burgernet, VNOG en KNMI: kaart met gebied of plek, het bericht en het weer\n• KNMI zoals op knmi.nl: kop, omschrijving, risico's en advies, en het verloop per code\n• Het weer live bij een weercode; opgeheven waarschuwingen tonen code groen, met de code die gold\n\nPUSHMELDINGEN\n• Tot vijf meldingsprofielen met eigen plaatsen, disciplines, prioriteiten, waarschuwingen en tijden\n• Volg een capcode met een ster, bijvoorbeeld je eigen kazerne, ook buiten je plaatsen en straal\n• KNMI: ook een melding een uur voordat de code ingaat en als hij wordt opgeheven\n• Pushmelding met een kaartje van de plek en knoppen voor Bewaar en Apple Kaarten\n• Mijn buurt: alleen meldingen binnen een straal rond jou\n\nOVERAL\n• iPhone, iPad, Mac, Apple Watch en Apple TV (meldkamerweergave)\n• Widgets, iCloud-synchronisatie van je instellingen en Face ID-vergrendeling\n• Status van alle onderdelen in Instellingen en op a-alerts.nl/status\n\nGeen account nodig, geen advertenties en geen tracking.\n\nA-Alerts is onafhankelijk en geen officiële dienst van hulpdiensten of overheid. Niet alle meldingen gaan via P2000. Bel bij nood altijd 112.\n\nGemaakt door PixelForges. Meer apps van de ontwikkelaar vind je in de app onder Instellingen.",
                 "promo_nl": "Alle P2000-meldingen van Apeldoorn, met NL-Alert, Burgernet, KNMI en live Lifeliners met route en bestemming. Op de kaart, als pushmelding en op al je Apple-apparaten."
+            },
+            "chart": {
+                "nl": {
+                    "rank": 184,
+                    "genre": "Nieuws"
+                }
             }
         },
         {
@@ -376,6 +392,16 @@
                 "appstore": "https://apps.apple.com/nl/app/pasr-klantenkaarten/id6829229123"
             },
             "history": [
+                {
+                    "version": "1.0.9",
+                    "date": "2026-12-11",
+                    "notes": {
+                        "nl": "We werken Pasr regelmatig bij om je kaarten nog makkelijker bij de hand te hebben."
+                    },
+                    "_src": {
+                        "nl": "We werken Pasr regelmatig bij om je kaarten nog makkelijker bij de hand te hebben."
+                    }
+                },
                 {
                     "version": "1.0.8",
                     "date": "2026-12-04",
@@ -483,7 +509,7 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/8a/d8/0c8ad880-0851-81a6-1ef9-e58a0c086e30/07.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/99/26/609926cd-2cf7-23b0-56a5-08ea786a0237/08.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-04"
+                "date": "2026-12-11"
             },
             "storeText": {
                 "nl": "Pasr is de gratis app voor al je klantenkaarten, cadeaukaarten en vouchers. Geen stapel plastic meer in je portemonnee: je pasjes staan in één app, in de stijl van Apple Wallet. Zonder reclame, zonder abonnement en zonder dat iemand meekijkt.\n\nTOEVOEGEN IN SECONDEN\n• Scan je kaart met de camera: Pasr leest de barcode of QR-code en herkent de winkel.\n• Kies uit ruim 300 winkels met het juiste logo en de juiste kleur, of maak je eigen kaart.\n• Mis je een winkel of cadeaukaart? Vraag hem aan in de app; hij komt erbij zonder update en je krijgt een melding.\n\nOVERSTAPPEN IN ÉÉN MINUUT\n• Neem je scherm op terwijl je in je oude kaarten-app je kaarten langsgaat. Pasr vindt ze allemaal.\n• Of kies screenshots, tot 50 tegelijk. Alles wordt op je eigen iPhone gelezen.\n\nAAN DE KASSA\n• Eén tik en je kaart komt naar voren, met de code op volle helderheid.\n• Alle gangbare codes: EAN-13, EAN-8, UPC-A, Code 128, Code 39, ITF, QR, PDF417 en Aztec.\n• Alles op alfabet, met zoeken, favorieten en een filter op soort kaart.\n\nSAMEN OF EVEN DELEN\n• Gedeelde Pasr: deel kaarten met je gezin of huisgenoten, tot 6 personen, elk met een eigen account.\n• Tijdelijk delen: leen een kaart uit via WhatsApp of mail tot een einddatum. Daarna verdwijnt de code vanzelf. Verlengen of eerder stoppen kan altijd.\n• Of deel een kaart blijvend met een link of QR-code.\n\nAPPLE WALLET EN MELDINGEN\n• Zet een kaart in Apple Wallet. iOS toont hem op je toegangsscherm als je bij die winkel bent.\n• Of laat Pasr je kaart tonen zodra je een winkel binnenloopt, ook als de app dicht is. Zet je vaste filiaal zelf vast.\n• Een herinnering voordat een voucher of cadeaukaart verloopt.\n\nCADEAUKAARTEN EN VOUCHERS\n• Houd saldo, pincode en vervaldatum bij. Na het tonen vraagt Pasr wat je uitgaf, zodat je het tegoed ziet afnemen.\n• Geschiedenis per kaart: wanneer en waar je hem gebruikte, zoals in Apple Wallet.\n• Zie in één oogopslag wat je nog tegoed hebt.\n\nIPHONE, IPAD, APPLE WATCH EN MAC\n• Je kaarten op je Apple Watch: draai je pols en laat de code scannen.\n• Widgets voor je beginscherm met je meest gebruikte kaarten.\n• Werkt ook op je Mac met Apple-chip en op Apple Vision Pro.\n• Licht, donker of automatisch.\n• Alles synchroniseert via je eigen iCloud of je gratis Pasr-account.\n\nPRIVÉ EN VEILIG\n• Geen reclame, geen tracking en geen verkoop van gegevens.\n• Vergrendel de app of losse kaarten met Face ID.\n• Blokkeer screenshots van je codes; tijdelijk gedeelde kaarten zijn altijd zo beschermd.\n• Optioneel een gratis Pasr-account, waarin je kaarten versleuteld (AES-256) worden bewaard.\n• Maak een back-up, versleuteld met je eigen wachtwoord.\n\nPasr is gemaakt in Nederland, voor Nederlandse winkels. Vragen? Kijk op pasr.nl.\n\nPasr is niet verbonden aan de winkels in de app. Merknamen en logo's zijn van hun eigenaren en worden alleen gebruikt om je eigen kaarten te herkennen.",
@@ -513,6 +539,17 @@
                 "appstore": "https://apps.apple.com/us/app/weekdot/id6826670273"
             },
             "history": [
+                {
+                    "version": "1.1.0",
+                    "date": "2026-12-10",
+                    "notes": {
+                        "en": "What's new in Weekdot\n\n• Siri & Shortcuts: say \"Add to Weekdot\" with what and when, or ask \"What's my next event in Weekdot\" or \"What's on today in Weekdot\". All actions are also in the Shortcuts app.\n• Live Activity: your current or next event on the Lock Screen and in the Dynamic Island, with a countdown and a Join button for video calls.\n• Control Center and Action button: New Event, Quick Add and Today with one tap.\n• Focus filters: show only one calendar set during a Focus, for example just your work calendars during Work.\n• Menu bar on the Mac: a mini calendar with your next events.\n• Widgets: tick off reminders right in the widget, and tap \"+\" for a new event.\n• Daily overview: every morning a quiet notification with your day.\n• Print or save as PDF: your week or month on one page.\n• Alerts per calendar: choose in Settings › Notifications › Weekdot Alerts which calendars Weekdot alerts you for, or switch it right in the calendar itself. All calendars are on by default, new ones too.\n• Date & Clock widget: today's date and the time with live seconds, with your next events. Also on the Lock Screen.\n• 24-hour or 12-hour time (AM/PM): choose it in Settings › More › Time, for the whole app and the widgets.\n• Homey: events you create with a Flow in Homey are added by Weekdot to the calendar you choose, and Weekdot keeps Homey up to date in the background.\n• Update notification: when a new version of Weekdot is in the App Store, you get a notification.\n• Rate Weekdot: a new link under About Weekdot.\n\nWe're continuously improving Weekdot to make managing your calendar easier and more enjoyable.",
+                        "nl": "Wat is er nieuw in Weekdot\n\n• Siri & Opdrachten: zeg \"Voeg toe aan Weekdot\" met wat en wanneer, of vraag \"Wat is mijn volgende afspraak in Weekdot\" of \"Wat staat er vandaag in Weekdot\". Alle acties staan ook in de Opdrachten-app.\n• Live Activity: je huidige of volgende afspraak op het vergrendelscherm en in het Dynamic Island, met een aftelling en een knop Deelnemen voor videogesprekken.\n• Bedieningspaneel en Actieknop: Nieuwe afspraak, Snel toevoegen en Vandaag met één tik.\n• Focusfilters: toon tijdens een Focus maar één agenda-set, bijvoorbeeld alleen je werkagenda's tijdens Werk.\n• Menubalk op de Mac: een mini-agenda met je volgende afspraken.\n• Widgets: vink herinneringen direct in de widget af, en tik op \"+\" voor een nieuwe afspraak.\n• Dagoverzicht: elke ochtend een rustige melding met je dag.\n• Afdrukken of opslaan als pdf: je week of maand op één pagina.\n• Meldingen per agenda: kies in Instellingen › Meldingen › Weekdot-meldingen voor welke agenda's Weekdot je meldingen geeft, of schakel het direct in de agenda zelf in. Alle agenda's staan standaard aan, ook nieuwe.\n• Widget Datum & Klok: de datum van vandaag en de tijd met live seconden, met je volgende afspraken. Ook op het vergrendelscherm.\n• 24-uurs- of 12-uurs-tijd (AM/PM): kies dit in Instellingen › Meer › Tijd, voor de hele app en de widgets.\n• Homey: afspraken die je maakt met een Flow in Homey worden door Weekdot toegevoegd aan de agenda die je kiest, en Weekdot houdt Homey op de achtergrond bijgewerkt.\n• Updatemelding: zodra er een nieuwe versie van Weekdot in de App Store staat, krijg je een melding.\n• Beoordeel Weekdot: een nieuwe link onder Over Weekdot.\n\nWe blijven Weekdot continu verbeteren om je agenda makkelijker en leuker te beheren."
+                    },
+                    "_src": {
+                        "en": "What's new in Weekdot\n\n• Siri & Shortcuts: say \"Add to Weekdot\" with what and when, or ask \"What's my next event in Weekdot\" or \"What's on today in Weekdot\". All actions are also in the Shortcuts app.\n• Live Activity: your current or next event on the Lock Screen and in the Dynamic Island, with a countdown and a Join button for video calls.\n• Control Center and Action button: New Event, Quick Add and Today with one tap.\n• Focus filters: show only one calendar set during a Focus, for example just your work calendars during Work.\n• Menu bar on the Mac: a mini calendar with your next events.\n• Widgets: tick off reminders right in the widget, and tap \"+\" for a new event.\n• Daily overview: every morning a quiet notification with your day.\n• Print or save as PDF: your week or month on one page.\n• Alerts per calendar: choose in Settings › Notifications › Weekdot Alerts which calendars Weekdot alerts you for, or switch it right in the calendar itself. All calendars are on by default, new ones too.\n• Date & Clock widget: today's date and the time with live seconds, with your next events. Also on the Lock Screen.\n• 24-hour or 12-hour time (AM/PM): choose it in Settings › More › Time, for the whole app and the widgets.\n• Homey: events you create with a Flow in Homey are added by Weekdot to the calendar you choose, and Weekdot keeps Homey up to date in the background.\n• Update notification: when a new version of Weekdot is in the App Store, you get a notification.\n• Rate Weekdot: a new link under About Weekdot.\n\nWe're continuously improving Weekdot to make managing your calendar easier and more enjoyable."
+                    }
+                },
                 {
                     "version": "1.0.10",
                     "date": "2026-12-09",
@@ -624,7 +661,7 @@
                 "en": "New"
             },
             "languages": "NL + 32",
-            "size": "34,2 MB",
+            "size": "35,7 MB",
             "reviews": 13,
             "rating": 4.8,
             "added": "2026-10-25",
@@ -650,7 +687,7 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/09/64/d10964fa-a111-a2f6-fb0d-042b8f87cf9f/07-list.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/14/1b/f1141b8b-77fa-c153-5195-d3b1a25d4575/08-week-dark.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-09"
+                "date": "2026-12-10"
             },
             "storeText": {
                 "en": "YOUR WEEK, YOUR WAY\n\n• See seven days at once by default, or choose anywhere from one to seven days.\n• Switch between day, week, month, year and list views.\n• Drag events to another day, resize them and copy them in a tap.\n\nMAKE IT YOURS\n\n• Add your own colours and emoji to events.\n• Automatically apply them with title-based rules.\n• Save templates for events you plan often.\n• Create calendar sets to switch between work, family and more.\n\nALL YOUR CALENDARS TOGETHER\n\nUse the calendars already connected to Apple's Calendar app, including iCloud, Google and Outlook. Or create your own Weekdot calendars, synced through your iCloud. Subscribe to public holidays or any .ics calendar.\n\nON ALL YOUR APPLE DEVICES\n\nKeep track with Today, Up Next and Week widgets. On Apple Watch, see today's events, the week ahead and handy watch-face complications. On your Mac, use keyboard shortcuts to plan faster.\n\nWeekdot also includes recurring events, notifications, places with Apple Maps, optional weather, dark mode and more than 30 languages.\n\nNo Weekdot account, ads or tracking. Your calendar remains yours.",
@@ -2164,7 +2201,7 @@
             "languages": "NL",
             "chart": {
                 "nl": {
-                    "rank": 52,
+                    "rank": 53,
                     "genre": "Nieuws"
                 }
             },
