@@ -252,6 +252,16 @@
             },
             "history": [
                 {
+                    "version": "2.0.9",
+                    "date": "2026-12-11",
+                    "notes": {
+                        "nl": "We werken A-Alerts regelmatig bij, zodat de app snel, stabiel en betrouwbaar blijft. In deze versie hebben we de snelheid en de stabiliteit verbeterd, de pushmeldingen betrouwbaarder gemaakt en kleine foutjes opgelost.\n\nTevreden over A-Alerts? Laat een beoordeling achter in de App Store, dat helpt ons enorm. Vragen of tips? Je vindt ons via Instellingen › Hulp in de app."
+                    },
+                    "_src": {
+                        "nl": "We werken A-Alerts regelmatig bij, zodat de app snel, stabiel en betrouwbaar blijft. In deze versie hebben we de snelheid en de stabiliteit verbeterd, de pushmeldingen betrouwbaarder gemaakt en kleine foutjes opgelost.\n\nTevreden over A-Alerts? Laat een beoordeling achter in de App Store, dat helpt ons enorm. Vragen of tips? Je vindt ons via Instellingen › Hulp in de app."
+                    }
+                },
+                {
                     "version": "2.0.8",
                     "date": "2026-12-10",
                     "notes": {
@@ -342,7 +352,7 @@
             "languages": "NL + 1",
             "nlOnly": true,
             "added": "2026-11-08",
-            "size": "26,8 MB",
+            "size": "27,2 MB",
             "rating": 5.0,
             "reviews": 2,
             "featured": true,
@@ -357,17 +367,11 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/96/81/e8968156-5109-acb6-a700-1ec95ab11e5b/07_statistieken_1206x2622.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/97/02/f49702e6-5324-874f-c2c7-aaae14201106/08_instellingen_1206x2622.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-10"
+                "date": "2026-12-11"
             },
             "storeText": {
                 "nl": "A-Alerts laat live zien wat er gebeurt in de gemeente Apeldoorn en Teuge: meldingen van brandweer, ambulance, politie en traumahelikopter, samen met NL-Alert, Burgernet, AMBER Alert, Vermist Kind Alert, VNOG-incidenten, KNMI-weerwaarschuwingen, het verkeer en het laatste nieuws.\n\nLIVE PAGER\n• Alle P2000-meldingen van 26 plaatsen en buurtschappen, per dag gegroepeerd\n• NL-Alert, Burgernet en VNOG-incidenten tussen de meldingen, met de tijd van de melding\n• KNMI-waarschuwing (code geel, oranje of rood) als balk bovenaan zolang hij geldt\n• Alle waarschuwingen van de laatste 30 dagen terug te lezen\n• Verberg meldingen die je al hebt gezien: ben je overal bij, dan zie je ‘Je bent helemaal bij’\n\nNIEUWS\n• Politieberichten over Apeldoorn, de dorpen en buurtschappen (bron politie.nl)\n• 112 Nieuws per plaats, met een link naar het volledige artikel\n• Liveblogs bij Burgernet, AMBER Alert, Vermist Kind Alert, NL-Alert en VNOG: een tijdlijn met het nieuwste bericht bovenaan\n\nAMBER ALERT EN VERMIST KIND ALERT\n• De oproepen van de politie bij een vermist kind, met foto en signalement zolang de oproep loopt\n• Eigen pushmelding, een balk bovenaan en een knop om direct te bellen\n• Na afloop verdwijnen foto en beschrijving automatisch\n\nVERKEER\n• Files, ongevallen, afsluitingen, werkzaamheden en vaste flitsers: op de A1, de A50 en in de dorpen\n• Met richting, traject en vertraging, elke minuut bijgewerkt\n\nVNOG-INCIDENTEN\n• Grote incidenten waarover de Veiligheidsregio Noord- en Oost-Gelderland bericht, met elke update, de GRIP en de afsluiting\n• Op de kaart gekoppeld aan de P2000-meldingen van het incident\n\nKAART MET LAGEN EN FILTERS\n• Filter met één tik op brandweer, ambulance, politie, traumaheli, Burgernet, NL-Alert en VNOG\n• Zet zelf aan of uit: verkeer, flitsers, KNMI-gebieden, grens werkgebied, kazernes, ziekenhuizen en vliegbases\n• Lifeliners, Medic 01, politiehelikopters, kustwacht en Nederlandse militaire toestellen live, met koers, hoogte en snelheid\n\nHELIKOPTERS EN VLIEGTUIGEN\n• Routespoor van deze vlucht, de laatste 30 minuten of 2 uur\n• Waarschijnlijke bestemming: het ziekenhuis of de basis waar hij naartoe vliegt, met aankomsttijd\n• Vluchten terugspelen op 30× tot 300× snelheid\n• Pushmelding wanneer een Lifeliner opstijgt voor een melding in Apeldoorn\n\nALLES OVER DE MELDING\n• Grote kaart met Look Around en 3D\n• Gealarmeerde kazernes met hun route en een geschatte aankomsttijd\n• De Lifeliner van de melding live op de kaart, met zijn route\n• Verloop: alle meldingen van hetzelfde incident als tijdlijn, de nieuwste bovenaan\n• Capcodes, voertuigen en het weer op het moment van de melding\n• Route via Apple Kaarten of Google Maps, en delen met één tik\n\nWAARSCHUWINGEN\n• Dezelfde detailpagina voor NL-Alert, Burgernet, VNOG en KNMI: kaart met gebied of plek, het bericht en het weer\n• KNMI zoals op knmi.nl: kop, omschrijving, risico's en advies, en het verloop per code\n• Het weer live bij een weercode; opgeheven waarschuwingen tonen code groen, met de code die gold\n\nPUSHMELDINGEN\n• Tot vijf meldingsprofielen met eigen plaatsen, disciplines, prioriteiten, waarschuwingen en tijden\n• Volg een capcode met een ster, bijvoorbeeld je eigen kazerne, ook buiten je plaatsen en straal\n• KNMI: ook een melding een uur voordat de code ingaat en als hij wordt opgeheven\n• Pushmelding met een kaartje van de plek en knoppen voor Bewaar en Apple Kaarten\n• Mijn buurt: alleen meldingen binnen een straal rond jou\n\nOVERAL\n• iPhone, iPad, Mac, Apple Watch en Apple TV (meldkamerweergave)\n• Widgets, iCloud-synchronisatie van je instellingen en Face ID-vergrendeling\n• Status van alle onderdelen in Instellingen en op a-alerts.nl/status\n\nGeen account nodig, geen advertenties en geen tracking.\n\nA-Alerts is onafhankelijk en geen officiële dienst van hulpdiensten of overheid. Niet alle meldingen gaan via P2000. Bel bij nood altijd 112.\n\nGemaakt door PixelForges. Meer apps van de ontwikkelaar vind je in de app onder Instellingen.",
                 "promo_nl": "Alle P2000-meldingen van Apeldoorn, met NL-Alert, Burgernet, KNMI en live Lifeliners met route en bestemming. Op de kaart, als pushmelding en op al je Apple-apparaten."
-            },
-            "chart": {
-                "nl": {
-                    "rank": 184,
-                    "genre": "Nieuws"
-                }
             }
         },
         {
@@ -495,8 +499,8 @@
             "size": "18,3 MB",
             "nlOnly": true,
             "added": "2026-11-02",
-            "rating": 5.0,
-            "reviews": 3,
+            "rating": 4.8,
+            "reviews": 4,
             "featured": true,
             "storeShots": {
                 "nl": [
@@ -731,8 +735,8 @@
                 "nl": "Live tv, films en series uit je eigen IPTV-abonnement of mediaserver. Ondersteunt Xtream Codes, M3U, MAC Portal, Plex, Jellyfin, Emby, Stremio, NAS via SMB en XMLTV. Met tv-gids, profielen, Multiview tot vier streams en synchronisatie tussen je apparaten.",
                 "en": "Live TV, movies and series from your own IPTV subscription or media server. Supports Xtream Codes, M3U, MAC Portal, Plex, Jellyfin, Emby, Stremio, NAS over SMB and XMLTV. With a TV guide, profiles, Multiview for up to four streams and sync across your devices."
             },
-            "rating": 5.0,
-            "reviews": 6,
+            "rating": 4.9,
+            "reviews": 7,
             "size": "121,4 MB",
             "languages": "NL + 10",
             "links": {
@@ -1936,7 +1940,6 @@
             "name": "VlagDagen BE",
             "section": "ios",
             "status": "live",
-            "icon": "img/vlagdagen-be.webp",
             "category": "lifestyle",
             "platforms": [
                 "iPhone"
@@ -2201,7 +2204,7 @@
             "languages": "NL",
             "chart": {
                 "nl": {
-                    "rank": 53,
+                    "rank": 79,
                     "genre": "Nieuws"
                 }
             },
@@ -2331,6 +2334,17 @@
             },
             "history": [
                 {
+                    "version": "1.0.2",
+                    "date": "2026-12-12",
+                    "notes": {
+                        "en": "We’re making Bingr Track easier to use, so you can spend less time deciding and more time watching.\n\nKeep track of what you’ve seen, save movies and shows to your watchlist, and pick up where you left off in your favorite series.",
+                        "nl": "We maken Bingr Track makkelijker te gebruiken, zodat je minder tijd kwijt bent aan kiezen en meer tijd hebt om te kijken.\n\nHoud bij wat je al hebt gezien, sla films en series op in je kijklijst en pak je favoriete serie waar je was gebleven."
+                    },
+                    "_src": {
+                        "en": "We’re making Bingr Track easier to use, so you can spend less time deciding and more time watching.\n\nKeep track of what you’ve seen, save movies and shows to your watchlist, and pick up where you left off in your favorite series."
+                    }
+                },
+                {
                     "version": "1.0.1",
                     "date": "2026-12-09",
                     "notes": {
@@ -2379,7 +2393,7 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/81/99/e4819972-3c2a-62c5-491e-7da0ac091862/05_lijsten_1206x2622.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/7a/60/487a60e8-9c3e-e8d2-b47f-612be549f0f4/06_beoordelingen_1206x2622.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-09"
+                "date": "2026-12-12"
             },
             "storeText": {
                 "en": "BingrTrack is the companion to Bingr for iPhone and iPad. You watch in Bingr; BingrTrack keeps track of what you watch, shows what’s new and what you still want to see. Everything you follow, in one place.\n\nYou sign in with your Bingr account and pick your Bingr profile. Trakt is optional: you link it once in the Bingr app (My Bingr, Trakt) and BingrTrack uses that link automatically. Without a Trakt link you can still look around, discover titles, view ratings and keep a watchlist: it is saved as My List in your Bingr account and stays in sync with Bingr. Other personal Trakt data stays empty until you link Trakt.\n\nWHAT BINGRTRACK DOES\n• Today: continue watching, start watching, your calendar and recommendations\n• Calendar: a week strip with episodes airing this week, with watched checkmarks\n• Discover: trending, releases and anticipated, for shows and movies\n• Lists: watchlist, history, library, your own and shared lists; your watchlist and My List in Bingr stay in sync\n• Ratings from Trakt, IMDb, TMDB and Rotten Tomatoes on a title page, also per season and episode\n• “Watched in Bingr”: see what you have already watched in Bingr; BingrTrack never changes Bingr\n• Open titles in Bingr with one tap\n• Face ID can optionally be used to restore your session\n• 11 languages: English, Dutch, German, French, Spanish, Italian, Portuguese, Turkish, Polish, Arabic and Simplified Chinese\n\nPLEASE NOTE\nBingrTrack needs a Bingr account and does not play anything itself. Linking Trakt is a Lifetime feature of Bingr. There are no ads and no in-app purchases.\n\nTitle information and images come from Trakt and TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB. BingrTrack is not affiliated with or endorsed by Trakt or TMDB.\n\nPRIVACY\nNo ads, no tracking and no analytics. More at bingr.online/privacy.html.\n\nNeed help? Visit support.bingr.online.\n\nBingrTrack is an app by PixelForges. Find more apps from the developer at lrvdlinden.app.",
