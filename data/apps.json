@@ -252,6 +252,16 @@
             },
             "history": [
                 {
+                    "version": "2.0.10",
+                    "date": "2026-12-14",
+                    "notes": {
+                        "nl": "We werken A-Alerts regelmatig bij, zodat de app snel, stabiel en betrouwbaar blijft. In deze versie hebben we de snelheid en de stabiliteit verbeterd, de pushmeldingen betrouwbaarder gemaakt en kleine foutjes opgelost.\n\nTevreden over A-Alerts? Laat een beoordeling achter in de App Store, dat helpt ons enorm. Vragen of tips? Je vindt ons via Instellingen › Hulp in de app."
+                    },
+                    "_src": {
+                        "nl": "We werken A-Alerts regelmatig bij, zodat de app snel, stabiel en betrouwbaar blijft. In deze versie hebben we de snelheid en de stabiliteit verbeterd, de pushmeldingen betrouwbaarder gemaakt en kleine foutjes opgelost.\n\nTevreden over A-Alerts? Laat een beoordeling achter in de App Store, dat helpt ons enorm. Vragen of tips? Je vindt ons via Instellingen › Hulp in de app."
+                    }
+                },
+                {
                     "version": "2.0.9",
                     "date": "2026-12-11",
                     "notes": {
@@ -367,17 +377,11 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/96/81/e8968156-5109-acb6-a700-1ec95ab11e5b/07_statistieken_1206x2622.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/97/02/f49702e6-5324-874f-c2c7-aaae14201106/08_instellingen_1206x2622.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-11"
+                "date": "2026-12-14"
             },
             "storeText": {
                 "nl": "A-Alerts laat live zien wat er gebeurt in de gemeente Apeldoorn en Teuge: meldingen van brandweer, ambulance, politie en traumahelikopter, samen met NL-Alert, Burgernet, AMBER Alert, Vermist Kind Alert, VNOG-incidenten, KNMI-weerwaarschuwingen, het verkeer en het laatste nieuws.\n\nLIVE PAGER\n• Alle P2000-meldingen van 26 plaatsen en buurtschappen, per dag gegroepeerd\n• NL-Alert, Burgernet en VNOG-incidenten tussen de meldingen, met de tijd van de melding\n• KNMI-waarschuwing (code geel, oranje of rood) als balk bovenaan zolang hij geldt\n• Alle waarschuwingen van de laatste 30 dagen terug te lezen\n• Verberg meldingen die je al hebt gezien: ben je overal bij, dan zie je ‘Je bent helemaal bij’\n\nNIEUWS\n• Politieberichten over Apeldoorn, de dorpen en buurtschappen (bron politie.nl)\n• 112 Nieuws per plaats, met een link naar het volledige artikel\n• Liveblogs bij Burgernet, AMBER Alert, Vermist Kind Alert, NL-Alert en VNOG: een tijdlijn met het nieuwste bericht bovenaan\n\nAMBER ALERT EN VERMIST KIND ALERT\n• De oproepen van de politie bij een vermist kind, met foto en signalement zolang de oproep loopt\n• Eigen pushmelding, een balk bovenaan en een knop om direct te bellen\n• Na afloop verdwijnen foto en beschrijving automatisch\n\nVERKEER\n• Files, ongevallen, afsluitingen, werkzaamheden en vaste flitsers: op de A1, de A50 en in de dorpen\n• Met richting, traject en vertraging, elke minuut bijgewerkt\n\nVNOG-INCIDENTEN\n• Grote incidenten waarover de Veiligheidsregio Noord- en Oost-Gelderland bericht, met elke update, de GRIP en de afsluiting\n• Op de kaart gekoppeld aan de P2000-meldingen van het incident\n\nKAART MET LAGEN EN FILTERS\n• Filter met één tik op brandweer, ambulance, politie, traumaheli, Burgernet, NL-Alert en VNOG\n• Zet zelf aan of uit: verkeer, flitsers, KNMI-gebieden, grens werkgebied, kazernes, ziekenhuizen en vliegbases\n• Lifeliners, Medic 01, politiehelikopters, kustwacht en Nederlandse militaire toestellen live, met koers, hoogte en snelheid\n\nHELIKOPTERS EN VLIEGTUIGEN\n• Routespoor van deze vlucht, de laatste 30 minuten of 2 uur\n• Waarschijnlijke bestemming: het ziekenhuis of de basis waar hij naartoe vliegt, met aankomsttijd\n• Vluchten terugspelen op 30× tot 300× snelheid\n• Pushmelding wanneer een Lifeliner opstijgt voor een melding in Apeldoorn\n\nALLES OVER DE MELDING\n• Grote kaart met Look Around en 3D\n• Gealarmeerde kazernes met hun route en een geschatte aankomsttijd\n• De Lifeliner van de melding live op de kaart, met zijn route\n• Verloop: alle meldingen van hetzelfde incident als tijdlijn, de nieuwste bovenaan\n• Capcodes, voertuigen en het weer op het moment van de melding\n• Route via Apple Kaarten of Google Maps, en delen met één tik\n\nWAARSCHUWINGEN\n• Dezelfde detailpagina voor NL-Alert, Burgernet, VNOG en KNMI: kaart met gebied of plek, het bericht en het weer\n• KNMI zoals op knmi.nl: kop, omschrijving, risico's en advies, en het verloop per code\n• Het weer live bij een weercode; opgeheven waarschuwingen tonen code groen, met de code die gold\n\nPUSHMELDINGEN\n• Tot vijf meldingsprofielen met eigen plaatsen, disciplines, prioriteiten, waarschuwingen en tijden\n• Volg een capcode met een ster, bijvoorbeeld je eigen kazerne, ook buiten je plaatsen en straal\n• KNMI: ook een melding een uur voordat de code ingaat en als hij wordt opgeheven\n• Pushmelding met een kaartje van de plek en knoppen voor Bewaar en Apple Kaarten\n• Mijn buurt: alleen meldingen binnen een straal rond jou\n\nOVERAL\n• iPhone, iPad, Mac, Apple Watch en Apple TV (meldkamerweergave)\n• Widgets, iCloud-synchronisatie van je instellingen en Face ID-vergrendeling\n• Status van alle onderdelen in Instellingen en op a-alerts.nl/status\n\nGeen account nodig, geen advertenties en geen tracking.\n\nA-Alerts is onafhankelijk en geen officiële dienst van hulpdiensten of overheid. Niet alle meldingen gaan via P2000. Bel bij nood altijd 112.\n\nGemaakt door PixelForges. Meer apps van de ontwikkelaar vind je in de app onder Instellingen.",
                 "promo_nl": "Alle P2000-meldingen van Apeldoorn, met NL-Alert, Burgernet, KNMI en live Lifeliners met route en bestemming. Op de kaart, als pushmelding en op al je Apple-apparaten."
-            },
-            "chart": {
-                "nl": {
-                    "rank": 187,
-                    "genre": "Nieuws"
-                }
             }
         },
         {
@@ -550,6 +554,18 @@
             },
             "history": [
                 {
+                    "version": "1.1.2",
+                    "date": "2026-12-14",
+                    "notes": {
+                        "nl": "Nieuw in Weekdot\n\n- Inzichten: zie hoe je week, maand of jaar eruitziet, met de tijd per agenda, je drukste dag, je langste vrije blok en een vergelijking met de vorige periode. Met Apple Intelligence (als dat beschikbaar is op je toestel) schrijft Weekdot er ook een samenvatting bij. Alles gebeurt op je toestel. Je vindt het onder Weergaven › Inzichten.\n- Snel toevoegen leest geplakte berichten: plak een bericht uit de groepsapp en Weekdot haalt er de datum, tijd, plaats en notities uit, zoals \"zaterdag de 20e om 3 uur bij tante Ria\".\n- Verplaats afspraak met Siri en Opdrachten: kies een afspraak en een nieuwe tijd, de duur blijft hetzelfde.\n- Printen en bewaren als pdf in de Weekdot-huisstijl, met een header, gekleurde afspraken en een footer met je agenda's.\n- Geschiedenis op Homey: kies onder Instellingen › Homey hoeveel dagen voorbije afspraken (7, 14 of 30) grijs op je Homey-dashboard blijven staan.\n- Maandweergave op de iPhone: tik op een dag en die opent in een paneel met de afspraken van die dag, \"Open dag\" en een \"+\" voor een nieuwe afspraak. Tik in het paneel op een afspraak om die te openen.\n- Dagvolgorde in het weekraster: kies onder Instellingen › Weergaven › Dagvolgorde of de dagen van boven naar onder lopen of van links naar rechts (ma di / wo do / vr za-zo).\n- Homey sneller bijgewerkt: zet een Homey-Flow een afspraak klaar, dan haalt Weekdot die meteen op in plaats van pas na een uur.\n- Afspraken verwijderen vanuit Homey: met de nieuwe kaart in de Weekdot-app op Homey verwijdert Weekdot afspraken waarvan de titel een woord bevat.\n- Opdracht \"Werk Homey bij\": stuurt je afspraken naar Homey en haalt wachtende afspraken op, zonder Weekdot te openen. Voeg hem met één tik toe onder Instellingen › Homey.\n- Is het lokale adres van je Homey niet bereikbaar, dan gaat Weekdot direct via Homey Cloud, met een duidelijke melding in plaats van een fout.\n- Mac: Weekdot start weer gewoon op.\n\nWe werken voortdurend aan Weekdot om het beheren van je agenda makkelijker en prettiger te maken.",
+                        "en": "New in Weekdot\n\n- Insights: see how your week, month or year looks, with the time per calendar, your busiest day, your longest free block and a comparison with the period before. With Apple Intelligence (when available on your device) Weekdot also writes a summary. Everything happens on your device. Find it under Views › Insights.\n- Quick Add reads pasted messages: paste a message from a group chat and Weekdot picks out the date, time, place and notes, such as \"Saturday the 20th at 3 at Aunt Ria's\".\n- Move Event with Siri and Shortcuts: pick an event and a new time, and the length stays the same.\n- Print and save as PDF in the Weekdot style, with a header, colored events and a footer with your calendars.\n- History on Homey: choose under Settings › Homey how many days past events (7, 14 or 30) stay grey on your Homey dashboard.\n- Month view on iPhone: tap a day to open it in a panel with that day's events, \"Open Day\" and a \"+\" for a new event. Tap an event in the panel to open it.\n- Day order in the week grid: choose under Settings › Views › Day Order whether the days run top to bottom or left to right (Mon Tue / Wed Thu / Fri Sat-Sun).\n- Homey updates sooner: when a Homey Flow queues an event, Weekdot picks it up right away instead of after an hour.\n- Delete events from Homey: with the new card in the Weekdot app on Homey, Weekdot deletes events whose title contains a word.\n- \"Update Homey\" shortcut: sends your events to Homey and picks up waiting events, without opening Weekdot. Add it with one tap under Settings › Homey.\n- When your Homey's local address can't be reached, Weekdot goes straight through Homey Cloud, with a clear message instead of an error.\n- Mac: Weekdot starts up normally again.\n\nWe keep working on Weekdot to make managing your calendar easier and more pleasant."
+                    },
+                    "_src": {
+                        "nl": "Nieuw in Weekdot\n\n- Inzichten: zie hoe je week, maand of jaar eruitziet, met de tijd per agenda, je drukste dag, je langste vrije blok en een vergelijking met de vorige periode. Met Apple Intelligence (als dat beschikbaar is op je toestel) schrijft Weekdot er ook een samenvatting bij. Alles gebeurt op je toestel. Je vindt het onder Weergaven › Inzichten.\n- Snel toevoegen leest geplakte berichten: plak een bericht uit de groepsapp en Weekdot haalt er de datum, tijd, plaats en notities uit, zoals \"zaterdag de 20e om 3 uur bij tante Ria\".\n- Verplaats afspraak met Siri en Opdrachten: kies een afspraak en een nieuwe tijd, de duur blijft hetzelfde.\n- Printen en bewaren als pdf in de Weekdot-huisstijl, met een header, gekleurde afspraken en een footer met je agenda's.\n- Geschiedenis op Homey: kies onder Instellingen › Homey hoeveel dagen voorbije afspraken (7, 14 of 30) grijs op je Homey-dashboard blijven staan.\n- Maandweergave op de iPhone: tik op een dag en die opent in een paneel met de afspraken van die dag, \"Open dag\" en een \"+\" voor een nieuwe afspraak. Tik in het paneel op een afspraak om die te openen.\n- Dagvolgorde in het weekraster: kies onder Instellingen › Weergaven › Dagvolgorde of de dagen van boven naar onder lopen of van links naar rechts (ma di / wo do / vr za-zo).\n- Homey sneller bijgewerkt: zet een Homey-Flow een afspraak klaar, dan haalt Weekdot die meteen op in plaats van pas na een uur.\n- Afspraken verwijderen vanuit Homey: met de nieuwe kaart in de Weekdot-app op Homey verwijdert Weekdot afspraken waarvan de titel een woord bevat.\n- Opdracht \"Werk Homey bij\": stuurt je afspraken naar Homey en haalt wachtende afspraken op, zonder Weekdot te openen. Voeg hem met één tik toe onder Instellingen › Homey.\n- Is het lokale adres van je Homey niet bereikbaar, dan gaat Weekdot direct via Homey Cloud, met een duidelijke melding in plaats van een fout.\n- Mac: Weekdot start weer gewoon op.\n\nWe werken voortdurend aan Weekdot om het beheren van je agenda makkelijker en prettiger te maken.",
+                        "en": "New in Weekdot\n\n- Insights: see how your week, month or year looks, with the time per calendar, your busiest day, your longest free block and a comparison with the period before. With Apple Intelligence (when available on your device) Weekdot also writes a summary. Everything happens on your device. Find it under Views › Insights.\n- Quick Add reads pasted messages: paste a message from a group chat and Weekdot picks out the date, time, place and notes, such as \"Saturday the 20th at 3 at Aunt Ria's\".\n- Move Event with Siri and Shortcuts: pick an event and a new time, and the length stays the same.\n- Print and save as PDF in the Weekdot style, with a header, colored events and a footer with your calendars.\n- History on Homey: choose under Settings › Homey how many days past events (7, 14 or 30) stay grey on your Homey dashboard.\n- Month view on iPhone: tap a day to open it in a panel with that day's events, \"Open Day\" and a \"+\" for a new event. Tap an event in the panel to open it.\n- Day order in the week grid: choose under Settings › Views › Day Order whether the days run top to bottom or left to right (Mon Tue / Wed Thu / Fri Sat-Sun).\n- Homey updates sooner: when a Homey Flow queues an event, Weekdot picks it up right away instead of after an hour.\n- Delete events from Homey: with the new card in the Weekdot app on Homey, Weekdot deletes events whose title contains a word.\n- \"Update Homey\" shortcut: sends your events to Homey and picks up waiting events, without opening Weekdot. Add it with one tap under Settings › Homey.\n- When your Homey's local address can't be reached, Weekdot goes straight through Homey Cloud, with a clear message instead of an error.\n- Mac: Weekdot starts up normally again.\n\nWe keep working on Weekdot to make managing your calendar easier and more pleasant."
+                    }
+                },
+                {
                     "version": "1.1.0",
                     "date": "2026-12-10",
                     "notes": {
@@ -671,43 +687,39 @@
                 "en": "New"
             },
             "languages": "NL + 32",
-            "size": "35,7 MB",
+            "size": "36,9 MB",
             "reviews": 13,
             "rating": 4.8,
             "added": "2026-10-25",
             "featured": true,
             "storeShots": {
                 "nl": [
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/8a/f2/de8af22a-7aa6-3741-1981-394536de7866/01-week.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/bd/a3/6cbda391-55af-6700-ca23-abf6d72dda08/02-day.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/bc/a9/f8bca9bb-addc-ca8f-b235-2b99c266b635/03-month.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/07/41/3707413a-ab98-b280-efb1-4ed6e732b511/04-discover.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/91/9e/09919e2b-3cb3-bb8e-6934-b99eb1d1571e/05-sports.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/2c/70/1a2c707c-8533-25e5-3f5b-8ace19d3aee1/06-event.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/09/64/d10964fa-a111-a2f6-fb0d-042b8f87cf9f/07-list.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/14/1b/f1141b8b-77fa-c153-5195-d3b1a25d4575/08-week-dark.png/1290x2796bb.jpg"
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/bb/68/05bb6825-3c60-3681-54da-e333caa54868/01-week.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/3d/71/df3d71d1-30a0-f84a-6294-7bde349f32fa/02-day.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/1e/fa/451efa42-c6fb-6733-de66-8d82d81af17f/03-month.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/94/d3/8194d373-2273-7d21-2266-acda65a27456/04-discover.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/64/03/08640316-2e94-6bd8-5501-634b644b4ea1/05-sports.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/21/7a/97217a1a-1b2c-d30e-70d5-2562d243951f/06-event.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/b1/2d/09b12deb-a000-46a7-2ba3-98153c33588d/07-list.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/9d/24/629d2438-5f96-cae4-be02-325d5bdb14ee/08-week-dark.png/1290x2796bb.jpg"
                 ],
                 "en": [
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/8a/f2/de8af22a-7aa6-3741-1981-394536de7866/01-week.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/bd/a3/6cbda391-55af-6700-ca23-abf6d72dda08/02-day.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/bc/a9/f8bca9bb-addc-ca8f-b235-2b99c266b635/03-month.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/07/41/3707413a-ab98-b280-efb1-4ed6e732b511/04-discover.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/91/9e/09919e2b-3cb3-bb8e-6934-b99eb1d1571e/05-sports.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/2c/70/1a2c707c-8533-25e5-3f5b-8ace19d3aee1/06-event.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/09/64/d10964fa-a111-a2f6-fb0d-042b8f87cf9f/07-list.png/1290x2796bb.jpg",
-                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/14/1b/f1141b8b-77fa-c153-5195-d3b1a25d4575/08-week-dark.png/1290x2796bb.jpg"
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/de/6a/cdde6a50-96fd-4cf5-4b89-9b8c72f00eed/01-week.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/e2/16/3ee2168a-d7bd-d5ff-895c-4e0c6fd1aabc/02-day.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/19/36/e1193604-f618-c0e1-3344-15e94b1f9682/03-month.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/1c/d3/941cd3a9-6777-b830-3221-9953bbcdbb65/04-discover.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/94/c7/8a94c7a5-34c8-3162-3479-2596bf39d23b/05-sports.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/71/be/0271bee7-0dd4-92b9-1bde-049746feb84c/06-event.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/08/5a/3f085a48-85e7-0ebc-bf7e-dd3498635ce6/07-list.png/1290x2796bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/32/e5/d832e51e-a591-b781-652a-265587248b81/08-week-dark.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-10"
+                "date": "2026-12-14"
             },
             "storeText": {
                 "en": "YOUR WEEK, YOUR WAY\n\n• See seven days at once by default, or choose anywhere from one to seven days.\n• Switch between day, week, month, year and list views.\n• Drag events to another day, resize them and copy them in a tap.\n\nMAKE IT YOURS\n\n• Add your own colours and emoji to events.\n• Automatically apply them with title-based rules.\n• Save templates for events you plan often.\n• Create calendar sets to switch between work, family and more.\n\nALL YOUR CALENDARS TOGETHER\n\nUse the calendars already connected to Apple's Calendar app, including iCloud, Google and Outlook. Or create your own Weekdot calendars, synced through your iCloud. Subscribe to public holidays or any .ics calendar.\n\nON ALL YOUR APPLE DEVICES\n\nKeep track with Today, Up Next and Week widgets. On Apple Watch, see today's events, the week ahead and handy watch-face complications. On your Mac, use keyboard shortcuts to plan faster.\n\nWeekdot also includes recurring events, notifications, places with Apple Maps, optional weather, dark mode and more than 30 languages.\n\nNo Weekdot account, ads or tracking. Your calendar remains yours.",
                 "promo_en": "Your whole week at a glance. Plan faster with colours, templates and helpful widgets. Made for iPhone, iPad, Mac and Apple Watch.",
-                "nl": "JOUW WEEK, JOUW MANIER\n\n• Bekijk standaard zeven dagen tegelijk, of kies er een tot zeven dagen.\n• Wissel tussen dag-, week-, maand-, jaar- en lijstweergave.\n• Sleep afspraken naar een andere dag, pas hun grootte aan en kopieer ze met één tik.\n\nMAAK HET JOUW EIGEN\n\n• Voeg je eigen kleuren en emoji toe aan afspraken.\n• Pas ze automatisch toe met regels op basis van de titel.\n• Sla sjablonen op voor afspraken die je vaak plant.\n• Maak agendasets aan om te wisselen tussen werk, familie en meer.\n\nAL JE AGENDA'S SAMEN\n\nGebruik de agenda's die al zijn verbonden met de Calendar-app van Apple, waaronder iCloud, Google en Outlook. Of maak je eigen Weekdot-agenda's aan, gesynchroniseerd via je iCloud. Abonneer je op feestdagen of een willekeurige .ics-agenda.\n\nOP AL JOUW APPLE-APPARATEN\n\nHou alles in de gaten met de widgets Today, Up Next en Week. Zie op Apple Watch de afspraken van vandaag, de komende week en handige complicaties voor de wijzerplaat. Gebruik op je Mac sneltoetsen om sneller te plannen.\n\nWeekdot biedt ook terugkerende afspraken, meldingen, locaties met Apple Maps, optioneel weer, donkere modus en meer dan 30 talen.\n\nGeen Weekdot-account, advertenties of tracking. Je agenda blijft van jou.",
-                "promo_nl": "Je hele week in één oogopslag. Plan sneller met kleuren, sjablonen en handige widgets. Gemaakt voor iPhone, iPad, Mac en Apple Watch.",
-                "_src": {
-                    "nl": "YOUR WEEK, YOUR WAY\n\n• See seven days at once by default, or choose anywhere from one to seven days.\n• Switch between day, week, month, year and list views.\n• Drag events to another day, resize them and copy them in a tap.\n\nMAKE IT YOURS\n\n• Add your own colours and emoji to events.\n• Automatically apply them with title-based rules.\n• Save templates for events you plan often.\n• Create calendar sets to switch between work, family and more.\n\nALL YOUR CALENDARS TOGETHER\n\nUse the calendars already connected to Apple's Calendar app, including iCloud, Google and Outlook. Or create your own Weekdot calendars, synced through your iCloud. Subscribe to public holidays or any .ics calendar.\n\nON ALL YOUR APPLE DEVICES\n\nKeep track with Today, Up Next and Week widgets. On Apple Watch, see today's events, the week ahead and handy watch-face complications. On your Mac, use keyboard shortcuts to plan faster.\n\nWeekdot also includes recurring events, notifications, places with Apple Maps, optional weather, dark mode and more than 30 languages.\n\nNo Weekdot account, ads or tracking. Your calendar remains yours.",
-                    "promo_nl": "Your whole week at a glance. Plan faster with colours, templates and helpful widgets. Made for iPhone, iPad, Mac and Apple Watch."
-                }
+                "nl": "Weekdot laat je hele week in één oogopslag zien. Een snelle, overzichtelijke agenda voor iPhone, iPad, Mac en Apple Watch — gratis, zonder account en zonder advertenties.\n\nJE WEEK, OVERZICHTELIJK\n• Weekweergave met 7 dagen als strak raster van dagvakken, of als tijdlijn\n• Dag-, meerdaagse, maand-, jaar- en lijstweergave\n• Weeknummers, gearceerde weekenden, een lijn voor de huidige tijd en knijpen om te zoomen\n• Sleep om afspraken te verplaatsen of langer te maken, kopieer en plak, dupliceer met één tik\n• Maandweergave op iPhone: tik op een dag voor een paneel met de afspraken van die dag\n• Kies of de dagen in het weekraster van boven naar onder of van links naar rechts lopen\n\nJE EIGEN AGENDA'S — ÉN DIE JE AL GEBRUIKT\n• Weekdot heeft eigen agenda's, privé gesynchroniseerd via iCloud\n• Toon en bewerk desgewenst elke agenda uit de Agenda-app: iCloud, Google, Outlook, Exchange, Yahoo en CalDAV\n• Geef elke agenda en afspraak een eigen kleur en emoji, of laat regels dat automatisch doen\n• Sjablonen en slimme suggesties voor afspraken die je vaak plant\n• Herhalende afspraken, tijdzones, reistijd, genodigden, notities en links\n\nABONNEER JE OP AGENDA'S\n• Feestdagen voor 60+ landen, schoolvakanties en vlagdagen\n• Sport: voetbalcompetities en -clubs, Formule 1, MotoGP, tennis, wielrennen, NFL, NBA en meer\n• Afvalkalender (Nederland, België, Noorwegen), sterrenbeelden en astronomie\n• Of voeg een willekeurige ICS-/webcal-link toe — automatisch up-to-date\n\nMELDINGEN DIE MEER VERTELLEN\n• Meldingen op iPhone, iPad, Mac en Apple Watch met tijd, plaats en reistijd\n• Stel uit, of plan direct vanuit de melding een route in Apple Kaarten\n• Adressen vullen zich aan terwijl je typt, met een kaart bij elke afspraak\n\nWIDGETS EN APPLE WATCH\n• Widgets voor beginscherm en toegangsscherm in de stijl die je kent: Vandaag, Hierna, Lijst, Maand en Week — met afspraken waar je doorheen bladert\n• Apple Watch-app voor je dag en je week\n• Complicaties: hierna, vandaag, aftellen, resterend vandaag, weeknummer en drie weken\n\nSNEL BIJ JE AGENDA\n• Siri en Opdrachten: \"Zet in Weekdot\" of \"Wat is mijn volgende afspraak in Weekdot\"\n• Live Activity: je huidige of volgende afspraak op het toegangsscherm en in het Dynamic Island\n• Bedieningspaneel en Actieknop: Nieuwe afspraak, Snel toevoegen en Vandaag\n• Focusfilters: bijvoorbeeld alleen je werkagenda's tijdens Werk\n• Menubalk op de Mac, elke ochtend een dagoverzicht, en je week of maand afdrukken of bewaren als pdf\n• Werkt met Homey: zet afspraken in je agenda vanuit een Flow\n\nOVERAL, IN JOUW TAAL\n• Native apps voor iPhone, iPad, Mac en Apple Watch\n• Beschikbaar in 34 talen, volgt de taal van je apparaat\n• Lichte en donkere modus\n\nPRIVACY STAAT VOOROP\nJe afspraken blijven in je eigen agenda-accounts en je privé-iCloud. Weekdot heeft geen accounts, geen advertenties en geen tracking.",
+                "promo_nl": "Je week in één oogopslag op iPhone, iPad, Mac en Apple Watch. Gratis, met widgets, complicaties, uitgebreide meldingen en agenda's om je op te abonneren."
             }
         },
         {
@@ -1554,6 +1566,66 @@
             },
             "history": [
                 {
+                    "version": "1.1.5",
+                    "date": "2026-12-14",
+                    "notes": {
+                        "nl": "Het apparaat Weekdot-status heeft een eigen icoon en eigen afbeeldingen: een statusscherm met de week en de afspraken van vandaag, in plaats van het app-icoon.",
+                        "en": "The Weekdot status device has its own icon and pictures: a status display with the week and today's events, instead of the app icon."
+                    },
+                    "_src": {
+                        "nl": "Het apparaat Weekdot-status heeft een eigen icoon en eigen afbeeldingen: een statusscherm met de week en de afspraken van vandaag, in plaats van het app-icoon.",
+                        "en": "The Weekdot status device has its own icon and pictures: a status display with the week and today's events, instead of the app icon."
+                    }
+                },
+                {
+                    "version": "1.1.4",
+                    "date": "2026-12-14",
+                    "notes": {
+                        "nl": "Het apparaat Weekdot-status heeft nu eigen iconen: een agenda voor de afspraken, vandaag gemarkeerd voor de afspraken van vandaag, een zandloper voor wat er wacht, twee pijlen voor de laatste update en een telefoon voor het apparaat dat ze stuurde.",
+                        "en": "The Weekdot status device now shows its own icons: a calendar for the events, today marked for events today, an hourglass for what's waiting, two arrows for the last update and a phone for the device that sent them."
+                    },
+                    "_src": {
+                        "nl": "Het apparaat Weekdot-status heeft nu eigen iconen: een agenda voor de afspraken, vandaag gemarkeerd voor de afspraken van vandaag, een zandloper voor wat er wacht, twee pijlen voor de laatste update en een telefoon voor het apparaat dat ze stuurde.",
+                        "en": "The Weekdot status device now shows its own icons: a calendar for the events, today marked for events today, an hourglass for what's waiting, two arrows for the last update and a phone for the device that sent them."
+                    }
+                },
+                {
+                    "version": "1.1.3",
+                    "date": "2026-12-14",
+                    "notes": {
+                        "nl": "Nieuwe kaarten: een afspraak eindigt over … minuten, een afspraak begint of eindigt binnen … minuten, een afspraak waarvan titel, locatie of agenda een woord bevat, afspraken uit een agenda verwijderen (vraagt de nieuwste Weekdot-app), vraag Weekdot om bij te werken, en een waarschuwing als Weekdot al … uur geen afspraken heeft gestuurd. Nieuwe tags: duur en bezet op afspraakkaarten, plus meer globale tags (eindtijd, datum, duur, agenda, locatie en begint over van de volgende afspraak, afspraken van vandaag en morgen, weeknummer, en de volgende afspraak per agenda). Nieuw apparaat Weekdot-status met het aantal afspraken, de laatste update en wat er wacht.",
+                        "en": "New cards: an event ends in … minutes, an event starts or ends within … minutes, an event whose title, location or calendar contains a word, delete events from a calendar (needs the newest Weekdot app), ask Weekdot to update, and a warning when Weekdot has not sent events for … hours. New tags: duration and busy on event cards, plus more global tags (next event end time, date, duration, calendar, location and starts in, today's and tomorrow's events, week number, and the next event per calendar). New device Weekdot status with the number of events, the last update and what's waiting."
+                    },
+                    "_src": {
+                        "nl": "Nieuwe kaarten: een afspraak eindigt over … minuten, een afspraak begint of eindigt binnen … minuten, een afspraak waarvan titel, locatie of agenda een woord bevat, afspraken uit een agenda verwijderen (vraagt de nieuwste Weekdot-app), vraag Weekdot om bij te werken, en een waarschuwing als Weekdot al … uur geen afspraken heeft gestuurd. Nieuwe tags: duur en bezet op afspraakkaarten, plus meer globale tags (eindtijd, datum, duur, agenda, locatie en begint over van de volgende afspraak, afspraken van vandaag en morgen, weeknummer, en de volgende afspraak per agenda). Nieuw apparaat Weekdot-status met het aantal afspraken, de laatste update en wat er wacht.",
+                        "en": "New cards: an event ends in … minutes, an event starts or ends within … minutes, an event whose title, location or calendar contains a word, delete events from a calendar (needs the newest Weekdot app), ask Weekdot to update, and a warning when Weekdot has not sent events for … hours. New tags: duration and busy on event cards, plus more global tags (next event end time, date, duration, calendar, location and starts in, today's and tomorrow's events, week number, and the next event per calendar). New device Weekdot status with the number of events, the last update and what's waiting."
+                    }
+                },
+                {
+                    "version": "1.1.2",
+                    "date": "2026-12-14",
+                    "notes": {
+                        "nl": "Afspraken die je met een Flow toevoegt, staan nu veel sneller in Weekdot op je iPhone, iPad of Mac: Homey vraagt Weekdot ze meteen op te halen in plaats van te wachten op de controle van elk uur. Alleen een vingerafdruk van de koppeling gaat mee, nooit de koppelsleutel zelf.",
+                        "en": "Events you add with a Flow now reach Weekdot on your iPhone, iPad or Mac much sooner: Homey asks Weekdot to fetch them right away instead of waiting for the hourly check. Only a fingerprint of the link is sent, never the link key itself."
+                    },
+                    "_src": {
+                        "nl": "Afspraken die je met een Flow toevoegt, staan nu veel sneller in Weekdot op je iPhone, iPad of Mac: Homey vraagt Weekdot ze meteen op te halen in plaats van te wachten op de controle van elk uur. Alleen een vingerafdruk van de koppeling gaat mee, nooit de koppelsleutel zelf.",
+                        "en": "Events you add with a Flow now reach Weekdot on your iPhone, iPad or Mac much sooner: Homey asks Weekdot to fetch them right away instead of waiting for the hourly check. Only a fingerprint of the link is sent, never the link key itself."
+                    }
+                },
+                {
+                    "version": "1.1.1",
+                    "date": "2026-12-08",
+                    "notes": {
+                        "nl": "Nieuwe triggers: er is een afspraak toegevoegd, gewijzigd of verwijderd, met titel, begin en einde, locatie, hele dag, agenda en apparaat als tags (\"gewijzigd\" ook met de vorige waarden en wat er is gewijzigd). Homey vergelijkt wat Weekdot stuurt, dus de kaart start bij de volgende synchronisatie van Weekdot. Grote aantallen wijzigingen tegelijk (bijvoorbeeld na een andere instelling in Weekdot) worden overgeslagen.",
+                        "en": "New triggers: an event was added, changed or deleted, with title, start and end, location, all-day, calendar and device as tags (\"changed\" also has the previous values and what changed). Homey compares what Weekdot sends, so the card fires at the next sync of Weekdot. Big changes at once (for example after changing a setting in Weekdot) are skipped."
+                    },
+                    "_src": {
+                        "nl": "Nieuwe triggers: er is een afspraak toegevoegd, gewijzigd of verwijderd, met titel, begin en einde, locatie, hele dag, agenda en apparaat als tags (\"gewijzigd\" ook met de vorige waarden en wat er is gewijzigd). Homey vergelijkt wat Weekdot stuurt, dus de kaart start bij de volgende synchronisatie van Weekdot. Grote aantallen wijzigingen tegelijk (bijvoorbeeld na een andere instelling in Weekdot) worden overgeslagen.",
+                        "en": "New triggers: an event was added, changed or deleted, with title, start and end, location, all-day, calendar and device as tags (\"changed\" also has the previous values and what changed). Homey compares what Weekdot sends, so the card fires at the next sync of Weekdot. Big changes at once (for example after changing a setting in Weekdot) are skipped."
+                    }
+                },
+                {
                     "version": "1.1.0",
                     "date": "2026-12-07",
                     "notes": {
@@ -1611,65 +1683,6 @@
                     "_src": {
                         "nl": "Widget Volgend videogesprek: in de kleur van de dienst (Teams paars, Meet groen, Zoom blauw…), helemaal ingekleurd vanaf 10 minuten voor de start, net als de knoppen Deelnemen in Weekdot.",
                         "en": "Next video call widget: the service's own colour (Teams purple, Meet green, Zoom blue…), filled in from 10 minutes before the start, just like the Join buttons in Weekdot."
-                    }
-                },
-                {
-                    "version": "1.0.5",
-                    "date": "2026-11-11",
-                    "notes": {
-                        "nl": "Videogesprekken: nieuwe kaarten als een videogesprek (Meet, Teams, FaceTime, Zoom…) begint, eindigt of over … minuten begint, een conditie 'Ik zit in een videogesprek' en een widget Volgend videogesprek. Ook nieuw: 'Ik ben bezet', 'eerste afspraak van de dag begint over … minuten' en 'tijd om te vertrekken' (reistijd uit Weekdot), plus waarden voor de gesprekslink, reistijd en vertrektijd. Voor gesprekken is Weekdot 1.0.4 op je iPhone nodig.",
-                        "en": "Video calls: new cards when a video call (Meet, Teams, FaceTime, Zoom…) starts, ends or starts in … minutes, a condition 'I'm in a video call' and a Next video call widget. Also new: 'I'm busy', 'first event of the day starts in … minutes' and 'time to leave' (travel time from Weekdot), plus tokens for the call link, travel time and time to leave. Needs Weekdot 1.0.4 on your iPhone for calls."
-                    },
-                    "_src": {
-                        "nl": "Videogesprekken: nieuwe kaarten als een videogesprek (Meet, Teams, FaceTime, Zoom…) begint, eindigt of over … minuten begint, een conditie 'Ik zit in een videogesprek' en een widget Volgend videogesprek. Ook nieuw: 'Ik ben bezet', 'eerste afspraak van de dag begint over … minuten' en 'tijd om te vertrekken' (reistijd uit Weekdot), plus waarden voor de gesprekslink, reistijd en vertrektijd. Voor gesprekken is Weekdot 1.0.4 op je iPhone nodig.",
-                        "en": "Video calls: new cards when a video call (Meet, Teams, FaceTime, Zoom…) starts, ends or starts in … minutes, a condition 'I'm in a video call' and a Next video call widget. Also new: 'I'm busy', 'first event of the day starts in … minutes' and 'time to leave' (travel time from Weekdot), plus tokens for the call link, travel time and time to leave. Needs Weekdot 1.0.4 on your iPhone for calls."
-                    }
-                },
-                {
-                    "version": "1.0.4",
-                    "date": "2026-11-09",
-                    "notes": {
-                        "nl": "Agenda-widget: het label voor afspraken die de hele dag duren valt niet meer over de titel heen in het Duits en andere talen, en blijft op één regel.",
-                        "en": "Agenda widget: the label for all-day events no longer overlaps the title in German and other languages, and stays on one line."
-                    },
-                    "_src": {
-                        "nl": "Agenda-widget: het label voor afspraken die de hele dag duren valt niet meer over de titel heen in het Duits en andere talen, en blijft op één regel.",
-                        "en": "Agenda widget: the label for all-day events no longer overlaps the title in German and other languages, and stays on one line."
-                    }
-                },
-                {
-                    "version": "1.0.2",
-                    "date": "2026-11-06",
-                    "notes": {
-                        "nl": "Widgets volgen nu de lichte of donkere modus van je Homey-dashboard, zodat alle tekst weer goed leesbaar is.",
-                        "en": "Widgets now follow the light or dark mode of your Homey dashboard, so all text is readable again."
-                    },
-                    "_src": {
-                        "nl": "Widgets volgen nu de lichte of donkere modus van je Homey-dashboard, zodat alle tekst weer goed leesbaar is.",
-                        "en": "Widgets now follow the light or dark mode of your Homey dashboard, so all text is readable again."
-                    }
-                },
-                {
-                    "version": "1.0.1",
-                    "date": "2026-11-04",
-                    "notes": {
-                        "nl": "Nieuw: \"Een afspraak begint over … dagen\" (tot 3 maanden vooruit, op een tijdstip dat jij kiest, ook voor hele-dag-afspraken) en de conditie \"Er is over … dagen een afspraak\". Alle condities kun je omdraaien. Voor meer dan 7 dagen is Weekdot 1.0.3 of nieuwer nodig. Zes nieuwe widgets: Volgende afspraak, Vrij of bezet, Aftellen, Deze week, Tijdlijn van vandaag en Minimaand.",
-                        "en": "New: \"An event starts in … days\" (up to 3 months ahead, at a time you choose, also for all-day events) and the condition \"There is an event in … days\". All conditions can be inverted. Needs Weekdot 1.0.3 or later for more than 7 days. Six new widgets: Next event, Free or busy, Countdown, This week, Today's timeline and Mini month."
-                    },
-                    "_src": {
-                        "nl": "Nieuw: \"Een afspraak begint over … dagen\" (tot 3 maanden vooruit, op een tijdstip dat jij kiest, ook voor hele-dag-afspraken) en de conditie \"Er is over … dagen een afspraak\". Alle condities kun je omdraaien. Voor meer dan 7 dagen is Weekdot 1.0.3 of nieuwer nodig. Zes nieuwe widgets: Volgende afspraak, Vrij of bezet, Aftellen, Deze week, Tijdlijn van vandaag en Minimaand.",
-                        "en": "New: \"An event starts in … days\" (up to 3 months ahead, at a time you choose, also for all-day events) and the condition \"There is an event in … days\". All conditions can be inverted. Needs Weekdot 1.0.3 or later for more than 7 days. Six new widgets: Next event, Free or busy, Countdown, This week, Today's timeline and Mini month."
-                    }
-                },
-                {
-                    "version": "1.0.0",
-                    "date": "2026-10-31",
-                    "notes": {
-                        "en": "First release",
-                        "nl": "Eerste release"
-                    },
-                    "_src": {
-                        "en": "First release"
                     }
                 }
             ],
@@ -1937,7 +1950,7 @@
                 "support": "https://community.homey.app/t/app-pro-weekdot/161566",
                 "category": "tools",
                 "live": "1.1.0",
-                "test": "1.1.1"
+                "test": "1.1.6"
             },
             "added": "2026-10-30"
         },
@@ -2992,10 +3005,23 @@
                 "en": "Live 112 alerts from fire, ambulance and police across the Netherlands."
             },
             "links": {
-                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.p2000/"
+                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.p2000/",
+                "homeyTest": "https://homey.app/nl-nl/app/nl.lrvdlinden.p2000/P2000/test/"
             },
             "rating": 4.5,
             "history": [
+                {
+                    "version": "6.2.7",
+                    "date": "2026-12-15",
+                    "notes": {
+                        "nl": "Snelwegmeldingen herkennen nu de hectometerpaal, zoals A50 hm 186,4 rechts. Nieuwe tokens voor weg, hectometerpaal, rijbaan en wegpositie, en een nieuwe conditie 'Melding is op weg' (bijv. A1, A50). Als de paal gevonden is, wijzen kaartlinks, widgets en de Google-kaart naar de exacte plek.",
+                        "en": "Highway alerts now recognise the hectometre post, such as A50 hm 186,4 right. New tokens for road, post, side and road position, and a new condition 'Alert is on road' (e.g. A1, A50). When the post is found, map links, widgets and the Google map point to the exact spot."
+                    },
+                    "_src": {
+                        "nl": "Snelwegmeldingen herkennen nu de hectometerpaal, zoals A50 hm 186,4 rechts. Nieuwe tokens voor weg, hectometerpaal, rijbaan en wegpositie, en een nieuwe conditie 'Melding is op weg' (bijv. A1, A50). Als de paal gevonden is, wijzen kaartlinks, widgets en de Google-kaart naar de exacte plek.",
+                        "en": "Highway alerts now recognise the hectometre post, such as A50 hm 186,4 right. New tokens for road, post, side and road position, and a new condition 'Alert is on road' (e.g. A1, A50). When the post is found, map links, widgets and the Google map point to the exact spot."
+                    }
+                },
                 {
                     "version": "6.2.6",
                     "date": "2026-11-07",
@@ -3095,17 +3121,6 @@
                     },
                     "_src": {
                         "en": "New: change widget title within the new widget settings"
-                    }
-                },
-                {
-                    "version": "6.1.10",
-                    "date": "2026-05-16",
-                    "notes": {
-                        "en": "app improvement",
-                        "nl": "App-verbetering"
-                    },
-                    "_src": {
-                        "en": "app improvement"
                     }
                 }
             ],
@@ -3305,7 +3320,8 @@
                 "homepage": "https://p2000.xyz",
                 "support": "https://community.homey.app/t/app-pro-p2000/83738",
                 "category": "internet",
-                "live": "6.2.6"
+                "live": "6.2.6",
+                "test": "6.2.8"
             },
             "nlOnly": true,
             "added": "2026-10-24"
@@ -3729,7 +3745,8 @@
                 "en": "Live 112 alerts from the Lifeliner across the Netherlands."
             },
             "links": {
-                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.lifeliner/"
+                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.lifeliner/",
+                "homeyTest": "https://homey.app/nl-nl/app/nl.lrvdlinden.lifeliner/Lifeliner/test/"
             },
             "rating": 5.0,
             "history": [
@@ -4015,7 +4032,8 @@
                 "homepage": "https://p2000.xyz",
                 "support": "https://community.homey.app/t/app-pro-lifeline-alerts-for-homey/83742",
                 "category": "internet",
-                "live": "6.1.3"
+                "live": "6.1.3",
+                "test": "6.1.4"
             },
             "nlOnly": true,
             "added": "2026-10-24"
@@ -6448,7 +6466,8 @@
                 "en": "All-in-one logic app."
             },
             "links": {
-                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.custom-tokens/"
+                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.custom-tokens/",
+                "homeyTest": "https://homey.app/nl-nl/app/nl.lrvdlinden.custom-tokens/Custom-Logic/test/"
             },
             "history": [
                 {
@@ -6768,7 +6787,8 @@
                 "homepage": "https://homey.app/nl-nl/apps/author/5d4da77a2c836a50f6936070/page/0/",
                 "support": "https://community.homey.app/t/app-pro-custom-tokens/92450",
                 "category": "tools",
-                "live": "2.0.3"
+                "live": "2.0.3",
+                "test": "2.1.0"
             },
             "added": "2026-10-24"
         },
@@ -8246,6 +8266,270 @@
             },
             "nlOnly": true,
             "added": "2026-10-24"
+        },
+        {
+            "id": "homey-butlr",
+            "name": "Butlr",
+            "section": "homey",
+            "status": "beta",
+            "bundleId": "app.lrvdlinden.butlr",
+            "description": {
+                "nl": "Een slimme assistent voor je huis, die werkt met Claude AI van Anthropic.",
+                "en": "A smart assistant for your home that works with Claude AI by Anthropic."
+            },
+            "links": {
+                "homey": "https://homey.app/nl-nl/app/app.lrvdlinden.butlr/Butlr/test/",
+                "homeyTest": "https://homey.app/nl-nl/app/app.lrvdlinden.butlr/Butlr/test/"
+            },
+            "history": [
+                {
+                    "version": "1.0.0",
+                    "date": "2026-12-15",
+                    "notes": {
+                        "nl": "Eerste versie van Butlr.",
+                        "en": "First version of Butlr."
+                    },
+                    "_src": {
+                        "nl": "Eerste versie van Butlr.",
+                        "en": "First version of Butlr."
+                    }
+                }
+            ],
+            "added": "2026-12-15",
+            "icon": "img/homey-butlr.svg",
+            "homey": {
+                "widgets": [
+                    {
+                        "id": "chat",
+                        "name": {
+                            "nl": "Butlr-chat",
+                            "en": "Butlr chat"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.butlr/2/a0d01936-eced-41ff-8857-8744704137ef/widgets/chat/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.butlr/2/a0d01936-eced-41ff-8857-8744704137ef/widgets/chat/preview-dark.png"
+                    }
+                ],
+                "flow": {
+                    "triggers": [
+                        {
+                            "id": "agent_action",
+                            "title": {
+                                "nl": "De agent heeft iets veranderd",
+                                "en": "The agent changed something"
+                            }
+                        },
+                        {
+                            "id": "agent_proposal",
+                            "title": {
+                                "nl": "De agent heeft een voorstel gedaan",
+                                "en": "The agent made a proposal"
+                            }
+                        },
+                        {
+                            "id": "answer_ready",
+                            "title": {
+                                "nl": "Butlr heeft geantwoord",
+                                "en": "Butlr answered"
+                            }
+                        },
+                        {
+                            "id": "budget_threshold",
+                            "title": {
+                                "nl": "Budgetdrempel bereikt",
+                                "en": "Budget threshold reached"
+                            }
+                        },
+                        {
+                            "id": "insights_anomaly",
+                            "title": {
+                                "nl": "Iets ongewoons gevonden in Insights",
+                                "en": "Something unusual found in Insights"
+                            }
+                        },
+                        {
+                            "id": "scheduled_done",
+                            "title": {
+                                "nl": "Een geplande opdracht is uitgevoerd",
+                                "en": "A scheduled command has run"
+                            }
+                        }
+                    ],
+                    "conditions": [
+                        {
+                            "id": "budget_exceeded",
+                            "title": {
+                                "nl": "Maandbudget is overschreden",
+                                "en": "Monthly budget is exceeded"
+                            }
+                        },
+                        {
+                            "id": "judge",
+                            "title": {
+                                "nl": "Butlr beoordeelt een stelling",
+                                "en": "Butlr judges a statement"
+                            }
+                        },
+                        {
+                            "id": "judge_image",
+                            "title": {
+                                "nl": "Butlr beoordeelt een afbeelding",
+                                "en": "Butlr judges an image"
+                            }
+                        },
+                        {
+                            "id": "score_above",
+                            "title": {
+                                "nl": "Score van Butlr is boven een drempel",
+                                "en": "Butlr score is above a threshold"
+                            }
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "id": "agent_confirm",
+                            "title": {
+                                "nl": "Bevestig het laatste voorstel",
+                                "en": "Confirm the last proposal"
+                            }
+                        },
+                        {
+                            "id": "agent_run",
+                            "title": {
+                                "nl": "Laat Butlr iets doen",
+                                "en": "Let Butlr do something"
+                            }
+                        },
+                        {
+                            "id": "ask",
+                            "title": {
+                                "nl": "Vraag Butlr",
+                                "en": "Ask Butlr"
+                            }
+                        },
+                        {
+                            "id": "briefing",
+                            "title": {
+                                "nl": "Maak een briefing",
+                                "en": "Make a briefing"
+                            }
+                        },
+                        {
+                            "id": "chat",
+                            "title": {
+                                "nl": "Ga verder in een gesprek",
+                                "en": "Continue a conversation"
+                            }
+                        },
+                        {
+                            "id": "chat_clear",
+                            "title": {
+                                "nl": "Wis een gesprek",
+                                "en": "Clear a conversation"
+                            }
+                        },
+                        {
+                            "id": "chat_context",
+                            "title": {
+                                "nl": "Geef Butlr achtergrondinformatie",
+                                "en": "Give Butlr background information"
+                            }
+                        },
+                        {
+                            "id": "classify",
+                            "title": {
+                                "nl": "Classificeer tekst",
+                                "en": "Classify text"
+                            }
+                        },
+                        {
+                            "id": "extract",
+                            "title": {
+                                "nl": "Haal gegevens uit tekst",
+                                "en": "Extract data from text"
+                            }
+                        },
+                        {
+                            "id": "flow_build",
+                            "title": {
+                                "nl": "Bouw een flow",
+                                "en": "Build a flow"
+                            }
+                        },
+                        {
+                            "id": "flow_explain",
+                            "title": {
+                                "nl": "Leg een flow uit",
+                                "en": "Explain a flow"
+                            }
+                        },
+                        {
+                            "id": "forget",
+                            "title": {
+                                "nl": "Vergeet een feit",
+                                "en": "Forget a fact"
+                            }
+                        },
+                        {
+                            "id": "image_analyze",
+                            "title": {
+                                "nl": "Analyseer een afbeelding",
+                                "en": "Analyse an image"
+                            }
+                        },
+                        {
+                            "id": "insights_analyze",
+                            "title": {
+                                "nl": "Analyseer Insights",
+                                "en": "Analyse Insights"
+                            }
+                        },
+                        {
+                            "id": "remember",
+                            "title": {
+                                "nl": "Onthoud een feit",
+                                "en": "Remember a fact"
+                            }
+                        },
+                        {
+                            "id": "schedule",
+                            "title": {
+                                "nl": "Laat Butlr later iets doen",
+                                "en": "Let Butlr do something later"
+                            }
+                        },
+                        {
+                            "id": "schedule_cancel_all",
+                            "title": {
+                                "nl": "Annuleer alle geplande opdrachten",
+                                "en": "Cancel all scheduled commands"
+                            }
+                        },
+                        {
+                            "id": "summarize",
+                            "title": {
+                                "nl": "Maak een samenvatting",
+                                "en": "Make a summary"
+                            }
+                        },
+                        {
+                            "id": "translate",
+                            "title": {
+                                "nl": "Vertaal tekst",
+                                "en": "Translate text"
+                            }
+                        }
+                    ]
+                },
+                "platforms": [
+                    "local"
+                ],
+                "compatibility": ">=12.3.0",
+                "color": "#C15F3C",
+                "homepage": "https://lrvdlinden.app",
+                "support": "https://community.homey.app/t/app-pro-butlr/163543",
+                "category": "tools",
+                "test": "1.0.1"
+            }
         }
     ]
 }
