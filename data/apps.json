@@ -252,6 +252,16 @@
             },
             "history": [
                 {
+                    "version": "2.1.1",
+                    "date": "2026-12-17",
+                    "notes": {
+                        "nl": "We werken A-Alerts regelmatig bij, zodat de app snel, stabiel en betrouwbaar blijft.\n\n- Nieuw tabblad Actueel: al het nieuws en de liveblogs, nu met verkeer in je buurt erbij\n- Nieuws, liveblogs en weerberichten blijven 30 dagen staan, met de echte foto bij het bericht\n- Vermissingen, opsporingsberichten en getuigenoproepen van de politie in Actueel, met foto en een link naar het originele bericht\n- Persalarm van de politie herkenbaar in de meldingen, met een eigen filter en melding\n- Vernieuwde statistieken: kies P2000, Politie Open Data of alle hulpdiensten samen, met grafieken, filters en een kaart\n- Politiecijfers per gemeente, wijk en buurt: misdrijven, overlast en reactietijden, vanaf 2012\n- Vernieuwde kaart: knoppen op de kaart, een eigen filter voor periode, diensten en prioriteit, en een legenda die meebeweegt met je lagen\n- Nieuwe kaartlagen: posten (brandweer, ambulance, politie, KNRM en bruggen), natuurbrandrisico, bliksem en neerslagradar met verwachting\n- Stookwijzer: het stookadvies voor je plaats, als kaartlaag en als melding bij code oranje of rood\n- Snelweg: hectometerpaaltjes en matrixborden netjes aan de juiste kant van de weg, met de actuele stand\n- Nieuwe iconen voor verkeer, op de kaart en in Actueel\n- Meldingen van de KNRM en van brugwachters met een eigen icoon\n- Lifeliners op de kaart met hun nummer\n- Nieuwe, grotere iconen in de menubalk\n- Nieuwe meldingen naar keuze voor opsporing, vermissingen, getuigenoproepen en persalarm\n- Overzichtelijkere instellingen: één filterscherm en Mijn buurt op één plek\n- Apple TV: de Meldkamer weer overzichtelijk ingedeeld\n- Hulp ook in het Engels\n- Je instellingen blijven gewoon bewaard\n\nTevreden over A-Alerts? Laat een beoordeling achter in de App Store, dat helpt ons enorm. Vragen of tips? Je vindt ons via Instellingen › Hulp in de app."
+                    },
+                    "_src": {
+                        "nl": "We werken A-Alerts regelmatig bij, zodat de app snel, stabiel en betrouwbaar blijft.\n\n- Nieuw tabblad Actueel: al het nieuws en de liveblogs, nu met verkeer in je buurt erbij\n- Nieuws, liveblogs en weerberichten blijven 30 dagen staan, met de echte foto bij het bericht\n- Vermissingen, opsporingsberichten en getuigenoproepen van de politie in Actueel, met foto en een link naar het originele bericht\n- Persalarm van de politie herkenbaar in de meldingen, met een eigen filter en melding\n- Vernieuwde statistieken: kies P2000, Politie Open Data of alle hulpdiensten samen, met grafieken, filters en een kaart\n- Politiecijfers per gemeente, wijk en buurt: misdrijven, overlast en reactietijden, vanaf 2012\n- Vernieuwde kaart: knoppen op de kaart, een eigen filter voor periode, diensten en prioriteit, en een legenda die meebeweegt met je lagen\n- Nieuwe kaartlagen: posten (brandweer, ambulance, politie, KNRM en bruggen), natuurbrandrisico, bliksem en neerslagradar met verwachting\n- Stookwijzer: het stookadvies voor je plaats, als kaartlaag en als melding bij code oranje of rood\n- Snelweg: hectometerpaaltjes en matrixborden netjes aan de juiste kant van de weg, met de actuele stand\n- Nieuwe iconen voor verkeer, op de kaart en in Actueel\n- Meldingen van de KNRM en van brugwachters met een eigen icoon\n- Lifeliners op de kaart met hun nummer\n- Nieuwe, grotere iconen in de menubalk\n- Nieuwe meldingen naar keuze voor opsporing, vermissingen, getuigenoproepen en persalarm\n- Overzichtelijkere instellingen: één filterscherm en Mijn buurt op één plek\n- Apple TV: de Meldkamer weer overzichtelijk ingedeeld\n- Hulp ook in het Engels\n- Je instellingen blijven gewoon bewaard\n\nTevreden over A-Alerts? Laat een beoordeling achter in de App Store, dat helpt ons enorm. Vragen of tips? Je vindt ons via Instellingen › Hulp in de app."
+                    }
+                },
+                {
                     "version": "2.1.0",
                     "date": "2026-12-15",
                     "notes": {
@@ -372,9 +382,9 @@
             "languages": "NL + 1",
             "nlOnly": true,
             "added": "2026-11-08",
-            "size": "31,9 MB",
+            "size": "38,3 MB",
             "rating": 5.0,
-            "reviews": 3,
+            "reviews": 4,
             "featured": true,
             "storeShots": {
                 "nl": [
@@ -387,10 +397,10 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/96/81/e8968156-5109-acb6-a700-1ec95ab11e5b/07_statistieken_1206x2622.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/97/02/f49702e6-5324-874f-c2c7-aaae14201106/08_instellingen_1206x2622.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-15"
+                "date": "2026-12-17"
             },
             "storeText": {
-                "nl": "A-Alerts laat live zien wat er gebeurt in de gemeente Apeldoorn en Teuge: meldingen van brandweer, ambulance, politie en traumahelikopter, samen met NL-Alert, Burgernet, AMBER Alert, Vermist Kind Alert, VNOG-incidenten, KNMI-weerwaarschuwingen, het verkeer en het laatste nieuws.\n\nLIVE PAGER\n• Alle P2000-meldingen van 26 plaatsen en buurtschappen, per dag gegroepeerd\n• NL-Alert, Burgernet en VNOG-incidenten tussen de meldingen, met de tijd van de melding\n• KNMI-waarschuwing (code geel, oranje of rood) als balk bovenaan zolang hij geldt\n• Alle waarschuwingen van de laatste 30 dagen terug te lezen\n• Verberg meldingen die je al hebt gezien: ben je overal bij, dan zie je ‘Je bent helemaal bij’\n\nNIEUWS\n• Politieberichten over Apeldoorn, de dorpen en buurtschappen (bron politie.nl)\n• 112 Nieuws per plaats, met een link naar het volledige artikel\n• Liveblogs bij Burgernet, AMBER Alert, Vermist Kind Alert, NL-Alert en VNOG: een tijdlijn met het nieuwste bericht bovenaan\n\nAMBER ALERT EN VERMIST KIND ALERT\n• De oproepen van de politie bij een vermist kind, met foto en signalement zolang de oproep loopt\n• Eigen pushmelding, een balk bovenaan en een knop om direct te bellen\n• Na afloop verdwijnen foto en beschrijving automatisch\n\nVERKEER\n• Files, ongevallen, afsluitingen, werkzaamheden en vaste flitsers: op de A1, de A50 en in de dorpen\n• Met richting, traject en vertraging, elke minuut bijgewerkt\n\nVNOG-INCIDENTEN\n• Grote incidenten waarover de Veiligheidsregio Noord- en Oost-Gelderland bericht, met elke update, de GRIP en de afsluiting\n• Op de kaart gekoppeld aan de P2000-meldingen van het incident\n\nKAART MET LAGEN EN FILTERS\n• Filter met één tik op brandweer, ambulance, politie, traumaheli, Burgernet, NL-Alert en VNOG\n• Zet zelf aan of uit: verkeer, flitsers, KNMI-gebieden, grens werkgebied, kazernes, ziekenhuizen en vliegbases\n• Lifeliners, Medic 01, politiehelikopters, kustwacht en Nederlandse militaire toestellen live, met koers, hoogte en snelheid\n\nHELIKOPTERS EN VLIEGTUIGEN\n• Routespoor van deze vlucht, de laatste 30 minuten of 2 uur\n• Waarschijnlijke bestemming: het ziekenhuis of de basis waar hij naartoe vliegt, met aankomsttijd\n• Vluchten terugspelen op 30× tot 300× snelheid\n• Pushmelding wanneer een Lifeliner opstijgt voor een melding in Apeldoorn\n\nALLES OVER DE MELDING\n• Grote kaart met Look Around en 3D\n• Gealarmeerde kazernes met hun route en een geschatte aankomsttijd\n• De Lifeliner van de melding live op de kaart, met zijn route\n• Verloop: alle meldingen van hetzelfde incident als tijdlijn, de nieuwste bovenaan\n• Capcodes, voertuigen en het weer op het moment van de melding\n• Route via Apple Kaarten of Google Maps, en delen met één tik\n\nWAARSCHUWINGEN\n• Dezelfde detailpagina voor NL-Alert, Burgernet, VNOG en KNMI: kaart met gebied of plek, het bericht en het weer\n• KNMI zoals op knmi.nl: kop, omschrijving, risico's en advies, en het verloop per code\n• Het weer live bij een weercode; opgeheven waarschuwingen tonen code groen, met de code die gold\n\nPUSHMELDINGEN\n• Tot vijf meldingsprofielen met eigen plaatsen, disciplines, prioriteiten, waarschuwingen en tijden\n• Volg een capcode met een ster, bijvoorbeeld je eigen kazerne, ook buiten je plaatsen en straal\n• KNMI: ook een melding een uur voordat de code ingaat en als hij wordt opgeheven\n• Pushmelding met een kaartje van de plek en knoppen voor Bewaar en Apple Kaarten\n• Mijn buurt: alleen meldingen binnen een straal rond jou\n\nOVERAL\n• iPhone, iPad, Mac, Apple Watch en Apple TV (meldkamerweergave)\n• Widgets, iCloud-synchronisatie van je instellingen en Face ID-vergrendeling\n• Status van alle onderdelen in Instellingen en op a-alerts.nl/status\n\nGeen account nodig, geen advertenties en geen tracking.\n\nA-Alerts is onafhankelijk en geen officiële dienst van hulpdiensten of overheid. Niet alle meldingen gaan via P2000. Bel bij nood altijd 112.\n\nGemaakt door PixelForges. Meer apps van de ontwikkelaar vind je in de app onder Instellingen.",
+                "nl": "A-Alerts laat live zien wat er gebeurt in de gemeente Apeldoorn en Teuge: meldingen van brandweer, ambulance, politie en traumahelikopter, samen met NL-Alert, Burgernet, AMBER Alert, Vermist Kind Alert, VNOG-incidenten, KNMI-weerwaarschuwingen, het verkeer en het laatste nieuws.\n\nLIVE PAGER\n• Alle P2000-meldingen van 26 plaatsen en buurtschappen, per dag gegroepeerd\n• NL-Alert, Burgernet en VNOG-incidenten tussen de meldingen, met de tijd van de melding\n• KNMI-waarschuwing (code geel, oranje of rood) als balk bovenaan zolang hij geldt\n• Alle waarschuwingen van de laatste 30 dagen terug te lezen\n• Verberg meldingen die je al hebt gezien: ben je overal bij, dan zie je ‘Je bent helemaal bij’\n\nNIEUWS\n• Politieberichten over Apeldoorn, de dorpen en buurtschappen (bron politie.nl)\n• 112 Nieuws per plaats, met een link naar het volledige artikel\n• Liveblogs bij Burgernet, AMBER Alert, Vermist Kind Alert, NL-Alert en VNOG: een tijdlijn met het nieuwste bericht bovenaan\n\nAMBER ALERT EN VERMIST KIND ALERT\n• De oproepen van de politie bij een vermist kind, met foto en signalement zolang de oproep loopt\n• Eigen pushmelding, een balk bovenaan en een knop om direct te bellen\n• Na afloop verdwijnen foto en beschrijving automatisch\n\nVERKEER\n• Files, ongevallen, afsluitingen, werkzaamheden en vaste flitsers: op de A1, de A50 en in de dorpen\n• Met richting, traject en vertraging, elke minuut bijgewerkt\n\nVNOG-INCIDENTEN\n• Grote incidenten waarover de Veiligheidsregio Noord- en Oost-Gelderland bericht, met elke update, de GRIP en de afsluiting\n• Op de kaart gekoppeld aan de P2000-meldingen van het incident\n\nKAART MET LAGEN EN FILTERS\n• Filter met één tik op brandweer, ambulance, politie, traumaheli, Burgernet, NL-Alert en VNOG\n• Zet zelf aan of uit: verkeer, flitsers, KNMI-gebieden, grens werkgebied, kazernes, ziekenhuizen en vliegbases\n• Lifeliners, Medic 01, politiehelikopters, kustwacht en Nederlandse militaire toestellen live, met koers, hoogte en snelheid\n\nHELIKOPTERS EN VLIEGTUIGEN\n• Routespoor van deze vlucht, de laatste 30 minuten of 2 uur\n• Waarschijnlijke bestemming: het ziekenhuis of de basis waar hij naartoe vliegt, met aankomsttijd\n• Vluchten terugspelen op 30× tot 300× snelheid\n• Pushmelding wanneer een Lifeliner opstijgt voor een melding in Apeldoorn\n\nALLES OVER DE MELDING\n• Grote kaart met Look Around en 3D\n• Gealarmeerde kazernes met hun route en een geschatte aankomsttijd\n• De Lifeliner van de melding live op de kaart, met zijn route\n• Verloop: alle meldingen van hetzelfde incident als tijdlijn, de nieuwste bovenaan\n• Capcodes, voertuigen en het weer op het moment van de melding\n• Route via Apple Kaarten of Google Maps, en delen met één tik\n• Stookwijzer\n\nWAARSCHUWINGEN\n• Dezelfde detailpagina voor NL-Alert, Burgernet, VNOG en KNMI: kaart met gebied of plek, het bericht en het weer\n• KNMI zoals op knmi.nl: kop, omschrijving, risico's en advies, en het verloop per code\n• Het weer live bij een weercode; opgeheven waarschuwingen tonen code groen, met de code die gold\n\nPUSHMELDINGEN\n• Tot vijf meldingsprofielen met eigen plaatsen, disciplines, prioriteiten, waarschuwingen en tijden\n• Volg een capcode met een ster, bijvoorbeeld je eigen kazerne, ook buiten je plaatsen en straal\n• KNMI: ook een melding een uur voordat de code ingaat en als hij wordt opgeheven\n• Pushmelding met een kaartje van de plek en knoppen voor Bewaar en Apple Kaarten\n• Mijn buurt: alleen meldingen binnen een straal rond jou\n\nOVERAL\n• iPhone, iPad, Mac, Apple Watch en Apple TV (meldkamerweergave)\n• Widgets, iCloud-synchronisatie van je instellingen en Face ID-vergrendeling\n• Status van alle onderdelen in Instellingen en op a-alerts.nl/status\n\nGeen account nodig, geen advertenties en geen tracking.\n\nA-Alerts is onafhankelijk en geen officiële dienst van hulpdiensten of overheid. Niet alle meldingen gaan via P2000. Bel bij nood altijd 112.\n\nGemaakt door PixelForges. Meer apps van de ontwikkelaar vind je in de app onder Instellingen.",
                 "promo_nl": "Alle P2000-meldingen van Apeldoorn, met NL-Alert, Burgernet, KNMI en live Lifeliners met route en bestemming. Op de kaart, als pushmelding en op al je Apple-apparaten."
             }
         },
@@ -3085,11 +3095,22 @@
                 "en": "Live 112 alerts from fire, ambulance and police across the Netherlands."
             },
             "links": {
-                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.p2000/",
-                "homeyTest": "https://homey.app/nl-nl/app/nl.lrvdlinden.p2000/P2000/test/"
+                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.p2000/"
             },
             "rating": 4.5,
             "history": [
+                {
+                    "version": "6.2.8",
+                    "date": "2026-12-15",
+                    "notes": {
+                        "nl": "Nieuw voor de snelweg en je eigen buurt. Meldingen herkennen nu de hectometerpaal (bijv. A50 hm 186,4 rechts) met tokens voor weg, paal en rijbaan, en een conditie 'Melding is op weg'. Nieuw: afstand en richting vanaf je Homey, de conditie 'Melding is binnen … km', meldingen in de buurt van vandaag tellen, vervolgmeldingen van hetzelfde incident herkennen met de conditie 'Eerste melding van dit incident', de trigger 'Een incident is opgeschaald' en de trigger 'Lifeliner opgeroepen in de buurt'. Kaartlinks, widgets en de Google-kaart wijzen naar de exacte plek als die bekend is.",
+                        "en": "New for highways and your own neighbourhood. Alerts now recognise the hectometre post (e.g. A50 hm 186,4 right) with tokens for road, post and side, and a condition 'Alert is on road'. New: distance and direction from your Homey, the condition 'Alert is within … km', counting alerts nearby today, recognising follow-up alerts of the same incident with the condition 'First alert of this incident', the trigger 'An incident has been upscaled' and the trigger 'Lifeliner called out nearby'. Map links, widgets and the Google map point to the exact spot when known."
+                    },
+                    "_src": {
+                        "nl": "Nieuw voor de snelweg en je eigen buurt. Meldingen herkennen nu de hectometerpaal (bijv. A50 hm 186,4 rechts) met tokens voor weg, paal en rijbaan, en een conditie 'Melding is op weg'. Nieuw: afstand en richting vanaf je Homey, de conditie 'Melding is binnen … km', meldingen in de buurt van vandaag tellen, vervolgmeldingen van hetzelfde incident herkennen met de conditie 'Eerste melding van dit incident', de trigger 'Een incident is opgeschaald' en de trigger 'Lifeliner opgeroepen in de buurt'. Kaartlinks, widgets en de Google-kaart wijzen naar de exacte plek als die bekend is.",
+                        "en": "New for highways and your own neighbourhood. Alerts now recognise the hectometre post (e.g. A50 hm 186,4 right) with tokens for road, post and side, and a condition 'Alert is on road'. New: distance and direction from your Homey, the condition 'Alert is within … km', counting alerts nearby today, recognising follow-up alerts of the same incident with the condition 'First alert of this incident', the trigger 'An incident has been upscaled' and the trigger 'Lifeliner called out nearby'. Map links, widgets and the Google map point to the exact spot when known."
+                    }
+                },
                 {
                     "version": "6.2.7",
                     "date": "2026-12-15",
@@ -3191,17 +3212,6 @@
                     "_src": {
                         "en": "bugfix widgets"
                     }
-                },
-                {
-                    "version": "6.1.11",
-                    "date": "2026-05-17",
-                    "notes": {
-                        "en": "New: change widget title within the new widget settings",
-                        "nl": "Nieuw: wijzig de widgettitel in de nieuwe widgetinstellingen"
-                    },
-                    "_src": {
-                        "en": "New: change widget title within the new widget settings"
-                    }
                 }
             ],
             "homey": {
@@ -3213,8 +3223,8 @@
                             "en": "P2000"
                         },
                         "class": "other",
-                        "image": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/207/6232d7b8-3aab-4926-8532-0352762bc134/drivers/p2000/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/207/6232d7b8-3aab-4926-8532-0352762bc134/drivers/p2000/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/209/58da9d18-aa70-4291-9764-9b845557bcc7/drivers/p2000/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/209/58da9d18-aa70-4291-9764-9b845557bcc7/drivers/p2000/assets/icon.svg"
                     }
                 ],
                 "widgets": [
@@ -3224,8 +3234,8 @@
                             "nl": "P2000 Pager",
                             "en": "P2000 Pager"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/207/6232d7b8-3aab-4926-8532-0352762bc134/widgets/latest-p2000/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/207/6232d7b8-3aab-4926-8532-0352762bc134/widgets/latest-p2000/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/209/58da9d18-aa70-4291-9764-9b845557bcc7/widgets/latest-p2000/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/209/58da9d18-aa70-4291-9764-9b845557bcc7/widgets/latest-p2000/preview-dark.png"
                     },
                     {
                         "id": "latest-p2000-custom",
@@ -3233,8 +3243,8 @@
                             "nl": "P2000 Pager Custom",
                             "en": "P2000 Pager Custom"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/207/6232d7b8-3aab-4926-8532-0352762bc134/widgets/latest-p2000-custom/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/207/6232d7b8-3aab-4926-8532-0352762bc134/widgets/latest-p2000-custom/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/209/58da9d18-aa70-4291-9764-9b845557bcc7/widgets/latest-p2000-custom/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/209/58da9d18-aa70-4291-9764-9b845557bcc7/widgets/latest-p2000-custom/preview-dark.png"
                     },
                     {
                         "id": "latest-p2000-large",
@@ -3242,8 +3252,8 @@
                             "nl": "P2000 Pager groot",
                             "en": "P2000 Pager Large"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/207/6232d7b8-3aab-4926-8532-0352762bc134/widgets/latest-p2000-large/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/207/6232d7b8-3aab-4926-8532-0352762bc134/widgets/latest-p2000-large/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/209/58da9d18-aa70-4291-9764-9b845557bcc7/widgets/latest-p2000-large/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/209/58da9d18-aa70-4291-9764-9b845557bcc7/widgets/latest-p2000-large/preview-dark.png"
                     },
                     {
                         "id": "p2000-map",
@@ -3251,8 +3261,8 @@
                             "nl": "P2000 Kaart",
                             "en": "P2000 Map"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/207/6232d7b8-3aab-4926-8532-0352762bc134/widgets/p2000-map/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/207/6232d7b8-3aab-4926-8532-0352762bc134/widgets/p2000-map/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/209/58da9d18-aa70-4291-9764-9b845557bcc7/widgets/p2000-map/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/209/58da9d18-aa70-4291-9764-9b845557bcc7/widgets/p2000-map/preview-dark.png"
                     },
                     {
                         "id": "p2000-stats",
@@ -3260,12 +3270,26 @@
                             "nl": "P2000 Statistieken Vandaag",
                             "en": "P2000 Stats Today"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/207/6232d7b8-3aab-4926-8532-0352762bc134/widgets/p2000-stats/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/207/6232d7b8-3aab-4926-8532-0352762bc134/widgets/p2000-stats/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/209/58da9d18-aa70-4291-9764-9b845557bcc7/widgets/p2000-stats/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/209/58da9d18-aa70-4291-9764-9b845557bcc7/widgets/p2000-stats/preview-dark.png"
                     }
                 ],
                 "flow": {
                     "triggers": [
+                        {
+                            "id": "incident_escalated",
+                            "title": {
+                                "nl": "Een incident is opgeschaald",
+                                "en": "An incident has been upscaled"
+                            }
+                        },
+                        {
+                            "id": "lifeliner_nearby",
+                            "title": {
+                                "nl": "Lifeliner opgeroepen in de buurt",
+                                "en": "Lifeliner called out nearby"
+                            }
+                        },
                         {
                             "id": "new_message",
                             "title": {
@@ -3301,6 +3325,20 @@
                             "title": {
                                 "nl": "Categorie",
                                 "en": "Category"
+                            }
+                        },
+                        {
+                            "id": "distance_condition",
+                            "title": {
+                                "nl": "Afstand",
+                                "en": "Distance"
+                            }
+                        },
+                        {
+                            "id": "first_incident_condition",
+                            "title": {
+                                "nl": "Eerste melding van incident",
+                                "en": "First alert of incident"
                             }
                         },
                         {
@@ -3360,6 +3398,13 @@
                             }
                         },
                         {
+                            "id": "road_condition",
+                            "title": {
+                                "nl": "Weg",
+                                "en": "Road"
+                            }
+                        },
+                        {
                             "id": "service_condition",
                             "title": {
                                 "nl": "Dienst",
@@ -3400,8 +3445,7 @@
                 "homepage": "https://p2000.xyz",
                 "support": "https://community.homey.app/t/app-pro-p2000/83738",
                 "category": "internet",
-                "live": "6.2.6",
-                "test": "6.2.8"
+                "live": "6.2.8"
             },
             "nlOnly": true,
             "added": "2026-10-24"
@@ -3825,11 +3869,22 @@
                 "en": "Live 112 alerts from the Lifeliner across the Netherlands."
             },
             "links": {
-                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.lifeliner/",
-                "homeyTest": "https://homey.app/nl-nl/app/nl.lrvdlinden.lifeliner/Lifeliner/test/"
+                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.lifeliner/"
             },
             "rating": 5.0,
             "history": [
+                {
+                    "version": "6.1.4",
+                    "date": "2026-12-15",
+                    "notes": {
+                        "nl": "Zie hoe dichtbij de Lifeliner is. Nieuw: afstand en richting vanaf je Homey, de trigger 'Lifeliner opgeroepen in de buurt', de conditie 'Melding is binnen … km' en het aantal meldingen in de buurt van vandaag. Vervolgmeldingen van hetzelfde incident worden herkend, met de conditie 'Eerste melding van dit incident' en de trigger 'Een incident is opgeschaald'. Snelwegmeldingen herkennen nu de hectometerpaal, met tokens en de conditie 'Melding is op weg'.",
+                        "en": "See how close the Lifeliner is to you. New: distance and direction from your Homey, the trigger 'Lifeliner called out nearby', the condition 'Alert is within … km' and a count of alerts nearby today. Follow-up alerts of the same incident are recognised, with the condition 'First alert of this incident' and the trigger 'An incident has been upscaled'. Highway alerts now recognise the hectometre post, with tokens and the condition 'Alert is on road'."
+                    },
+                    "_src": {
+                        "nl": "Zie hoe dichtbij de Lifeliner is. Nieuw: afstand en richting vanaf je Homey, de trigger 'Lifeliner opgeroepen in de buurt', de conditie 'Melding is binnen … km' en het aantal meldingen in de buurt van vandaag. Vervolgmeldingen van hetzelfde incident worden herkend, met de conditie 'Eerste melding van dit incident' en de trigger 'Een incident is opgeschaald'. Snelwegmeldingen herkennen nu de hectometerpaal, met tokens en de conditie 'Melding is op weg'.",
+                        "en": "See how close the Lifeliner is to you. New: distance and direction from your Homey, the trigger 'Lifeliner called out nearby', the condition 'Alert is within … km' and a count of alerts nearby today. Follow-up alerts of the same incident are recognised, with the condition 'First alert of this incident' and the trigger 'An incident has been upscaled'. Highway alerts now recognise the hectometre post, with tokens and the condition 'Alert is on road'."
+                    }
+                },
                 {
                     "version": "6.1.3",
                     "date": "2026-11-16",
@@ -3930,17 +3985,6 @@
                     "_src": {
                         "en": "bugfix"
                     }
-                },
-                {
-                    "version": "6.0.18",
-                    "date": "2026-05-13",
-                    "notes": {
-                        "en": "bugfix",
-                        "nl": "bugfix"
-                    },
-                    "_src": {
-                        "en": "bugfix"
-                    }
                 }
             ],
             "homey": {
@@ -3952,8 +3996,8 @@
                             "en": "Lifeliner"
                         },
                         "class": "other",
-                        "image": "https://apps.homeycdn.net/app/nl.lrvdlinden.lifeliner/104/5f6f3d59-69c0-4df4-9b06-54f241a67705/drivers/lifeliner/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/nl.lrvdlinden.lifeliner/104/5f6f3d59-69c0-4df4-9b06-54f241a67705/drivers/lifeliner/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/nl.lrvdlinden.lifeliner/105/a1eec722-26ff-4fa3-99b7-919e3b621e8f/drivers/lifeliner/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/nl.lrvdlinden.lifeliner/105/a1eec722-26ff-4fa3-99b7-919e3b621e8f/drivers/lifeliner/assets/icon.svg"
                     }
                 ],
                 "widgets": [
@@ -3963,8 +4007,8 @@
                             "nl": "Lifeliner Pager",
                             "en": "Lifeliner Pager"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.lifeliner/104/5f6f3d59-69c0-4df4-9b06-54f241a67705/widgets/latest-p2000/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.lifeliner/104/5f6f3d59-69c0-4df4-9b06-54f241a67705/widgets/latest-p2000/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.lifeliner/105/a1eec722-26ff-4fa3-99b7-919e3b621e8f/widgets/latest-p2000/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.lifeliner/105/a1eec722-26ff-4fa3-99b7-919e3b621e8f/widgets/latest-p2000/preview-dark.png"
                     },
                     {
                         "id": "p2000-map",
@@ -3972,12 +4016,26 @@
                             "nl": "Lifeliner Kaart",
                             "en": "Lifeliner Map"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.lifeliner/104/5f6f3d59-69c0-4df4-9b06-54f241a67705/widgets/p2000-map/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.lifeliner/104/5f6f3d59-69c0-4df4-9b06-54f241a67705/widgets/p2000-map/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.lifeliner/105/a1eec722-26ff-4fa3-99b7-919e3b621e8f/widgets/p2000-map/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.lifeliner/105/a1eec722-26ff-4fa3-99b7-919e3b621e8f/widgets/p2000-map/preview-dark.png"
                     }
                 ],
                 "flow": {
                     "triggers": [
+                        {
+                            "id": "incident_escalated",
+                            "title": {
+                                "nl": "Een incident is opgeschaald",
+                                "en": "An incident has been upscaled"
+                            }
+                        },
+                        {
+                            "id": "lifeliner_nearby",
+                            "title": {
+                                "nl": "Lifeliner opgeroepen in de buurt",
+                                "en": "Lifeliner called out nearby"
+                            }
+                        },
                         {
                             "id": "new_message",
                             "title": {
@@ -4013,6 +4071,20 @@
                             "title": {
                                 "nl": "Categorie",
                                 "en": "Category"
+                            }
+                        },
+                        {
+                            "id": "distance_condition",
+                            "title": {
+                                "nl": "Afstand",
+                                "en": "Distance"
+                            }
+                        },
+                        {
+                            "id": "first_incident_condition",
+                            "title": {
+                                "nl": "Eerste melding van incident",
+                                "en": "First alert of incident"
                             }
                         },
                         {
@@ -4072,6 +4144,13 @@
                             }
                         },
                         {
+                            "id": "road_condition",
+                            "title": {
+                                "nl": "Weg",
+                                "en": "Road"
+                            }
+                        },
+                        {
                             "id": "service_condition",
                             "title": {
                                 "nl": "Dienst",
@@ -4112,8 +4191,7 @@
                 "homepage": "https://p2000.xyz",
                 "support": "https://community.homey.app/t/app-pro-lifeline-alerts-for-homey/83742",
                 "category": "internet",
-                "live": "6.1.3",
-                "test": "6.1.4"
+                "live": "6.1.4"
             },
             "nlOnly": true,
             "added": "2026-10-24"
