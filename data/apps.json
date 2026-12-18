@@ -2264,7 +2264,7 @@
             "languages": "NL",
             "chart": {
                 "nl": {
-                    "rank": 80,
+                    "rank": 79,
                     "genre": "Nieuws"
                 }
             },
@@ -4213,6 +4213,18 @@
             "rating": 5.0,
             "history": [
                 {
+                    "version": "4.3.6",
+                    "date": "2026-12-18",
+                    "notes": {
+                        "nl": "Stabiliteitsfix: de app crasht niet meer op Homey Cloud na een herstart of update, bij het vroegtijdig verlaten van het koppelscherm of bij het registreren van de camerabeelden.",
+                        "en": "Stability fix: the app no longer crashes on Homey Cloud after a restart or update, when leaving the pairing screen early, or while registering the camera images."
+                    },
+                    "_src": {
+                        "nl": "Stabiliteitsfix: de app crasht niet meer op Homey Cloud na een herstart of update, bij het vroegtijdig verlaten van het koppelscherm of bij het registreren van de camerabeelden.",
+                        "en": "Stability fix: the app no longer crashes on Homey Cloud after a restart or update, when leaving the pairing screen early, or while registering the camera images."
+                    }
+                },
+                {
                     "version": "4.3.5",
                     "date": "2026-11-08",
                     "notes": {
@@ -4308,17 +4320,6 @@
                     }
                 },
                 {
-                    "version": "4.2.0",
-                    "date": "2026-10-07",
-                    "notes": {
-                        "en": "Expanded weather data with wind speed in knots, timestamps and weather icons for live, daily and hourly forecasts. Added a manual data refresh button and improved forecast image and solar radiation naming. Includes new weather capabilities, improved capability migration for existing devices, and various performance and logging improvements.",
-                        "nl": "Uitgebreide weerdata met windsnelheid in knopen, tijdstempels en weericonen voor live, dagelijkse en uurlijkse voorspellingen. Er is een knop voor handmatig vernieuwen van data toegevoegd en de naamgeving van voorspellingsafbeeldingen en zonnestraling is verbeterd. Bevat nieuwe weermogelijkheden, betere migratie van mogelijkheden voor bestaande apparaten en diverse verbeteringen aan prestaties en logging."
-                    },
-                    "_src": {
-                        "en": "Expanded weather data with wind speed in knots, timestamps and weather icons for live, daily and hourly forecasts. Added a manual data refresh button and improved forecast image and solar radiation naming. Includes new weather capabilities, improved capability migration for existing devices, and various performance and logging improvements."
-                    }
-                },
-                {
                     "version": "4.2.1",
                     "date": "2026-05-18",
                     "notes": {
@@ -4339,8 +4340,8 @@
                             "en": "KNMI"
                         },
                         "class": "other",
-                        "image": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/116/274f24d8-302e-48fc-ba86-ae1d9bb82fa5/drivers/knmi/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/116/274f24d8-302e-48fc-ba86-ae1d9bb82fa5/drivers/knmi/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/117/add03749-38e0-4a9b-af2b-f87f3b6f8505/drivers/knmi/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/117/add03749-38e0-4a9b-af2b-f87f3b6f8505/drivers/knmi/assets/icon.svg"
                     }
                 ],
                 "widgets": [
@@ -4350,8 +4351,8 @@
                             "nl": "Weeralarm",
                             "en": "Weather alerts"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/116/274f24d8-302e-48fc-ba86-ae1d9bb82fa5/widgets/knmi-alerts/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/116/274f24d8-302e-48fc-ba86-ae1d9bb82fa5/widgets/knmi-alerts/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/117/add03749-38e0-4a9b-af2b-f87f3b6f8505/widgets/knmi-alerts/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/117/add03749-38e0-4a9b-af2b-f87f3b6f8505/widgets/knmi-alerts/preview-dark.png"
                     },
                     {
                         "id": "knmi-current",
@@ -4359,8 +4360,8 @@
                             "nl": "Weer nu",
                             "en": "Weather now"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/116/274f24d8-302e-48fc-ba86-ae1d9bb82fa5/widgets/knmi-current/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/116/274f24d8-302e-48fc-ba86-ae1d9bb82fa5/widgets/knmi-current/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/117/add03749-38e0-4a9b-af2b-f87f3b6f8505/widgets/knmi-current/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/117/add03749-38e0-4a9b-af2b-f87f3b6f8505/widgets/knmi-current/preview-dark.png"
                     },
                     {
                         "id": "knmi-forecast",
@@ -4368,8 +4369,8 @@
                             "nl": "5-daagse verwachting",
                             "en": "5-day forecast"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/116/274f24d8-302e-48fc-ba86-ae1d9bb82fa5/widgets/knmi-forecast/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/116/274f24d8-302e-48fc-ba86-ae1d9bb82fa5/widgets/knmi-forecast/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/117/add03749-38e0-4a9b-af2b-f87f3b6f8505/widgets/knmi-forecast/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/117/add03749-38e0-4a9b-af2b-f87f3b6f8505/widgets/knmi-forecast/preview-dark.png"
                     },
                     {
                         "id": "knmi-map",
@@ -4377,8 +4378,8 @@
                             "nl": "Waarschuwingskaart",
                             "en": "Weather alert map"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/116/274f24d8-302e-48fc-ba86-ae1d9bb82fa5/widgets/knmi-map/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/116/274f24d8-302e-48fc-ba86-ae1d9bb82fa5/widgets/knmi-map/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/117/add03749-38e0-4a9b-af2b-f87f3b6f8505/widgets/knmi-map/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/117/add03749-38e0-4a9b-af2b-f87f3b6f8505/widgets/knmi-map/preview-dark.png"
                     },
                     {
                         "id": "knmi-wind-sun",
@@ -4386,8 +4387,8 @@
                             "nl": "Wind & zon",
                             "en": "Wind & sun"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/116/274f24d8-302e-48fc-ba86-ae1d9bb82fa5/widgets/knmi-wind-sun/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/116/274f24d8-302e-48fc-ba86-ae1d9bb82fa5/widgets/knmi-wind-sun/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/117/add03749-38e0-4a9b-af2b-f87f3b6f8505/widgets/knmi-wind-sun/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/117/add03749-38e0-4a9b-af2b-f87f3b6f8505/widgets/knmi-wind-sun/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -5205,7 +5206,7 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-cloud-knmi/86268",
                 "category": "internet",
-                "live": "4.3.5"
+                "live": "4.3.6"
             },
             "nlOnly": true,
             "added": "2026-10-24"
@@ -5222,7 +5223,8 @@
                 "en": "Belgian KMI weather conditions and forecasts."
             },
             "links": {
-                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.KMI/"
+                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.KMI/",
+                "homeyTest": "https://homey.app/nl-nl/app/nl.lrvdlinden.KMI/KMI/test/"
             },
             "history": [
                 {
@@ -6045,7 +6047,8 @@
                 "homepage": "https://lrvdlinden.app/",
                 "support": "https://community.homey.app/t/app-pro-kmi-belgium/97198",
                 "category": "internet",
-                "live": "2.2.1"
+                "live": "2.2.1",
+                "test": "3.0.0"
             },
             "nlOnly": true,
             "added": "2026-10-24"
