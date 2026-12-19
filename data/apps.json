@@ -5228,6 +5228,30 @@
             },
             "history": [
                 {
+                    "version": "3.0.1",
+                    "date": "2026-12-18",
+                    "notes": {
+                        "nl": "5-daagse verwachting-widget hersteld: de vijfde dag valt niet meer weg als er neerslagkansen worden getoond. De widget groeit nu mee met de inhoud.",
+                        "en": "Fixed the 5-day forecast widget: the fifth day is no longer cut off when rain chances are shown. The widget now grows with its content."
+                    },
+                    "_src": {
+                        "nl": "5-daagse verwachting-widget hersteld: de vijfde dag valt niet meer weg als er neerslagkansen worden getoond. De widget groeit nu mee met de inhoud.",
+                        "en": "Fixed the 5-day forecast widget: the fifth day is no longer cut off when rain chances are shown. The widget now grows with its content."
+                    }
+                },
+                {
+                    "version": "3.0.0",
+                    "date": "2026-12-18",
+                    "notes": {
+                        "nl": "Echt Belgisch weer: verwachting voor je exacte locatie (Open-Meteo) met het dichtstbijzijnde officiële KMI-station, officiële KMI-waarschuwingen per provincie via Meteoalarm, een waarschuwingskaart van België, zes dashboardwidgets, alle 13 talen en veel stabiliteitsverbeteringen.",
+                        "en": "Real Belgian weather: forecast for your exact location (Open-Meteo) with the nearest official KMI station, official KMI warnings per province via Meteoalarm, a warning map of Belgium, six dashboard widgets, all 13 languages and many stability fixes."
+                    },
+                    "_src": {
+                        "nl": "Echt Belgisch weer: verwachting voor je exacte locatie (Open-Meteo) met het dichtstbijzijnde officiële KMI-station, officiële KMI-waarschuwingen per provincie via Meteoalarm, een waarschuwingskaart van België, zes dashboardwidgets, alle 13 talen en veel stabiliteitsverbeteringen.",
+                        "en": "Real Belgian weather: forecast for your exact location (Open-Meteo) with the nearest official KMI station, official KMI warnings per province via Meteoalarm, a warning map of Belgium, six dashboard widgets, all 13 languages and many stability fixes."
+                    }
+                },
+                {
                     "version": "2.2.1",
                     "date": "2026-05-18",
                     "notes": {
@@ -5313,28 +5337,6 @@
                     },
                     "_src": {
                         "en": "Added extra logging"
-                    }
-                },
-                {
-                    "version": "2.1.1",
-                    "date": "2024-03-20",
-                    "notes": {
-                        "en": "Added extra logging",
-                        "nl": "Extra logging toegevoegd"
-                    },
-                    "_src": {
-                        "en": "Added extra logging"
-                    }
-                },
-                {
-                    "version": "2.1.0",
-                    "date": "2024-03-13",
-                    "notes": {
-                        "en": "Added capabilities for day 4 and 5 in the future and fix condition card",
-                        "nl": "Mogelijkheden toegevoegd voor dag 4 en 5 in de toekomst en bugfix voor de voorwaarde-kaart"
-                    },
-                    "_src": {
-                        "en": "Added capabilities for day 4 and 5 in the future and fix condition card"
                     }
                 }
             ],
@@ -6048,7 +6050,7 @@
                 "support": "https://community.homey.app/t/app-pro-kmi-belgium/97198",
                 "category": "internet",
                 "live": "2.2.1",
-                "test": "3.0.0"
+                "test": "3.0.2"
             },
             "nlOnly": true,
             "added": "2026-10-24"
@@ -8692,6 +8694,606 @@
                 "support": "https://community.homey.app/t/app-pro-butlr/163543",
                 "category": "tools",
                 "test": "1.0.1"
+            }
+        },
+        {
+            "id": "homey-backuptools",
+            "name": "BackupTools",
+            "section": "homey",
+            "status": "beta",
+            "bundleId": "app.lrvdlinden.backuptools",
+            "description": {
+                "nl": "Back-up • Snapshots • Flow-reparatie",
+                "en": "Backup • Snapshots • Flow repair"
+            },
+            "links": {
+                "homey": "https://homey.app/nl-nl/app/app.lrvdlinden.backuptools/BackupTools/test/",
+                "homeyTest": "https://homey.app/nl-nl/app/app.lrvdlinden.backuptools/BackupTools/test/"
+            },
+            "history": [
+                {
+                    "version": "0.1.5",
+                    "date": "2026-12-18",
+                    "notes": {
+                        "nl": "Nieuw: een handboek in het Nederlands en Engels, met screenshots van alle functies. Download het vanuit de app-instellingen.",
+                        "en": "New: a user guide in Dutch and English, with screenshots of every feature. Download it from the app settings."
+                    },
+                    "_src": {
+                        "nl": "Nieuw: een handboek in het Nederlands en Engels, met screenshots van alle functies. Download het vanuit de app-instellingen.",
+                        "en": "New: a user guide in Dutch and English, with screenshots of every feature. Download it from the app settings."
+                    }
+                },
+                {
+                    "version": "0.1.4",
+                    "date": "2026-12-18",
+                    "notes": {
+                        "nl": "Nieuw: Flow-geschiedenis met de laatste 10 versies per Flow, een back-upcontrole na elke back-up, slim bewaren (dagelijks, wekelijks, maandelijks), variabelen-snapshots, apparatenlijst als PDF of CSV, Insights-export naar WebDAV of SMB, instabiele apparaten, wijzigingslabels per back-up, back-up van dashboards en (optioneel, versleuteld) instellingen van andere apps. Nieuwe Flow-kaarten voor gewijzigde Flows, nieuwe apparaten, mislukte locaties, één Flow terugzetten en exports. Vier nieuwe widgets: locaties, volgende back-up, wijzigingen vandaag en nieuwe apparaten. In de instellingen maak je met één tik een BackupTools-dashboard. Nieuw: optionele statusapparaten per back-uplocatie met laatste en volgende back-up, grootte, bestandsnaam, aantal back-ups, controle-uitslag en een knop Nu back-up maken, allemaal te gebruiken als Flow-tags, plus Flow-kaarten per apparaat. Zonder apparaat blijft alles gewoon werken. Ook nieuw: FTP / FTPS en SFTP als back-uplocatie, gzip-compressie en Flows als losse .homeystdflow- / .homeyadvflow-bestanden die je in de Homey-webapp kunt importeren.",
+                        "en": "New: Flow history with the last 10 versions per Flow, a backup check after every backup, smart retention (daily, weekly, monthly), variable snapshots, device list as PDF or CSV, Insights export to WebDAV or SMB, unstable devices, change badges per backup, backup of dashboards and (optionally, encrypted) settings of other apps. New Flow cards for changed Flows, new devices, failed locations, restoring a single Flow and exports. Four new widgets: locations, next backup, changes today and new devices. In the settings you can create a BackupTools dashboard with one tap. New optional status devices per backup location with last and next backup, size, file name, number of backups, check result and a Back up now button, all usable as Flow tags, plus device Flow cards. Everything keeps working without them. Also new: FTP / FTPS and SFTP as backup locations, gzip compression, and Flows as separate .homeystdflow / .homeyadvflow files that the Homey web app can import."
+                    },
+                    "_src": {
+                        "nl": "Nieuw: Flow-geschiedenis met de laatste 10 versies per Flow, een back-upcontrole na elke back-up, slim bewaren (dagelijks, wekelijks, maandelijks), variabelen-snapshots, apparatenlijst als PDF of CSV, Insights-export naar WebDAV of SMB, instabiele apparaten, wijzigingslabels per back-up, back-up van dashboards en (optioneel, versleuteld) instellingen van andere apps. Nieuwe Flow-kaarten voor gewijzigde Flows, nieuwe apparaten, mislukte locaties, één Flow terugzetten en exports. Vier nieuwe widgets: locaties, volgende back-up, wijzigingen vandaag en nieuwe apparaten. In de instellingen maak je met één tik een BackupTools-dashboard. Nieuw: optionele statusapparaten per back-uplocatie met laatste en volgende back-up, grootte, bestandsnaam, aantal back-ups, controle-uitslag en een knop Nu back-up maken, allemaal te gebruiken als Flow-tags, plus Flow-kaarten per apparaat. Zonder apparaat blijft alles gewoon werken. Ook nieuw: FTP / FTPS en SFTP als back-uplocatie, gzip-compressie en Flows als losse .homeystdflow- / .homeyadvflow-bestanden die je in de Homey-webapp kunt importeren.",
+                        "en": "New: Flow history with the last 10 versions per Flow, a backup check after every backup, smart retention (daily, weekly, monthly), variable snapshots, device list as PDF or CSV, Insights export to WebDAV or SMB, unstable devices, change badges per backup, backup of dashboards and (optionally, encrypted) settings of other apps. New Flow cards for changed Flows, new devices, failed locations, restoring a single Flow and exports. Four new widgets: locations, next backup, changes today and new devices. In the settings you can create a BackupTools dashboard with one tap. New optional status devices per backup location with last and next backup, size, file name, number of backups, check result and a Back up now button, all usable as Flow tags, plus device Flow cards. Everything keeps working without them. Also new: FTP / FTPS and SFTP as backup locations, gzip compression, and Flows as separate .homeystdflow / .homeyadvflow files that the Homey web app can import."
+                    }
+                },
+                {
+                    "version": "0.1.3",
+                    "date": "2026-12-18",
+                    "notes": {
+                        "nl": "Nieuw: SMB / NAS als back-uplocatie (SMB 2.1 en 3.x) en de Flow-kaart 'Kopieer de laatste back-up naar een locatie'. Opgelost: een back-up downloaden werkt weer (hij opent als JSON-bestand dat je kunt bewaren of delen), schakelaars zien er goed uit op iPhone, labels staan niet meer in hoofdletters, tekst in velden en knoppen is leesbaar in donkere modus en tijdvelden passen op het scherm.",
+                        "en": "New: SMB / NAS as a backup location (SMB 2.1 and 3.x) and the Flow card 'Copy the latest backup to a location'. Fixed: downloading a backup works again (it opens as a JSON file you can save or share), switches look right on iPhone, labels no longer turn into capitals, text in fields and buttons is readable in dark mode and time fields fit on the screen."
+                    },
+                    "_src": {
+                        "nl": "Nieuw: SMB / NAS als back-uplocatie (SMB 2.1 en 3.x) en de Flow-kaart 'Kopieer de laatste back-up naar een locatie'. Opgelost: een back-up downloaden werkt weer (hij opent als JSON-bestand dat je kunt bewaren of delen), schakelaars zien er goed uit op iPhone, labels staan niet meer in hoofdletters, tekst in velden en knoppen is leesbaar in donkere modus en tijdvelden passen op het scherm.",
+                        "en": "New: SMB / NAS as a backup location (SMB 2.1 and 3.x) and the Flow card 'Copy the latest backup to a location'. Fixed: downloading a backup works again (it opens as a JSON file you can save or share), switches look right on iPhone, labels no longer turn into capitals, text in fields and buttons is readable in dark mode and time fields fit on the screen."
+                    }
+                },
+                {
+                    "version": "0.1.2",
+                    "date": "2026-12-18",
+                    "notes": {
+                        "nl": "Apparaatinstellingen in back-ups en bij het vervangen van een apparaat, \"Waar wordt dit gebruikt?\", Flow-onderhoud met opruimen van ongebruikte variabelen, een huis-check met een snapshot, herkennen van updates met automatische back-up, versleutelde back-ups, Flow-sjablonen om te delen, een batterijlogboek met boodschappenlijst en een dagelijks wijzigingsoverzicht. Twee nieuwe widgets: Huis-check en Batterijen. Opgelost: een back-up downloaden geeft geen 'Missing Session ID'-fout meer, alle tabbladen passen op het scherm, knoppen zijn beter leesbaar en WebDAV stel je direct in vanaf het tabblad Back-up.",
+                        "en": "Device settings in backups and when replacing a device, \"Where is this used?\", Flow maintenance with cleanup of unused variables, a house check against a snapshot, update detection with an automatic backup, encrypted backups, Flow templates to share, a battery log with a shopping list and a daily change report. Two new widgets: House check and Batteries. Fixed: downloading a backup no longer shows a 'Missing Session ID' error, all tabs now fit on the screen, buttons are easier to read and WebDAV can be set up directly from the Backup tab."
+                    },
+                    "_src": {
+                        "nl": "Apparaatinstellingen in back-ups en bij het vervangen van een apparaat, \"Waar wordt dit gebruikt?\", Flow-onderhoud met opruimen van ongebruikte variabelen, een huis-check met een snapshot, herkennen van updates met automatische back-up, versleutelde back-ups, Flow-sjablonen om te delen, een batterijlogboek met boodschappenlijst en een dagelijks wijzigingsoverzicht. Twee nieuwe widgets: Huis-check en Batterijen. Opgelost: een back-up downloaden geeft geen 'Missing Session ID'-fout meer, alle tabbladen passen op het scherm, knoppen zijn beter leesbaar en WebDAV stel je direct in vanaf het tabblad Back-up.",
+                        "en": "Device settings in backups and when replacing a device, \"Where is this used?\", Flow maintenance with cleanup of unused variables, a house check against a snapshot, update detection with an automatic backup, encrypted backups, Flow templates to share, a battery log with a shopping list and a daily change report. Two new widgets: House check and Batteries. Fixed: downloading a backup no longer shows a 'Missing Session ID' error, all tabs now fit on the screen, buttons are easier to read and WebDAV can be set up directly from the Backup tab."
+                    }
+                },
+                {
+                    "version": "0.1.1",
+                    "date": "2026-12-18",
+                    "notes": {
+                        "nl": "Acht dashboard-widgets: back-upstatus, snapshot-knoppen, ongedaan maken, stille apparaten en batterijen, kapotte Flows, tijdlijn, testmodus en gezondheidsscore. Testmodus voor Flow-mappen en een activiteitenlog toegevoegd.",
+                        "en": "Eight dashboard widgets: backup status, snapshot buttons, undo, silent devices and batteries, broken Flows, timeline, test mode and health score. Test mode for Flow folders and an activity log added."
+                    },
+                    "_src": {
+                        "nl": "Acht dashboard-widgets: back-upstatus, snapshot-knoppen, ongedaan maken, stille apparaten en batterijen, kapotte Flows, tijdlijn, testmodus en gezondheidsscore. Testmodus voor Flow-mappen en een activiteitenlog toegevoegd.",
+                        "en": "Eight dashboard widgets: backup status, snapshot buttons, undo, silent devices and batteries, broken Flows, timeline, test mode and health score. Test mode for Flow folders and an activity log added."
+                    }
+                },
+                {
+                    "version": "0.1.0",
+                    "date": "2026-12-18",
+                    "notes": {
+                        "nl": "Eerste versie: back-ups met export en import, alles of een selectie terugzetten, snapshots met ongedaan maken, Flow-reparatie en apparaat vervangen, en controle op stille apparaten en bijna lege batterijen.",
+                        "en": "First version: backups with export and import, restoring everything or a selection, snapshots with undo, Flow repair and device replacement, and checks for silent devices and low batteries."
+                    },
+                    "_src": {
+                        "nl": "Eerste versie: back-ups met export en import, alles of een selectie terugzetten, snapshots met ongedaan maken, Flow-reparatie en apparaat vervangen, en controle op stille apparaten en bijna lege batterijen.",
+                        "en": "First version: backups with export and import, restoring everything or a selection, snapshots with undo, Flow repair and device replacement, and checks for silent devices and low batteries."
+                    }
+                }
+            ],
+            "added": "2026-12-18",
+            "icon": "img/homey-backuptools.svg",
+            "homey": {
+                "drivers": [
+                    {
+                        "id": "location",
+                        "name": {
+                            "nl": "Back-uplocatie",
+                            "en": "Backup location"
+                        },
+                        "class": "other",
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/drivers/location/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/drivers/location/assets/icon.svg"
+                    }
+                ],
+                "widgets": [
+                    {
+                        "id": "backup_status",
+                        "name": {
+                            "nl": "Back-upstatus",
+                            "en": "Backup status"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/backup_status/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/backup_status/preview-dark.png"
+                    },
+                    {
+                        "id": "batteries",
+                        "name": {
+                            "nl": "Batterijen",
+                            "en": "Batteries"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/batteries/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/batteries/preview-dark.png"
+                    },
+                    {
+                        "id": "broken_flows",
+                        "name": {
+                            "nl": "Kapotte Flows",
+                            "en": "Broken Flows"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/broken_flows/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/broken_flows/preview-dark.png"
+                    },
+                    {
+                        "id": "changes_today",
+                        "name": {
+                            "nl": "Wijzigingen vandaag",
+                            "en": "Changes today"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/changes_today/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/changes_today/preview-dark.png"
+                    },
+                    {
+                        "id": "health_list",
+                        "name": {
+                            "nl": "Stille apparaten & batterijen",
+                            "en": "Silent devices & batteries"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/health_list/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/health_list/preview-dark.png"
+                    },
+                    {
+                        "id": "health_score",
+                        "name": {
+                            "nl": "Gezondheidsscore",
+                            "en": "Health score"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/health_score/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/health_score/preview-dark.png"
+                    },
+                    {
+                        "id": "house_check",
+                        "name": {
+                            "nl": "Huis-check",
+                            "en": "House check"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/house_check/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/house_check/preview-dark.png"
+                    },
+                    {
+                        "id": "locations",
+                        "name": {
+                            "nl": "Back-uplocaties",
+                            "en": "Backup locations"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/locations/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/locations/preview-dark.png"
+                    },
+                    {
+                        "id": "new_devices",
+                        "name": {
+                            "nl": "Nieuwe apparaten",
+                            "en": "New devices"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/new_devices/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/new_devices/preview-dark.png"
+                    },
+                    {
+                        "id": "next_backup",
+                        "name": {
+                            "nl": "Volgende back-up",
+                            "en": "Next backup"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/next_backup/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/next_backup/preview-dark.png"
+                    },
+                    {
+                        "id": "snapshot_buttons",
+                        "name": {
+                            "nl": "Snapshot-knoppen",
+                            "en": "Snapshot buttons"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/snapshot_buttons/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/snapshot_buttons/preview-dark.png"
+                    },
+                    {
+                        "id": "test_mode",
+                        "name": {
+                            "nl": "Testmodus",
+                            "en": "Test mode"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/test_mode/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/test_mode/preview-dark.png"
+                    },
+                    {
+                        "id": "timeline",
+                        "name": {
+                            "nl": "Tijdlijn",
+                            "en": "Timeline"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/timeline/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/timeline/preview-dark.png"
+                    },
+                    {
+                        "id": "undo",
+                        "name": {
+                            "nl": "Ongedaan maken",
+                            "en": "Undo"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/undo/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/6/a1cc67ca-709b-4a27-af4a-21b911c9b151/widgets/undo/preview-dark.png"
+                    }
+                ],
+                "flow": {
+                    "triggers": [
+                        {
+                            "id": "backup_completed",
+                            "title": {
+                                "nl": "Een back-up is gemaakt",
+                                "en": "A backup was completed"
+                            }
+                        },
+                        {
+                            "id": "backup_failed",
+                            "title": {
+                                "nl": "Een back-up is mislukt",
+                                "en": "A backup failed"
+                            }
+                        },
+                        {
+                            "id": "backup_failed_location",
+                            "title": {
+                                "nl": "Een back-up naar een locatie is mislukt",
+                                "en": "A backup to a location failed"
+                            }
+                        },
+                        {
+                            "id": "battery_low",
+                            "title": {
+                                "nl": "Een batterij is bijna leeg",
+                                "en": "A battery is running low"
+                            }
+                        },
+                        {
+                            "id": "battery_replaced",
+                            "title": {
+                                "nl": "Er is een batterij vervangen",
+                                "en": "A battery was replaced"
+                            }
+                        },
+                        {
+                            "id": "broken_flows_found",
+                            "title": {
+                                "nl": "Er zijn kapotte Flows gevonden",
+                                "en": "Broken Flows were found"
+                            }
+                        },
+                        {
+                            "id": "daily_changes",
+                            "title": {
+                                "nl": "Wijzigingen van vandaag gevonden",
+                                "en": "Changes found today"
+                            }
+                        },
+                        {
+                            "id": "device_added",
+                            "title": {
+                                "nl": "Er is een nieuw apparaat toegevoegd",
+                                "en": "A new device was added"
+                            }
+                        },
+                        {
+                            "id": "device_back_online",
+                            "title": {
+                                "nl": "Een apparaat meldt zich weer",
+                                "en": "A device is reporting again"
+                            }
+                        },
+                        {
+                            "id": "device_deleted",
+                            "title": {
+                                "nl": "Een apparaat is verwijderd",
+                                "en": "A device was deleted"
+                            }
+                        },
+                        {
+                            "id": "device_went_silent",
+                            "title": {
+                                "nl": "Een apparaat meldt niets meer",
+                                "en": "A device stopped reporting"
+                            }
+                        },
+                        {
+                            "id": "flow_changed",
+                            "title": {
+                                "nl": "Een Flow is toegevoegd, gewijzigd of verwijderd",
+                                "en": "A Flow was added, changed or deleted"
+                            }
+                        },
+                        {
+                            "id": "restore_completed",
+                            "title": {
+                                "nl": "Een herstel is voltooid",
+                                "en": "A restore was completed"
+                            }
+                        },
+                        {
+                            "id": "snapshot_restored",
+                            "title": {
+                                "nl": "Een snapshot is teruggezet",
+                                "en": "A snapshot was restored"
+                            }
+                        },
+                        {
+                            "id": "snapshot_taken",
+                            "title": {
+                                "nl": "Een snapshot is gemaakt",
+                                "en": "A snapshot was taken"
+                            }
+                        },
+                        {
+                            "id": "update_detected",
+                            "title": {
+                                "nl": "Homey of een app is bijgewerkt",
+                                "en": "Homey or an app was updated"
+                            }
+                        },
+                        {
+                            "id": "location_backup_done",
+                            "title": {
+                                "nl": "Een back-up naar deze locatie is gelukt",
+                                "en": "A backup to this location succeeded"
+                            }
+                        },
+                        {
+                            "id": "location_backup_failed",
+                            "title": {
+                                "nl": "Een back-up naar deze locatie is mislukt",
+                                "en": "A backup to this location failed"
+                            }
+                        }
+                    ],
+                    "conditions": [
+                        {
+                            "id": "device_is_silent",
+                            "title": {
+                                "nl": "Apparaat is stil",
+                                "en": "Device is silent"
+                            }
+                        },
+                        {
+                            "id": "has_silent_devices",
+                            "title": {
+                                "nl": "Er zijn stille apparaten",
+                                "en": "There are silent devices"
+                            }
+                        },
+                        {
+                            "id": "last_backup_location_ok",
+                            "title": {
+                                "nl": "De laatste back-up naar een locatie is gelukt",
+                                "en": "The last backup to a location succeeded"
+                            }
+                        },
+                        {
+                            "id": "last_backup_younger",
+                            "title": {
+                                "nl": "Laatste back-up is jonger dan …",
+                                "en": "Last backup is younger than …"
+                            }
+                        },
+                        {
+                            "id": "matches_snapshot",
+                            "title": {
+                                "nl": "Huidige stand komt overeen met snapshot",
+                                "en": "Current state matches snapshot"
+                            }
+                        },
+                        {
+                            "id": "snapshot_exists",
+                            "title": {
+                                "nl": "Snapshot bestaat",
+                                "en": "Snapshot exists"
+                            }
+                        },
+                        {
+                            "id": "location_backup_ok",
+                            "title": {
+                                "nl": "De laatste back-up is gelukt",
+                                "en": "The last backup succeeded"
+                            }
+                        },
+                        {
+                            "id": "location_backup_younger",
+                            "title": {
+                                "nl": "De laatste back-up is jonger dan …",
+                                "en": "The last backup is younger than …"
+                            }
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "id": "cancel_restore",
+                            "title": {
+                                "nl": "Annuleer een gepland terugzetten",
+                                "en": "Cancel a planned restore"
+                            }
+                        },
+                        {
+                            "id": "check_broken_flows",
+                            "title": {
+                                "nl": "Controleer op kapotte Flows",
+                                "en": "Check for broken Flows"
+                            }
+                        },
+                        {
+                            "id": "check_health",
+                            "title": {
+                                "nl": "Controleer op stille apparaten en lege batterijen",
+                                "en": "Check for silent devices and low batteries"
+                            }
+                        },
+                        {
+                            "id": "compare_snapshot",
+                            "title": {
+                                "nl": "Vergelijk het huis met een snapshot",
+                                "en": "Compare the home with a snapshot"
+                            }
+                        },
+                        {
+                            "id": "copy_latest_backup",
+                            "title": {
+                                "nl": "Kopieer de laatste back-up naar een locatie",
+                                "en": "Copy the latest backup to a location"
+                            }
+                        },
+                        {
+                            "id": "create_backup",
+                            "title": {
+                                "nl": "Maak een back-up",
+                                "en": "Create a backup"
+                            }
+                        },
+                        {
+                            "id": "delete_snapshot",
+                            "title": {
+                                "nl": "Verwijder een snapshot",
+                                "en": "Delete a snapshot"
+                            }
+                        },
+                        {
+                            "id": "export_device_list",
+                            "title": {
+                                "nl": "Exporteer de apparatenlijst",
+                                "en": "Export the device list"
+                            }
+                        },
+                        {
+                            "id": "export_flow_files",
+                            "title": {
+                                "nl": "Flows als losse bestanden opslaan",
+                                "en": "Save Flows as separate files"
+                            }
+                        },
+                        {
+                            "id": "export_insights",
+                            "title": {
+                                "nl": "Exporteer Insights naar een locatie",
+                                "en": "Export Insights to a location"
+                            }
+                        },
+                        {
+                            "id": "flow_maintenance",
+                            "title": {
+                                "nl": "Flows controleren op onderhoud",
+                                "en": "Check Flows for maintenance"
+                            }
+                        },
+                        {
+                            "id": "report_changes",
+                            "title": {
+                                "nl": "Wijzigingen sinds het laatste dagoverzicht ophalen",
+                                "en": "Get changes since the last daily report"
+                            }
+                        },
+                        {
+                            "id": "restore_flow",
+                            "title": {
+                                "nl": "Zet één Flow terug uit de laatste back-up",
+                                "en": "Restore one Flow from the latest backup"
+                            }
+                        },
+                        {
+                            "id": "restore_snapshot",
+                            "title": {
+                                "nl": "Zet een snapshot terug",
+                                "en": "Restore a snapshot"
+                            }
+                        },
+                        {
+                            "id": "restore_snapshot_after",
+                            "title": {
+                                "nl": "Zet een snapshot later terug",
+                                "en": "Restore a snapshot later"
+                            }
+                        },
+                        {
+                            "id": "restore_variables",
+                            "title": {
+                                "nl": "Zet een variabelen-snapshot terug",
+                                "en": "Restore a variables snapshot"
+                            }
+                        },
+                        {
+                            "id": "save_variables",
+                            "title": {
+                                "nl": "Bewaar alle variabelen als snapshot",
+                                "en": "Save all variables as a snapshot"
+                            }
+                        },
+                        {
+                            "id": "send_status_report",
+                            "title": {
+                                "nl": "Stuur een statusrapport als melding",
+                                "en": "Send a status report as notification"
+                            }
+                        },
+                        {
+                            "id": "take_snapshot",
+                            "title": {
+                                "nl": "Maak een snapshot",
+                                "en": "Take a snapshot"
+                            }
+                        },
+                        {
+                            "id": "take_snapshot_device",
+                            "title": {
+                                "nl": "Maak een snapshot van een apparaat",
+                                "en": "Take a snapshot of a device"
+                            }
+                        },
+                        {
+                            "id": "temporary_snapshot",
+                            "title": {
+                                "nl": "Nu onthouden en later terugdraaien",
+                                "en": "Remember now and undo later"
+                            }
+                        },
+                        {
+                            "id": "verify_backup",
+                            "title": {
+                                "nl": "Controleer de laatste back-ups",
+                                "en": "Verify the latest backups"
+                            }
+                        },
+                        {
+                            "id": "location_backup_now",
+                            "title": {
+                                "nl": "Maak nu een back-up naar deze locatie",
+                                "en": "Make a backup to this location now"
+                            }
+                        },
+                        {
+                            "id": "location_verify",
+                            "title": {
+                                "nl": "Controleer de laatste back-up op deze locatie",
+                                "en": "Check the latest backup on this location"
+                            }
+                        }
+                    ]
+                },
+                "platforms": [
+                    "local"
+                ],
+                "compatibility": ">=12.3.0",
+                "color": "#2747E8",
+                "homepage": "https://lrvdlinden.app",
+                "support": "https://community.homey.app/t/app-pro-backuptool/163701",
+                "category": "tools",
+                "test": "0.1.5"
             }
         }
     ]
