@@ -1228,12 +1228,6 @@
                     "nl": "DevTools is the companion app for iOS, iPadOS and Apple Watch developers who want to keep an eye on their apps without opening a laptop. Connect your App Store Connect API key once and see every app, every build and every number in one fast, native app.\n\nYOUR APPS AT A GLANCE\n• All your apps with their real icons, versions and status\n• Clear status badges: Live, Waiting for Review, In Review, Ready for Distribution, Pending Release, Rejected\n• \"Attention needed\" card for rejected versions, apps ready to release and builds missing export compliance\n• Instant start with locally cached data, pull to refresh\n\nDOWNLOADS & PROCEEDS\n• Installs, new downloads, re-downloads, updates and in-app purchases\n• Proceeds per app and for your whole portfolio\n• Beautiful interactive charts: scrub through 7 days, 30 days, 90 days or a full year\n• Installs per app over time, top countries and devices\n• Based on the official Sales and Trends reports from Apple\n\nSHIP NEW VERSIONS FROM ANYWHERE\n• Create a new App Store version\n• Write What's New, description, keywords, promotional text, support and marketing URLs for every language\n• Copy What's New to all languages in one tap\n• Edit app name, subtitle and privacy policy URL\n• Choose a build, set the release type and submit for App Review\n• Cancel a review or release an approved version with one tap\n\nTESTFLIGHT UNDER CONTROL\n• All builds grouped by version, with processing and beta status\n• Edit What to Test, answer export compliance and expire old builds\n• Add builds to test groups, toggle automatic tester notifications and submit for beta review\n• Create internal and external groups, enable public links, invite or remove testers\n\nCUSTOMER REVIEWS\n• Rating distribution and all reviews with country and date\n• Filter by stars or unanswered reviews\n• Reply to reviews, edit or delete your replies\n\nWIDGETS & APPLE WATCH\n• Downloads widget for one app or all apps, Top apps widget and Review & status widget\n• Apple Watch app with overview, your apps and what needs attention\n• Watch face complications with downloads, weekly change and apps in review\n\nMULTIPLE ACCOUNTS, PRIVATE BY DESIGN\n• Add several App Store Connect teams and switch in a tap\n• Your private key (.p8) is stored only in the Keychain of your device\n• DevTools talks directly to Apple's App Store Connect API — there is no server in between and no data is collected\n• Built-in step-by-step guide to create your API key, find your Issuer ID, Key ID and vendor number\n\nRequirements: an Apple Developer Program membership and an App Store Connect API team key. Sales data requires the Admin, Finance or Sales role and your vendor number.\n\nDevTools is an independent app and is not affiliated with or endorsed by Apple Inc. App Store, App Store Connect, TestFlight, iPhone, iPad and Apple Watch are trademarks of Apple Inc.",
                     "promo_nl": "Your developer dashboard in your pocket: downloads, proceeds, versions, TestFlight builds and reviews, plus widgets and Apple Watch. No server, no tracking."
                 }
-            },
-            "chart": {
-                "nl": {
-                    "rank": 132,
-                    "genre": "Ontwikkelaarstools"
-                }
             }
         },
         {
@@ -1485,12 +1479,6 @@
                 "_src": {
                     "nl": "TechInside biedt je het meest actuele technieuws, diepgaande reviews, en innovaties. Blijf op de hoogte van alles rondom technologie, gadgets en meer.",
                     "promo_nl": "Altijd het laatste tech nieuws!"
-                }
-            },
-            "chart": {
-                "nl": {
-                    "rank": 143,
-                    "genre": "Tijdschriften en kranten"
                 }
             }
         },
@@ -8726,6 +8714,102 @@
             },
             "history": [
                 {
+                    "version": "0.4.2",
+                    "date": "2026-12-20",
+                    "notes": {
+                        "nl": "Nieuw: de Flow-kaart \"Een Flow is kapot gegaan\" gaat af bij elke oorzaak (ontbrekend apparaat, Logica-variabele, BLL-variabele, app of kaart, app-tag), met de Flow, de oorzaak en wat ontbreekt als tags. Een melding daarvoor zet je aan bij Meldingen. Het overzicht toont nu hoeveel back-ups er op elke locatie bewaard staan.",
+                        "en": "New: the Flow card \"A Flow became broken\" fires for every cause (missing device, Logic variable, BLL variable, app or card, app tag), with the Flow, the cause and what is missing as tags. A notification for it can be switched on under Notifications. The overview now shows how many backups are stored on each location."
+                    },
+                    "_src": {
+                        "nl": "Nieuw: de Flow-kaart \"Een Flow is kapot gegaan\" gaat af bij elke oorzaak (ontbrekend apparaat, Logica-variabele, BLL-variabele, app of kaart, app-tag), met de Flow, de oorzaak en wat ontbreekt als tags. Een melding daarvoor zet je aan bij Meldingen. Het overzicht toont nu hoeveel back-ups er op elke locatie bewaard staan.",
+                        "en": "New: the Flow card \"A Flow became broken\" fires for every cause (missing device, Logic variable, BLL variable, app or card, app tag), with the Flow, the cause and what is missing as tags. A notification for it can be switched on under Notifications. The overview now shows how many backups are stored on each location."
+                    }
+                },
+                {
+                    "version": "0.4.1",
+                    "date": "2026-12-20",
+                    "notes": {
+                        "nl": "Opgelost: met BackupTools geïnstalleerd kon het kiezen van een variabele in een Flow mislukken met fout #31. Dashboardwidgets worden nu hoger als de tekst niet past (bijvoorbeeld met een grotere letter op Android), en lange waarden lopen door op een tweede regel. \"Wijzigingen vandaag\" toont Flows die alleen aan- of uitgezet zijn ook zo, in plaats van als gewijzigd.",
+                        "en": "Fixed: with BackupTools installed, choosing a variable in a Flow could fail with error #31. Dashboard widgets now grow when the text does not fit (for example with a larger font on Android), and long values move to a second line. \"Changes today\" shows Flows that were only switched on or off as such, instead of as changed."
+                    },
+                    "_src": {
+                        "nl": "Opgelost: met BackupTools geïnstalleerd kon het kiezen van een variabele in een Flow mislukken met fout #31. Dashboardwidgets worden nu hoger als de tekst niet past (bijvoorbeeld met een grotere letter op Android), en lange waarden lopen door op een tweede regel. \"Wijzigingen vandaag\" toont Flows die alleen aan- of uitgezet zijn ook zo, in plaats van als gewijzigd.",
+                        "en": "Fixed: with BackupTools installed, choosing a variable in a Flow could fail with error #31. Dashboard widgets now grow when the text does not fit (for example with a larger font on Android), and long values move to a second line. \"Changes today\" shows Flows that were only switched on or off as such, instead of as changed."
+                    }
+                },
+                {
+                    "version": "0.4.0",
+                    "date": "2026-12-20",
+                    "notes": {
+                        "nl": "Klaar voor de BackupTools-app op iPhone, iPad, Mac, Apple Watch en Android: de vaste link heeft nu ook een link voor onderweg en een QR-code die je met de app scant. Back-ups tonen op elke locatie dezelfde tijd: het moment van de back-up, niet de bestandstijd van de server. Back-ups vlak na elkaar overlappen niet meer in de grafiek van 30 dagen, en uitgeschakelde apps staan als zodanig in de CPU-lijst.",
+                        "en": "Ready for the BackupTools app on iPhone, iPad, Mac, Apple Watch and Android: the fixed link now also has a link for away from home and a QR code you scan with the app. Backups show the same time on every location: the moment the backup was made, not the file time of the server. Backups close together no longer overlap in the 30-day chart, and switched-off apps are marked as such in the CPU list."
+                    },
+                    "_src": {
+                        "nl": "Klaar voor de BackupTools-app op iPhone, iPad, Mac, Apple Watch en Android: de vaste link heeft nu ook een link voor onderweg en een QR-code die je met de app scant. Back-ups tonen op elke locatie dezelfde tijd: het moment van de back-up, niet de bestandstijd van de server. Back-ups vlak na elkaar overlappen niet meer in de grafiek van 30 dagen, en uitgeschakelde apps staan als zodanig in de CPU-lijst.",
+                        "en": "Ready for the BackupTools app on iPhone, iPad, Mac, Apple Watch and Android: the fixed link now also has a link for away from home and a QR code you scan with the app. Backups show the same time on every location: the moment the backup was made, not the file time of the server. Backups close together no longer overlap in the 30-day chart, and switched-off apps are marked as such in the CPU list."
+                    }
+                },
+                {
+                    "version": "0.3.11",
+                    "date": "2026-12-20",
+                    "notes": {
+                        "nl": "Betere bewaking: een back-up zodra een Homey-update klaarstaat, nieuwe triggers voor een herstart, updates en gemiste heartbeats, een onderhoudspauze voor apparaten en zones, één melding voor meerdere stille apparaten, meldingen via de kaart van een andere app, en vooraf zien welke rechten je API-sleutel heeft. Duidelijkere Flow-kaarten met hints, een duurkiezer en een optioneel zonefilter, meer widgetinstellingen, en snapshots terugzetten met opties. Door een nieuwe permissie voor Better Logic werk je deze versie één keer zelf bij.",
+                        "en": "Better monitoring: a backup is made as soon as a Homey update is ready, new triggers for Homey restarts, updates and missed heartbeats, a maintenance pause for devices and zones, one notice for several quiet devices, notifications through another app's card, and your API key's permissions shown up front. Clearer Flow cards with hints, a duration picker and an optional zone filter, more widget settings, and snapshots you can restore with options. Because of a new permission for Better Logic, update this version once by hand."
+                    },
+                    "_src": {
+                        "nl": "Betere bewaking: een back-up zodra een Homey-update klaarstaat, nieuwe triggers voor een herstart, updates en gemiste heartbeats, een onderhoudspauze voor apparaten en zones, één melding voor meerdere stille apparaten, meldingen via de kaart van een andere app, en vooraf zien welke rechten je API-sleutel heeft. Duidelijkere Flow-kaarten met hints, een duurkiezer en een optioneel zonefilter, meer widgetinstellingen, en snapshots terugzetten met opties. Door een nieuwe permissie voor Better Logic werk je deze versie één keer zelf bij.",
+                        "en": "Better monitoring: a backup is made as soon as a Homey update is ready, new triggers for Homey restarts, updates and missed heartbeats, a maintenance pause for devices and zones, one notice for several quiet devices, notifications through another app's card, and your API key's permissions shown up front. Clearer Flow cards with hints, a duration picker and an optional zone filter, more widget settings, and snapshots you can restore with options. Because of a new permission for Better Logic, update this version once by hand."
+                    }
+                },
+                {
+                    "version": "0.3.10",
+                    "date": "2026-12-20",
+                    "notes": {
+                        "nl": "Back-ups zijn vollediger: geïnstalleerde apps, HomeyScript- en Python-scripts, Better Logic-variabelen, tokens en timers van Custom Logic, wekkers, gebruikers, apparaatgroepen, widgetgegevens, Homey-instellingen en Tijdlijn-/pushinstellingen worden nu bewaard en kunnen terug. Kapotte Flows laten nu zien waarom ze kapot zijn (app ontbreekt of staat uit, kaart of tag weg), met meer reparatiemogelijkheden en een betere Waar gebruikt. Back-uplocaties tonen echte afbeeldingen van je Homey en van elke dienst.",
+                        "en": "Backups are more complete: installed apps, HomeyScript and Python scripts, Better Logic variables, Custom Logic tokens and timers, alarms, users, device groups, widget data, Homey settings and Timeline/push settings are now saved and can be restored. Broken Flows now show why they are broken (app missing or off, card or tag gone), with more repair options and a better Where used. Backup locations show real pictures of your Homey and of each service."
+                    },
+                    "_src": {
+                        "nl": "Back-ups zijn vollediger: geïnstalleerde apps, HomeyScript- en Python-scripts, Better Logic-variabelen, tokens en timers van Custom Logic, wekkers, gebruikers, apparaatgroepen, widgetgegevens, Homey-instellingen en Tijdlijn-/pushinstellingen worden nu bewaard en kunnen terug. Kapotte Flows laten nu zien waarom ze kapot zijn (app ontbreekt of staat uit, kaart of tag weg), met meer reparatiemogelijkheden en een betere Waar gebruikt. Back-uplocaties tonen echte afbeeldingen van je Homey en van elke dienst.",
+                        "en": "Backups are more complete: installed apps, HomeyScript and Python scripts, Better Logic variables, Custom Logic tokens and timers, alarms, users, device groups, widget data, Homey settings and Timeline/push settings are now saved and can be restored. Broken Flows now show why they are broken (app missing or off, card or tag gone), with more repair options and a better Where used. Backup locations show real pictures of your Homey and of each service."
+                    }
+                },
+                {
+                    "version": "0.3.9",
+                    "date": "2026-12-19",
+                    "notes": {
+                        "nl": "Beter gebruik van geheugen en CPU: BackupTools pauzeert zijn achtergrondcontroles als Homey weinig geheugen of een hoge belasting meldt, en bewaart zijn eigen bestanden op een nieuwe, robuustere manier. De acties voor back-up, verifiëren, controleren en exporteren werken nu ook in gewone Flows. Na het terugzetten van instellingen van andere apps worden die apps herstart, zodat ze de teruggezette instellingen gebruiken. Bij het terugzetten van apparaatinstellingen worden instellingen van Homey zelf overgeslagen.",
+                        "en": "Better memory and CPU use: BackupTools pauses its background checks when Homey reports low memory or a high load, and keeps its own files in a new, more robust way. Backup, verify, check and export actions now also work in standard Flows. After restoring the settings of other apps, those apps are restarted so they use the restored settings. Restoring device settings skips settings that belong to Homey itself."
+                    },
+                    "_src": {
+                        "nl": "Beter gebruik van geheugen en CPU: BackupTools pauzeert zijn achtergrondcontroles als Homey weinig geheugen of een hoge belasting meldt, en bewaart zijn eigen bestanden op een nieuwe, robuustere manier. De acties voor back-up, verifiëren, controleren en exporteren werken nu ook in gewone Flows. Na het terugzetten van instellingen van andere apps worden die apps herstart, zodat ze de teruggezette instellingen gebruiken. Bij het terugzetten van apparaatinstellingen worden instellingen van Homey zelf overgeslagen.",
+                        "en": "Better memory and CPU use: BackupTools pauses its background checks when Homey reports low memory or a high load, and keeps its own files in a new, more robust way. Backup, verify, check and export actions now also work in standard Flows. After restoring the settings of other apps, those apps are restarted so they use the restored settings. Restoring device settings skips settings that belong to Homey itself."
+                    }
+                },
+                {
+                    "version": "0.3.8",
+                    "date": "2026-12-19",
+                    "notes": {
+                        "nl": "HomeyScript-scripts worden nu volledig gelezen, zodat variabelen die alleen in een script staan als gebruikt tellen en bij Waar gebruikt verschijnen. FTP-back-ups tonen hun echte datum in plaats van 1-1-1970. Kapotte Flows worden overal hetzelfde geteld, ook bij ontbrekende Logic- en Better Logic-variabelen; uitgeschakelde kapotte Flows verlagen de gezondheidsscore niet meer. Widgets breken lange namen af over twee regels.",
+                        "en": "HomeyScript scripts are now read in full, so variables used only in a script count as used and show up under Where used. FTP backups show their real date instead of 1-1-1970. Broken Flows are counted the same everywhere and include missing Logic and Better Logic variables; disabled broken Flows no longer lower the health score. Widgets wrap long names instead of cutting them off."
+                    },
+                    "_src": {
+                        "nl": "HomeyScript-scripts worden nu volledig gelezen, zodat variabelen die alleen in een script staan als gebruikt tellen en bij Waar gebruikt verschijnen. FTP-back-ups tonen hun echte datum in plaats van 1-1-1970. Kapotte Flows worden overal hetzelfde geteld, ook bij ontbrekende Logic- en Better Logic-variabelen; uitgeschakelde kapotte Flows verlagen de gezondheidsscore niet meer. Widgets breken lange namen af over twee regels.",
+                        "en": "HomeyScript scripts are now read in full, so variables used only in a script count as used and show up under Where used. FTP backups show their real date instead of 1-1-1970. Broken Flows are counted the same everywhere and include missing Logic and Better Logic variables; disabled broken Flows no longer lower the health score. Widgets wrap long names instead of cutting them off."
+                    }
+                },
+                {
+                    "version": "0.3.7",
+                    "date": "2026-12-19",
+                    "notes": {
+                        "nl": "Nieuw uiterlijk voor alle Gezondheid-pagina's, met tegels bovenaan. Apps toont elke app met zijn echte icoon en kleur, filters, zoeken en een detailpaneel met de apparaten en Flows; met een API-sleutel kun je een gecrashte app herstarten of een uitgeschakelde app inschakelen. Insights toont hoeveel logs Homey per bron bijhoudt, wie het meeste bijhoudt en welke eenheden het meest worden gemeten, en je haalt logs zonder eigenaar per groep weg. Gezondheid, Batterijen, Instabiel en Systeem tonen het icoon van de app achter elk apparaat. CPU per app werkt nu ook als Homey geen CPU-geschiedenis bewaart: BackupTools toont dan het huidige gebruik.",
+                        "en": "New look for all Health pages, with tiles at the top. Apps shows every app with its real icon and colour, filters, search and a detail panel listing its devices and Flows; with an API key you can restart a crashed app or switch on a disabled one. Insights shows how many logs Homey keeps per source, who keeps the most and which units are measured most, and lets you remove logs without owner per group. Health, Batteries, Unstable and System show the icon of the app behind each device. CPU per app now also works when Homey keeps no CPU history: BackupTools then shows the current use."
+                    },
+                    "_src": {
+                        "nl": "Nieuw uiterlijk voor alle Gezondheid-pagina's, met tegels bovenaan. Apps toont elke app met zijn echte icoon en kleur, filters, zoeken en een detailpaneel met de apparaten en Flows; met een API-sleutel kun je een gecrashte app herstarten of een uitgeschakelde app inschakelen. Insights toont hoeveel logs Homey per bron bijhoudt, wie het meeste bijhoudt en welke eenheden het meest worden gemeten, en je haalt logs zonder eigenaar per groep weg. Gezondheid, Batterijen, Instabiel en Systeem tonen het icoon van de app achter elk apparaat. CPU per app werkt nu ook als Homey geen CPU-geschiedenis bewaart: BackupTools toont dan het huidige gebruik.",
+                        "en": "New look for all Health pages, with tiles at the top. Apps shows every app with its real icon and colour, filters, search and a detail panel listing its devices and Flows; with an API key you can restart a crashed app or switch on a disabled one. Insights shows how many logs Homey keeps per source, who keeps the most and which units are measured most, and lets you remove logs without owner per group. Health, Batteries, Unstable and System show the icon of the app behind each device. CPU per app now also works when Homey keeps no CPU history: BackupTools then shows the current use."
+                    }
+                },
+                {
                     "version": "0.3.6",
                     "date": "2026-12-19",
                     "notes": {
@@ -8748,102 +8832,6 @@
                         "nl": "Wachtwoorden, tokens en API-sleutels staan niet meer als leesbare tekst in de app-instellingen, waar andere apps en scripts met volledige Homey-toegang ze konden lezen. Bij de eerste start verhuizen ze naar opslag die alleen BackupTools kan lezen; de webinterface toont ze alleen afgeschermd. Ga je later terug naar een oudere versie, vul ze dan opnieuw in. Het app-overzicht telt nu ook widgets op dashboards mee, zodat een app die alleen een widget levert niet meer als ongebruikt staat (vraagt toegang tot Dashboards, zo nodig via de API-sleutel). Nieuw, optioneel: een eigen wachtwoord voor de Flows-ZIP; leeg blijft het back-upwachtwoord gebruiken. Stille apparaten: een batterijsensor die zich alleen meldt zonder gewijzigde waarde, staat niet meer als stil (Homey's eigen 'laatst gezien' telt nu mee).",
                         "en": "Passwords, tokens and API keys are no longer kept as readable text in the app settings, where other apps and scripts with full Homey access could read them. On the first start they move to storage that only BackupTools can read; the web interface only shows them masked. If you go back to an older version later, enter them again. The app overview now also counts widgets on dashboards, so an app that only provides a widget is no longer marked as unused (needs access to Dashboards, via the API key if necessary). New, optional: an own password for the Flows ZIP; empty keeps using the backup password. Silent devices: a battery sensor that only checks in without a changed value is no longer reported as silent (Homey's own 'last seen' is used)."
                     }
-                },
-                {
-                    "version": "0.3.4",
-                    "date": "2026-12-19",
-                    "notes": {
-                        "nl": "De controle slaat Homey over als back-ups op Homey uitstaan, zodat de controle en het locatie-apparaat Homey geen probleem meer melden. Meldingen over ontbrekende rechten noemen nu welk recht de API-sleutel mist (Insights, Tijdlijn, Dashboards of Apps). Als dashboards of app-instellingen niet gelezen konden worden, staat dat in het activiteitenlog in plaats van dat ze stil wegvallen. Nieuw: pas melden na een aantal mislukte back-ups op rij, en het weekrapport alleen als er iets mis is. Exports die vanuit een Flow-kaart starten, komen in het activiteitenlog.",
-                        "en": "Verification no longer checks Homey when backups on Homey are turned off, so the check and the Homey location device no longer show a problem. 'Missing permission' messages now name the permission the API key lacks (Insights, Timeline, Dashboards or Apps). When dashboards or app settings could not be read, the activity log says so instead of silently leaving them out. New: notify only after a number of failed backups in a row, and a weekly report only when something is wrong. Exports started from a Flow card are written to the activity log."
-                    },
-                    "_src": {
-                        "nl": "De controle slaat Homey over als back-ups op Homey uitstaan, zodat de controle en het locatie-apparaat Homey geen probleem meer melden. Meldingen over ontbrekende rechten noemen nu welk recht de API-sleutel mist (Insights, Tijdlijn, Dashboards of Apps). Als dashboards of app-instellingen niet gelezen konden worden, staat dat in het activiteitenlog in plaats van dat ze stil wegvallen. Nieuw: pas melden na een aantal mislukte back-ups op rij, en het weekrapport alleen als er iets mis is. Exports die vanuit een Flow-kaart starten, komen in het activiteitenlog.",
-                        "en": "Verification no longer checks Homey when backups on Homey are turned off, so the check and the Homey location device no longer show a problem. 'Missing permission' messages now name the permission the API key lacks (Insights, Timeline, Dashboards or Apps). When dashboards or app settings could not be read, the activity log says so instead of silently leaving them out. New: notify only after a number of failed backups in a row, and a weekly report only when something is wrong. Exports started from a Flow card are written to the activity log."
-                    }
-                },
-                {
-                    "version": "0.3.3",
-                    "date": "2026-12-19",
-                    "notes": {
-                        "nl": "Opgelost: sinds 0.3.2 konden back-ups, Flows, Gezondheid → Systeem en Insights stoppen met \"Cannot assign to read only property 'getDevices'\". De pictogrammen van de BackupTools-apparaten zijn nu ook zichtbaar in de mobiele Homey-app. De grafiek met back-ups per dag zet elke back-up nu op de juiste dag. \"Homey heeft weinig geheugen\" wordt pas gemeld na drie lage metingen achter elkaar, zodat een korte dip geen melding meer geeft.",
-                        "en": "Fixed: since 0.3.2 backups, Flows, Health → System and Insights could stop with \"Cannot assign to read only property 'getDevices'\". The capability icons of the BackupTools devices now also show in the mobile Homey app. The backups-per-day chart now places each backup on the right day. \"Homey is low on memory\" is only reported after three low readings in a row, so a short dip no longer gives a notification."
-                    },
-                    "_src": {
-                        "nl": "Opgelost: sinds 0.3.2 konden back-ups, Flows, Gezondheid → Systeem en Insights stoppen met \"Cannot assign to read only property 'getDevices'\". De pictogrammen van de BackupTools-apparaten zijn nu ook zichtbaar in de mobiele Homey-app. De grafiek met back-ups per dag zet elke back-up nu op de juiste dag. \"Homey heeft weinig geheugen\" wordt pas gemeld na drie lage metingen achter elkaar, zodat een korte dip geen melding meer geeft.",
-                        "en": "Fixed: since 0.3.2 backups, Flows, Health → System and Insights could stop with \"Cannot assign to read only property 'getDevices'\". The capability icons of the BackupTools devices now also show in the mobile Homey app. The backups-per-day chart now places each backup on the right day. \"Homey is low on memory\" is only reported after three low readings in a row, so a short dip no longer gives a notification."
-                    }
-                },
-                {
-                    "version": "0.3.2",
-                    "date": "2026-12-19",
-                    "notes": {
-                        "nl": "Opgelost: bij grote huizen kon BackupTools tijdens een back-up te weinig geheugen hebben en opnieuw starten (\"Failed to fetch\", Memory Warning Limit), vooral met SMB, GitHub of Flow-bestanden na een back-up. De apparatenlijst wordt nu één keer tegelijk gelezen, de Flow-bestanden gebruiken de Flows die de back-up al had gelezen, en de controle na een back-up vergelijkt het bestand in plaats van het opnieuw uit te pakken. Instellingen opslaan wordt één keer opnieuw geprobeerd als Homey niet antwoordt.",
-                        "en": "Fixed: on big homes BackupTools could run out of memory and restart during a backup (\"Failed to fetch\", Memory Warning Limit), especially with SMB, GitHub or Flow files after a backup. The device list is now read once at a time, the Flow files reuse the Flows the backup already read, and the check after a backup compares the file instead of unpacking it again. Saving settings is retried once when Homey does not answer."
-                    },
-                    "_src": {
-                        "nl": "Opgelost: bij grote huizen kon BackupTools tijdens een back-up te weinig geheugen hebben en opnieuw starten (\"Failed to fetch\", Memory Warning Limit), vooral met SMB, GitHub of Flow-bestanden na een back-up. De apparatenlijst wordt nu één keer tegelijk gelezen, de Flow-bestanden gebruiken de Flows die de back-up al had gelezen, en de controle na een back-up vergelijkt het bestand in plaats van het opnieuw uit te pakken. Instellingen opslaan wordt één keer opnieuw geprobeerd als Homey niet antwoordt.",
-                        "en": "Fixed: on big homes BackupTools could run out of memory and restart during a backup (\"Failed to fetch\", Memory Warning Limit), especially with SMB, GitHub or Flow files after a backup. The device list is now read once at a time, the Flow files reuse the Flows the backup already read, and the check after a backup compares the file instead of unpacking it again. Saving settings is retried once when Homey does not answer."
-                    }
-                },
-                {
-                    "version": "0.3.1",
-                    "date": "2026-12-19",
-                    "notes": {
-                        "nl": "Opgelost: \"Nu back-up maken\" kon stoppen met \"Failed to fetch\", ook met alleen Homey als locatie. Het uitlezen van andere apps (zoals Better Logic Library) heeft nu een tijdslimiet, zodat één app die niet antwoordt een back-up niet meer kan ophouden, en de webinterface blijft een back-up volgen ook als één verzoek geen antwoord krijgt.",
-                        "en": "Fixed: \"Back up now\" could stop with \"Failed to fetch\", also with only Homey as location. Reading other apps (such as Better Logic Library) now has a time limit, so one app that does not answer can no longer hold up a backup, and the web interface keeps following a backup even when one request gets no answer."
-                    },
-                    "_src": {
-                        "nl": "Opgelost: \"Nu back-up maken\" kon stoppen met \"Failed to fetch\", ook met alleen Homey als locatie. Het uitlezen van andere apps (zoals Better Logic Library) heeft nu een tijdslimiet, zodat één app die niet antwoordt een back-up niet meer kan ophouden, en de webinterface blijft een back-up volgen ook als één verzoek geen antwoord krijgt.",
-                        "en": "Fixed: \"Back up now\" could stop with \"Failed to fetch\", also with only Homey as location. Reading other apps (such as Better Logic Library) now has a time limit, so one app that does not answer can no longer hold up a backup, and the web interface keeps following a backup even when one request gets no answer."
-                    }
-                },
-                {
-                    "version": "0.3.0",
-                    "date": "2026-12-19",
-                    "notes": {
-                        "nl": "Al je Homeys op één plek: log één keer in met je Homey-account in de app-instellingen (kaart Homey-account) en kies een Homey met de ronde knop rechtsboven in de webinterface. Elke functie werkt nu op elke Homey Pro (2023) of Self-Hosted Server in je account, met eigen instellingen, locaties en schema. Om op een andere Homey Flows te herstellen of te repareren, vul je één keer de API-sleutel van die Homey in de app-instellingen in. Opgelost: GitHub-back-ups van grote Homeys lieten de webinterface stoppen; ze gaan nu in een paar verzoeken en back-ups vanuit de webinterface lopen op de achtergrond. Homey Cloud en Homey Pro 2016/2019 kunnen niet beheerd worden.",
-                        "en": "All your Homeys in one place: sign in once with your Homey account in the app settings (Homey account card) and choose a Homey with the round button at the top right of the web interface. Every function now works on each Homey Pro (2023) or Self-Hosted Server in your account, with its own settings, locations and schedule. To restore or repair Flows on another Homey, add that Homey's API key once in the app settings. Fixed: GitHub backups of big Homeys made the web interface stop; they now go up in a few requests and backups from the web interface run in the background. Homey Cloud and Homey Pro 2016/2019 cannot be managed."
-                    },
-                    "_src": {
-                        "nl": "Al je Homeys op één plek: log één keer in met je Homey-account in de app-instellingen (kaart Homey-account) en kies een Homey met de ronde knop rechtsboven in de webinterface. Elke functie werkt nu op elke Homey Pro (2023) of Self-Hosted Server in je account, met eigen instellingen, locaties en schema. Om op een andere Homey Flows te herstellen of te repareren, vul je één keer de API-sleutel van die Homey in de app-instellingen in. Opgelost: GitHub-back-ups van grote Homeys lieten de webinterface stoppen; ze gaan nu in een paar verzoeken en back-ups vanuit de webinterface lopen op de achtergrond. Homey Cloud en Homey Pro 2016/2019 kunnen niet beheerd worden.",
-                        "en": "All your Homeys in one place: sign in once with your Homey account in the app settings (Homey account card) and choose a Homey with the round button at the top right of the web interface. Every function now works on each Homey Pro (2023) or Self-Hosted Server in your account, with its own settings, locations and schedule. To restore or repair Flows on another Homey, add that Homey's API key once in the app settings. Fixed: GitHub backups of big Homeys made the web interface stop; they now go up in a few requests and backups from the web interface run in the background. Homey Cloud and Homey Pro 2016/2019 cannot be managed."
-                    }
-                },
-                {
-                    "version": "0.2.5",
-                    "date": "2026-12-19",
-                    "notes": {
-                        "nl": "Back-ups: nieuwe optie om back-ups alleen op je externe locaties (NAS, cloud) te bewaren en niet op Homey. Repareren: uitgeschakelde Flows krijgen een markering en je kunt filteren op actieve of uitgeschakelde Flows, zodat kapotte test-Flows niet meer in de weg zitten. Better Logic Library: variabelen gaan mee in de back-up, en Flows die een Better Logic-variabele gebruiken die niet meer bestaat staan onder Repareren en kun je naar een andere variabele laten wijzen. Waar gebruikt: vindt nu ook apparaat-tags (bijvoorbeeld een temperatuur-tag) en Better Logic-variabelen, met een zoekveld.",
-                        "en": "Back-ups: new option to keep backups only on your external locations (NAS, cloud) and not on Homey. Repair: Flows that are switched off are marked and you can filter on active or disabled Flows, so broken test Flows no longer hide what matters. Better Logic Library: variables are included in the backup, Flows that use a Better Logic variable that no longer exists show up under Repair and can be pointed to another one. Where used: now also finds device tags (for example a temperature tag) and Better Logic variables, with a search field."
-                    },
-                    "_src": {
-                        "nl": "Back-ups: nieuwe optie om back-ups alleen op je externe locaties (NAS, cloud) te bewaren en niet op Homey. Repareren: uitgeschakelde Flows krijgen een markering en je kunt filteren op actieve of uitgeschakelde Flows, zodat kapotte test-Flows niet meer in de weg zitten. Better Logic Library: variabelen gaan mee in de back-up, en Flows die een Better Logic-variabele gebruiken die niet meer bestaat staan onder Repareren en kun je naar een andere variabele laten wijzen. Waar gebruikt: vindt nu ook apparaat-tags (bijvoorbeeld een temperatuur-tag) en Better Logic-variabelen, met een zoekveld.",
-                        "en": "Back-ups: new option to keep backups only on your external locations (NAS, cloud) and not on Homey. Repair: Flows that are switched off are marked and you can filter on active or disabled Flows, so broken test Flows no longer hide what matters. Better Logic Library: variables are included in the backup, Flows that use a Better Logic variable that no longer exists show up under Repair and can be pointed to another one. Where used: now also finds device tags (for example a temperature tag) and Better Logic variables, with a search field."
-                    }
-                },
-                {
-                    "version": "0.2.4",
-                    "date": "2026-12-19",
-                    "notes": {
-                        "nl": "Overzetten werkt nu met een API-sleutel van de andere Homey Pro of Self-Hosted Server; voeg hem toe met zijn link en sleutel. Nieuw: een link kopiëren om de webinterface in een andere browser te openen, rechtstreeks openen via je thuisnetwerk, een ritme per back-uplocatie (bijvoorbeeld GitHub één keer per week) en de apps met de meeste CPU over 24 uur. Duidelijkere uitleg over het recht Dashboards. Ook nieuw: Flow-kaarten voor weinig opslag en apps met veel CPU, condities voor geheugen, opslag en CPU, een actie die de systeemwaarden ophaalt, de widgets Geheugen en opslag en Apps met de meeste CPU, en een optionele vaste link voor je thuisnetwerk (om als favoriet te bewaren). De webinterface kan nu via BackupTools' eigen server in je thuisnetwerk draaien (poort 4690), zodat \"Too Many Requests\" van de Athom-cloud niet meer in de weg zit.",
-                        "en": "Transfer now works with an API key of the other Homey Pro or Self-Hosted Server; add it with its link and key. New: copy a link to open the web interface in another browser, open it directly via your home network, a rhythm per backup location (for example GitHub once a week) and the apps with the most CPU over 24 hours. Clearer text about the Dashboards permission. Also new: Flow cards for low storage and apps with a lot of CPU, conditions for memory, storage and CPU, an action that reads the system values, the widgets Memory and storage and Apps with the most CPU, and an optional fixed link for your home network (to keep as a bookmark). The web interface can now run on BackupTools' own server on your home network (port 4690), so \"Too Many Requests\" from the Athom cloud no longer gets in the way."
-                    },
-                    "_src": {
-                        "nl": "Overzetten werkt nu met een API-sleutel van de andere Homey Pro of Self-Hosted Server; voeg hem toe met zijn link en sleutel. Nieuw: een link kopiëren om de webinterface in een andere browser te openen, rechtstreeks openen via je thuisnetwerk, een ritme per back-uplocatie (bijvoorbeeld GitHub één keer per week) en de apps met de meeste CPU over 24 uur. Duidelijkere uitleg over het recht Dashboards. Ook nieuw: Flow-kaarten voor weinig opslag en apps met veel CPU, condities voor geheugen, opslag en CPU, een actie die de systeemwaarden ophaalt, de widgets Geheugen en opslag en Apps met de meeste CPU, en een optionele vaste link voor je thuisnetwerk (om als favoriet te bewaren). De webinterface kan nu via BackupTools' eigen server in je thuisnetwerk draaien (poort 4690), zodat \"Too Many Requests\" van de Athom-cloud niet meer in de weg zit.",
-                        "en": "Transfer now works with an API key of the other Homey Pro or Self-Hosted Server; add it with its link and key. New: copy a link to open the web interface in another browser, open it directly via your home network, a rhythm per backup location (for example GitHub once a week) and the apps with the most CPU over 24 hours. Clearer text about the Dashboards permission. Also new: Flow cards for low storage and apps with a lot of CPU, conditions for memory, storage and CPU, an action that reads the system values, the widgets Memory and storage and Apps with the most CPU, and an optional fixed link for your home network (to keep as a bookmark). The web interface can now run on BackupTools' own server on your home network (port 4690), so \"Too Many Requests\" from the Athom cloud no longer gets in the way."
-                    }
-                },
-                {
-                    "version": "0.2.3",
-                    "date": "2026-12-19",
-                    "notes": {
-                        "nl": "Overzetten toont nu alle Homeys van je account, ook als het account alleen hun id’s doorgeeft.",
-                        "en": "Transfer now shows all Homeys of your account, also when the account only lists their ids."
-                    },
-                    "_src": {
-                        "nl": "Overzetten toont nu alle Homeys van je account, ook als het account alleen hun id’s doorgeeft.",
-                        "en": "Transfer now shows all Homeys of your account, also when the account only lists their ids."
-                    }
                 }
             ],
             "added": "2026-12-18",
@@ -8857,8 +8845,8 @@
                             "en": "Backup location"
                         },
                         "class": "other",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/drivers/location/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/drivers/location/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/drivers/location/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/drivers/location/assets/icon.svg"
                     },
                     {
                         "id": "status",
@@ -8867,8 +8855,8 @@
                             "en": "BackupTools status"
                         },
                         "class": "sensor",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/drivers/status/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/drivers/status/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/drivers/status/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/drivers/status/assets/icon.svg"
                     }
                 ],
                 "widgets": [
@@ -8878,8 +8866,8 @@
                             "nl": "Back-upstatus",
                             "en": "Backup status"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/backup_status/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/backup_status/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/backup_status/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/backup_status/preview-dark.png"
                     },
                     {
                         "id": "batteries",
@@ -8887,8 +8875,8 @@
                             "nl": "Batterijen",
                             "en": "Batteries"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/batteries/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/batteries/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/batteries/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/batteries/preview-dark.png"
                     },
                     {
                         "id": "broken_flows",
@@ -8896,8 +8884,8 @@
                             "nl": "Kapotte Flows",
                             "en": "Broken Flows"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/broken_flows/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/broken_flows/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/broken_flows/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/broken_flows/preview-dark.png"
                     },
                     {
                         "id": "changes_today",
@@ -8905,8 +8893,8 @@
                             "nl": "Wijzigingen vandaag",
                             "en": "Changes today"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/changes_today/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/changes_today/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/changes_today/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/changes_today/preview-dark.png"
                     },
                     {
                         "id": "cpu",
@@ -8914,8 +8902,8 @@
                             "nl": "Apps met de meeste CPU",
                             "en": "Apps with the most CPU"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/cpu/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/cpu/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/cpu/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/cpu/preview-dark.png"
                     },
                     {
                         "id": "health_list",
@@ -8923,8 +8911,8 @@
                             "nl": "Stille apparaten & batterijen",
                             "en": "Silent devices & batteries"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/health_list/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/health_list/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/health_list/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/health_list/preview-dark.png"
                     },
                     {
                         "id": "health_score",
@@ -8932,8 +8920,8 @@
                             "nl": "Gezondheidsscore",
                             "en": "Health score"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/health_score/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/health_score/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/health_score/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/health_score/preview-dark.png"
                     },
                     {
                         "id": "house_check",
@@ -8941,8 +8929,8 @@
                             "nl": "Huis-check",
                             "en": "House check"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/house_check/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/house_check/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/house_check/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/house_check/preview-dark.png"
                     },
                     {
                         "id": "locations",
@@ -8950,8 +8938,8 @@
                             "nl": "Back-uplocaties",
                             "en": "Backup locations"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/locations/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/locations/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/locations/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/locations/preview-dark.png"
                     },
                     {
                         "id": "new_devices",
@@ -8959,8 +8947,8 @@
                             "nl": "Nieuwe apparaten",
                             "en": "New devices"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/new_devices/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/new_devices/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/new_devices/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/new_devices/preview-dark.png"
                     },
                     {
                         "id": "next_backup",
@@ -8968,8 +8956,8 @@
                             "nl": "Volgende back-up",
                             "en": "Next backup"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/next_backup/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/next_backup/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/next_backup/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/next_backup/preview-dark.png"
                     },
                     {
                         "id": "snapshot_buttons",
@@ -8977,8 +8965,8 @@
                             "nl": "Snapshot-knoppen",
                             "en": "Snapshot buttons"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/snapshot_buttons/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/snapshot_buttons/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/snapshot_buttons/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/snapshot_buttons/preview-dark.png"
                     },
                     {
                         "id": "system",
@@ -8986,8 +8974,8 @@
                             "nl": "Geheugen en opslag",
                             "en": "Memory and storage"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/system/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/system/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/system/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/system/preview-dark.png"
                     },
                     {
                         "id": "test_mode",
@@ -8995,8 +8983,8 @@
                             "nl": "Testmodus",
                             "en": "Test mode"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/test_mode/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/test_mode/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/test_mode/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/test_mode/preview-dark.png"
                     },
                     {
                         "id": "timeline",
@@ -9004,8 +8992,8 @@
                             "nl": "Tijdlijn",
                             "en": "Timeline"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/timeline/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/timeline/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/timeline/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/timeline/preview-dark.png"
                     },
                     {
                         "id": "undo",
@@ -9013,8 +9001,8 @@
                             "nl": "Ongedaan maken",
                             "en": "Undo"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/undo/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/22/c48da1f3-7322-43c4-8f0b-897e5a99bdbc/widgets/undo/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/undo/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/30/f73f0fa5-ad60-48e2-9660-099c54515589/widgets/undo/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -9024,6 +9012,13 @@
                             "title": {
                                 "nl": "Een app gebruikt veel CPU",
                                 "en": "An app uses a lot of CPU"
+                            }
+                        },
+                        {
+                            "id": "app_devices_silent",
+                            "title": {
+                                "nl": "Apparaten van een app zijn stil",
+                                "en": "Devices of one app stopped working"
                             }
                         },
                         {
@@ -9125,6 +9120,13 @@
                             }
                         },
                         {
+                            "id": "flow_became_broken",
+                            "title": {
+                                "nl": "Een Flow is kapot gegaan",
+                                "en": "A Flow became broken"
+                            }
+                        },
+                        {
                             "id": "flow_changed",
                             "title": {
                                 "nl": "Een Flow is toegevoegd, gewijzigd of verwijderd",
@@ -9143,6 +9145,27 @@
                             "title": {
                                 "nl": "De gezondheidsscore is veranderd",
                                 "en": "The health score changed"
+                            }
+                        },
+                        {
+                            "id": "heartbeat_missed",
+                            "title": {
+                                "nl": "Een heartbeat is gemist",
+                                "en": "A heartbeat was missed"
+                            }
+                        },
+                        {
+                            "id": "homey_restarted",
+                            "title": {
+                                "nl": "Homey is herstart",
+                                "en": "Homey has restarted"
+                            }
+                        },
+                        {
+                            "id": "homey_update_available",
+                            "title": {
+                                "nl": "Er staat een Homey-update klaar",
+                                "en": "A Homey update is ready"
                             }
                         },
                         {
@@ -9304,7 +9327,21 @@
                             }
                         },
                         {
+                            "id": "check_broken_flows_simple",
+                            "title": {
+                                "nl": "Controleer op kapotte Flows",
+                                "en": "Check for broken Flows"
+                            }
+                        },
+                        {
                             "id": "check_health",
+                            "title": {
+                                "nl": "Controleer op stille apparaten en lege batterijen",
+                                "en": "Check for silent devices and low batteries"
+                            }
+                        },
+                        {
+                            "id": "check_health_simple",
                             "title": {
                                 "nl": "Controleer op stille apparaten en lege batterijen",
                                 "en": "Check for silent devices and low batteries"
@@ -9325,7 +9362,21 @@
                             }
                         },
                         {
+                            "id": "copy_latest_backup_simple",
+                            "title": {
+                                "nl": "Kopieer de laatste back-up naar een locatie",
+                                "en": "Copy the latest backup to a location"
+                            }
+                        },
+                        {
                             "id": "create_backup",
+                            "title": {
+                                "nl": "Maak een back-up",
+                                "en": "Create a backup"
+                            }
+                        },
+                        {
+                            "id": "create_backup_simple",
                             "title": {
                                 "nl": "Maak een back-up",
                                 "en": "Create a backup"
@@ -9346,7 +9397,21 @@
                             }
                         },
                         {
+                            "id": "export_device_list_simple",
+                            "title": {
+                                "nl": "Exporteer de apparatenlijst",
+                                "en": "Export the device list"
+                            }
+                        },
+                        {
                             "id": "export_flow_files",
+                            "title": {
+                                "nl": "Flows als losse bestanden opslaan",
+                                "en": "Save Flows as separate files"
+                            }
+                        },
+                        {
+                            "id": "export_flow_files_simple",
                             "title": {
                                 "nl": "Flows als losse bestanden opslaan",
                                 "en": "Save Flows as separate files"
@@ -9360,7 +9425,21 @@
                             }
                         },
                         {
+                            "id": "export_insights_simple",
+                            "title": {
+                                "nl": "Exporteer Insights naar een locatie",
+                                "en": "Export Insights to a location"
+                            }
+                        },
+                        {
                             "id": "export_timeline",
+                            "title": {
+                                "nl": "Tijdlijn exporteren",
+                                "en": "Export the timeline"
+                            }
+                        },
+                        {
+                            "id": "export_timeline_simple",
                             "title": {
                                 "nl": "Tijdlijn exporteren",
                                 "en": "Export the timeline"
@@ -9374,10 +9453,24 @@
                             }
                         },
                         {
+                            "id": "flow_maintenance_simple",
+                            "title": {
+                                "nl": "Flows controleren op onderhoud",
+                                "en": "Check Flows for maintenance"
+                            }
+                        },
+                        {
                             "id": "get_system",
                             "title": {
                                 "nl": "Homey-systeemwaarden ophalen",
                                 "en": "Read Homey system values"
+                            }
+                        },
+                        {
+                            "id": "heartbeat",
+                            "title": {
+                                "nl": "Flow leeft",
+                                "en": "Flow is alive"
                             }
                         },
                         {
@@ -9458,6 +9551,13 @@
                             }
                         },
                         {
+                            "id": "verify_backup_simple",
+                            "title": {
+                                "nl": "Controleer de laatste back-ups",
+                                "en": "Verify the latest backups"
+                            }
+                        },
+                        {
                             "id": "location_backup_now",
                             "title": {
                                 "nl": "Maak nu een back-up naar deze locatie",
@@ -9481,7 +9581,7 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
-                "test": "0.3.6"
+                "test": "0.4.2"
             }
         }
     ]
