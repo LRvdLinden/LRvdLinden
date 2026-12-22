@@ -5224,10 +5224,21 @@
                 "en": "Belgian KMI weather conditions and forecasts."
             },
             "links": {
-                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.KMI/",
-                "homeyTest": "https://homey.app/nl-nl/app/nl.lrvdlinden.KMI/KMI/test/"
+                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.KMI/"
             },
             "history": [
+                {
+                    "version": "3.0.2",
+                    "date": "2026-12-18",
+                    "notes": {
+                        "nl": "Widgets krijgen nu op elke telefoon de juiste hoogte, ook op grotere iPhones: de 5-daagse verwachting snijdt de laatste dag niet meer af en alle widgets schalen mee met de schermbreedte.",
+                        "en": "Widgets now size correctly on every phone, including larger iPhones: the 5-day forecast no longer cuts off the last day and all widgets scale with the screen width."
+                    },
+                    "_src": {
+                        "nl": "Widgets krijgen nu op elke telefoon de juiste hoogte, ook op grotere iPhones: de 5-daagse verwachting snijdt de laatste dag niet meer af en alle widgets schalen mee met de schermbreedte.",
+                        "en": "Widgets now size correctly on every phone, including larger iPhones: the 5-day forecast no longer cuts off the last day and all widgets scale with the screen width."
+                    }
+                },
                 {
                     "version": "3.0.1",
                     "date": "2026-12-18",
@@ -5328,17 +5339,6 @@
                     "_src": {
                         "en": "Added  extra logging"
                     }
-                },
-                {
-                    "version": "2.1.2",
-                    "date": "2024-03-20",
-                    "notes": {
-                        "en": "Added extra logging",
-                        "nl": "Extra logging toegevoegd"
-                    },
-                    "_src": {
-                        "en": "Added extra logging"
-                    }
                 }
             ],
             "homey": {
@@ -5350,8 +5350,64 @@
                             "en": "KMI"
                         },
                         "class": "other",
-                        "image": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/39/0e00ece8-db22-473e-a8e7-87d90b4f8e59/drivers/KMI/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/39/0e00ece8-db22-473e-a8e7-87d90b4f8e59/drivers/KMI/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/drivers/KMI/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/drivers/KMI/assets/icon.svg"
+                    }
+                ],
+                "widgets": [
+                    {
+                        "id": "kmi-alerts",
+                        "name": {
+                            "nl": "Weeralarm",
+                            "en": "Weather alerts"
+                        },
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/widgets/kmi-alerts/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/widgets/kmi-alerts/preview-dark.png"
+                    },
+                    {
+                        "id": "kmi-current",
+                        "name": {
+                            "nl": "Weer nu",
+                            "en": "Weather now"
+                        },
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/widgets/kmi-current/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/widgets/kmi-current/preview-dark.png"
+                    },
+                    {
+                        "id": "kmi-forecast",
+                        "name": {
+                            "nl": "5-daagse verwachting",
+                            "en": "5-day forecast"
+                        },
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/widgets/kmi-forecast/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/widgets/kmi-forecast/preview-dark.png"
+                    },
+                    {
+                        "id": "kmi-hourly",
+                        "name": {
+                            "nl": "Komende 24 uur",
+                            "en": "Next 24 hours"
+                        },
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/widgets/kmi-hourly/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/widgets/kmi-hourly/preview-dark.png"
+                    },
+                    {
+                        "id": "kmi-map",
+                        "name": {
+                            "nl": "Waarschuwingskaart",
+                            "en": "Weather alert map"
+                        },
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/widgets/kmi-map/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/widgets/kmi-map/preview-dark.png"
+                    },
+                    {
+                        "id": "kmi-wind-sun",
+                        "name": {
+                            "nl": "Wind & zon",
+                            "en": "Wind & sun"
+                        },
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/widgets/kmi-wind-sun/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/widgets/kmi-wind-sun/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -5366,15 +5422,15 @@
                         {
                             "id": "websocket_message_offline",
                             "title": {
-                                "en": "Server offline",
-                                "nl": "Server offline"
+                                "nl": "KMI-server is offline",
+                                "en": "KMI server is offline"
                             }
                         },
                         {
                             "id": "websocket_message_online",
                             "title": {
-                                "en": "Server online",
-                                "nl": "Server online"
+                                "nl": "KMI-server is weer online",
+                                "en": "KMI server is back online"
                             }
                         },
                         {
@@ -5387,22 +5443,22 @@
                         {
                             "id": "timestamp_changed",
                             "title": {
-                                "nl": "Tijdstempel is veranderd",
-                                "en": "Timestamp changed"
+                                "nl": "Tijdstempel (Unix) is veranderd",
+                                "en": "Timestamp (Unix) changed"
                             }
                         },
                         {
                             "id": "time_changed",
                             "title": {
-                                "nl": "KNMI data is veranderd",
-                                "en": "KNMI data changed"
+                                "nl": "KMI-gegevens zijn veranderd",
+                                "en": "KMI data changed"
                             }
                         },
                         {
                             "id": "recap_changed",
                             "title": {
                                 "nl": "Weerbeeld is veranderd",
-                                "en": "Recap changed"
+                                "en": "Weather recap changed"
                             }
                         },
                         {
@@ -5430,7 +5486,7 @@
                             "id": "expected_changed",
                             "title": {
                                 "nl": "Weersverwachting is veranderd",
-                                "en": "Expected changed"
+                                "en": "Weather forecast changed"
                             }
                         },
                         {
@@ -5443,120 +5499,120 @@
                         {
                             "id": "sun_up_changed",
                             "title": {
-                                "nl": "Zonsopgang is veranderd",
-                                "en": "Sun up changed"
+                                "nl": "Zonsopkomst is veranderd",
+                                "en": "Sunrise changed"
                             }
                         },
                         {
                             "id": "sun_down_changed",
                             "title": {
                                 "nl": "Zonsondergang is veranderd",
-                                "en": "Sun down changed"
+                                "en": "Sunset changed"
                             }
                         },
                         {
                             "id": "expected_today_image_changed",
                             "title": {
                                 "nl": "Verwacht weericoon vandaag is veranderd",
-                                "en": "Exp. weather icon today changed"
+                                "en": "Expected weather icon today changed"
                             }
                         },
                         {
                             "id": "expected_today_wind_direction_changed",
                             "title": {
-                                "nl": "Verwachting windrichting vandaag is veranderd",
+                                "nl": "Verwachte windrichting vandaag is veranderd",
                                 "en": "Expected wind direction today changed"
                             }
                         },
                         {
                             "id": "expected_today_wind_direction_degrees_changed",
                             "title": {
-                                "nl": "Verwachting windrichting in graden vandaag is veranderd",
+                                "nl": "Verwachte windrichting in graden vandaag is veranderd",
                                 "en": "Expected wind direction in degrees today changed"
                             }
                         },
                         {
                             "id": "expected_tomorrow_wind_direction_changed",
                             "title": {
-                                "nl": "Verwachting windrichting morgen is veranderd",
+                                "nl": "Verwachte windrichting morgen is veranderd",
                                 "en": "Expected wind direction tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_tomorrow_wind_direction_degrees_changed",
                             "title": {
-                                "nl": "Verwachting windrichting in graden morgen is veranderd",
+                                "nl": "Verwachte windrichting in graden morgen is veranderd",
                                 "en": "Expected wind direction in degrees tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_day_after_tomorrow_wind_direction_changed",
                             "title": {
-                                "nl": "Verwachting windrichting overmorgen is veranderd",
+                                "nl": "Verwachte windrichting overmorgen is veranderd",
                                 "en": "Expected wind direction day after tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_day_after_tomorrow_wind_direction_degrees_changed",
                             "title": {
-                                "nl": "Verwachting windrichting in graden overmorgen is veranderd",
+                                "nl": "Verwachte windrichting in graden overmorgen is veranderd",
                                 "en": "Expected wind direction in degrees day after tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_day_after_tomorrow_recap_changed",
                             "title": {
-                                "nl": "Verwachting weerbeeld is veranderd",
-                                "en": "Expected recap is changed"
+                                "nl": "Verwacht weerbeeld overmorgen is veranderd",
+                                "en": "Expected weather recap day after tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_day4_wind_direction_changed",
                             "title": {
-                                "nl": "Verwachting windrichting dag 4 is veranderd",
+                                "nl": "Verwachte windrichting dag 4 is veranderd",
                                 "en": "Expected wind direction day 4 changed"
                             }
                         },
                         {
                             "id": "expected_day4_wind_direction_degrees_changed",
                             "title": {
-                                "nl": "Verwachting windrichting in graden dag 4 is veranderd",
+                                "nl": "Verwachte windrichting in graden dag 4 is veranderd",
                                 "en": "Expected wind direction in degrees day 4 changed"
                             }
                         },
                         {
                             "id": "expected_day4_recap_changed",
                             "title": {
-                                "nl": "Verwachting weerbeeld is veranderd",
-                                "en": "Expected recap is changed"
+                                "nl": "Verwacht weerbeeld dag 4 is veranderd",
+                                "en": "Expected weather recap day 4 changed"
                             }
                         },
                         {
                             "id": "expected_day5_wind_direction_changed",
                             "title": {
-                                "nl": "Verwachting windrichting dag 5 is veranderd",
+                                "nl": "Verwachte windrichting dag 5 is veranderd",
                                 "en": "Expected wind direction day 5 changed"
                             }
                         },
                         {
                             "id": "expected_day5_wind_direction_degrees_changed",
                             "title": {
-                                "nl": "Verwachting windrichting in graden dag 5 is veranderd",
+                                "nl": "Verwachte windrichting in graden dag 5 is veranderd",
                                 "en": "Expected wind direction in degrees day 5 changed"
                             }
                         },
                         {
                             "id": "expected_day5_recap_changed",
                             "title": {
-                                "nl": "Verwachting weerbeeld is veranderd",
-                                "en": "Expected recap is changed"
+                                "nl": "Verwacht weerbeeld dag 5 is veranderd",
+                                "en": "Expected weather recap day 5 changed"
                             }
                         },
                         {
                             "id": "alarm_actief_changed",
                             "title": {
-                                "nl": "Alarm actief",
-                                "en": "Alarm active"
+                                "nl": "Alarmstatus is veranderd",
+                                "en": "Alarm status changed"
                             }
                         },
                         {
@@ -5569,50 +5625,50 @@
                         {
                             "id": "next_weather_alarm_changed",
                             "title": {
-                                "nl": "Volgende weeralarm is veranderd",
+                                "nl": "Volgend weeralarm is veranderd",
                                 "en": "Next weather alert changed"
                             }
                         },
                         {
                             "id": "next_time_alarm_changed",
                             "title": {
-                                "nl": "Volgende weeralarm tijdnotitie is veranderd",
-                                "en": "Next weather alert timestamp changed"
+                                "nl": "Tijdstip volgend weeralarm is veranderd",
+                                "en": "Next weather alert time changed"
                             }
                         },
                         {
                             "id": "next_date_time_alarm_changed",
                             "title": {
-                                "nl": "Volgende weeralarm datum en tijd is veranderd",
+                                "nl": "Datum en tijd volgend weeralarm zijn veranderd",
                                 "en": "Next weather alert date and time changed"
                             }
                         },
                         {
                             "id": "current_weather_message_changed",
                             "title": {
-                                "nl": "Weeralarm bericht is veranderd",
-                                "en": "Weather alarm message changed"
+                                "nl": "Weeralarmbericht is veranderd",
+                                "en": "Weather alert message changed"
                             }
                         },
                         {
                             "id": "current_weather_title_changed",
                             "title": {
-                                "nl": "Weeralarm titel is veranderd",
-                                "en": "Weather alarm title changed"
+                                "nl": "Weeralarmtitel is veranderd",
+                                "en": "Weather alert title changed"
                             }
                         },
                         {
                             "id": "current_temp_changed",
                             "title": {
-                                "nl": "Huidige temp is veranderd",
-                                "en": "current temp changed"
+                                "nl": "Huidige temperatuur is veranderd",
+                                "en": "Current temperature changed"
                             }
                         },
                         {
                             "id": "feel_temp_changed",
                             "title": {
                                 "nl": "Gevoelstemperatuur is veranderd",
-                                "en": "feel temp changed"
+                                "en": "Feels-like temperature changed"
                             }
                         },
                         {
@@ -5625,22 +5681,22 @@
                         {
                             "id": "wind_speed_m_s_changed",
                             "title": {
-                                "nl": "Windsnelheid MS is veranderd",
-                                "en": "Wind speedMS changed"
+                                "nl": "Windsnelheid (m/s) is veranderd",
+                                "en": "Wind speed (m/s) changed"
                             }
                         },
                         {
                             "id": "wind_force_changed",
                             "title": {
                                 "nl": "Windkracht is veranderd",
-                                "en": "wind force changed"
+                                "en": "Wind force changed"
                             }
                         },
                         {
                             "id": "wind_speed_k_m_h_changed",
                             "title": {
-                                "nl": "Windsnelheid KMH is veranderd",
-                                "en": "Wind speed KMH changed"
+                                "nl": "Windsnelheid (km/u) is veranderd",
+                                "en": "Wind speed (km/h) changed"
                             }
                         },
                         {
@@ -5660,8 +5716,8 @@
                         {
                             "id": "air_pressure_m_m_h_g_changed",
                             "title": {
-                                "nl": "Luchtdruk MMHG is veranderd",
-                                "en": "Air pressure MMHG changed"
+                                "nl": "Luchtdruk (mmHg) is veranderd",
+                                "en": "Air pressure (mmHg) changed"
                             }
                         },
                         {
@@ -5675,315 +5731,420 @@
                             "id": "sight_changed",
                             "title": {
                                 "nl": "Zicht is veranderd",
-                                "en": "Sight changed"
+                                "en": "Visibility changed"
                             }
                         },
                         {
                             "id": "expected_today_max_temp_changed",
                             "title": {
-                                "nl": "Verwachting max temp vandaag is veranderd",
-                                "en": "Expected max temp today changed"
+                                "nl": "Verwachte maximumtemperatuur vandaag is veranderd",
+                                "en": "Expected maximum temperature today changed"
                             }
                         },
                         {
                             "id": "expected_today_min_temp_changed",
                             "title": {
-                                "nl": "Verwachting min temp vandaag is veranderd",
-                                "en": "Expected min temp today changed"
+                                "nl": "Verwachte minimumtemperatuur vandaag is veranderd",
+                                "en": "Expected minimum temperature today changed"
                             }
                         },
                         {
                             "id": "expected_today_wind_force_changed",
                             "title": {
-                                "nl": "Verwachting windkracht vandaag is veranderd",
+                                "nl": "Verwachte windkracht vandaag is veranderd",
                                 "en": "Expected wind force today changed"
                             }
                         },
                         {
                             "id": "expected_today_wind_speed_m_s_changed",
                             "title": {
-                                "nl": "Verwachting windsnelheid MS vandaag is veranderd",
-                                "en": "Expected wind speed MS today changed"
+                                "nl": "Verwachte windsnelheid (m/s) vandaag is veranderd",
+                                "en": "Expected wind speed (m/s) today changed"
                             }
                         },
                         {
                             "id": "expected_today_wind_speed_k_m_h_changed",
                             "title": {
-                                "nl": "Verwachting windsnelheid KMH vandaag is veranderd",
-                                "en": "Expected wind speed KMH today changed"
+                                "nl": "Verwachte windsnelheid (km/u) vandaag is veranderd",
+                                "en": "Expected wind speed (km/h) today changed"
                             }
                         },
                         {
                             "id": "expected_today_wind_speed_knots_changed",
                             "title": {
-                                "nl": "Verw. windsnelheid vandaag (knopen) is veranderd",
-                                "en": "Exp. wind speed today (knots) changed"
+                                "nl": "Verwachte windsnelheid (knopen) vandaag is veranderd",
+                                "en": "Expected wind speed (knots) today changed"
                             }
                         },
                         {
                             "id": "expected_today_precipitation_changed",
                             "title": {
-                                "nl": "Verwachting neerslag vandaag is veranderd",
-                                "en": "Expected precipitation today changed"
+                                "nl": "Verwachte neerslagkans vandaag is veranderd",
+                                "en": "Expected chance of precipitation today changed"
                             }
                         },
                         {
                             "id": "expected_today_sunshine_changed",
                             "title": {
-                                "nl": "Verwachting zonkans vandaag is veranderd",
-                                "en": "Expected sunshine today changed"
+                                "nl": "Verwachte zonkans vandaag is veranderd",
+                                "en": "Expected chance of sunshine today changed"
                             }
                         },
                         {
                             "id": "expected_tomorrow_max_temp_changed",
                             "title": {
-                                "nl": "Verwachting max temp morgen is veranderd",
-                                "en": "Expected max temp tomorrow changed"
+                                "nl": "Verwachte maximumtemperatuur morgen is veranderd",
+                                "en": "Expected maximum temperature tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_tomorrow_min_temp_changed",
                             "title": {
-                                "nl": "Verwachting min temp morgen is veranderd",
-                                "en": "Expected min temp tomorrow changed"
+                                "nl": "Verwachte minimumtemperatuur morgen is veranderd",
+                                "en": "Expected minimum temperature tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_tomorrow_wind_force_changed",
                             "title": {
-                                "nl": "Verwachting windkracht morgen is veranderd",
+                                "nl": "Verwachte windkracht morgen is veranderd",
                                 "en": "Expected wind force tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_tomorrow_wind_speed_m_s_changed",
                             "title": {
-                                "nl": "Verwachting windsnelheid MS morgen is veranderd",
-                                "en": "Expected wind speed MS tomorrow changed"
+                                "nl": "Verwachte windsnelheid (m/s) morgen is veranderd",
+                                "en": "Expected wind speed (m/s) tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_tomorrow_wind_speed_k_m_h_changed",
                             "title": {
-                                "nl": "Verwachting windsnelheid KMH morgen is veranderd",
-                                "en": "Expected wind speed KMH tomorrow changed"
+                                "nl": "Verwachte windsnelheid (km/u) morgen is veranderd",
+                                "en": "Expected wind speed (km/h) tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_tomorrow_wind_speed_knots_changed",
                             "title": {
-                                "nl": "Verw. windsnelheid morgen (knopen) is veranderd",
-                                "en": "Exp. wind speed tomorrow (knots) changed"
+                                "nl": "Verwachte windsnelheid (knopen) morgen is veranderd",
+                                "en": "Expected wind speed (knots) tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_tomorrow_image_changed",
                             "title": {
                                 "nl": "Verwacht weericoon morgen is veranderd",
-                                "en": "Exp. weather icon tomorrow changed"
+                                "en": "Expected weather icon tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_tomorrow_precipitation_changed",
                             "title": {
-                                "nl": "Verwachting neerslag morgen is veranderd",
-                                "en": "Expected precipitation tomorrow changed"
+                                "nl": "Verwachte neerslagkans morgen is veranderd",
+                                "en": "Expected chance of precipitation tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_tomorrow_sunshine_changed",
                             "title": {
-                                "nl": "Verwachting zonkans morgen is veranderd",
-                                "en": "Expected sunshine tomorrow changed"
+                                "nl": "Verwachte zonkans morgen is veranderd",
+                                "en": "Expected chance of sunshine tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_day_after_tomorrow_max_temp_changed",
                             "title": {
-                                "nl": "Verwachting min temp overmorgen is veranderd",
-                                "en": "Expected max temp day after tomorrow changed"
+                                "nl": "Verwachte maximumtemperatuur overmorgen is veranderd",
+                                "en": "Expected maximum temperature day after tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_day_after_tomorrow_min_temp_changed",
                             "title": {
-                                "nl": "Verwachting min temp overmorgen is veranderd",
-                                "en": "Expected min temp day after tomorrow changed"
+                                "nl": "Verwachte minimumtemperatuur overmorgen is veranderd",
+                                "en": "Expected minimum temperature day after tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_day_after_tomorrow_wind_force_changed",
                             "title": {
-                                "nl": "Verwachting windkracht overmorgen is veranderd",
+                                "nl": "Verwachte windkracht overmorgen is veranderd",
                                 "en": "Expected wind force day after tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_day_after_tomorrow_wind_speed_m_s_changed",
                             "title": {
-                                "nl": "Verwachting windsnelheid MS overmorgen is veranderd",
-                                "en": "Expected wind speed MS day after tomorrow changed"
+                                "nl": "Verwachte windsnelheid (m/s) overmorgen is veranderd",
+                                "en": "Expected wind speed (m/s) day after tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_day_after_tomorrow_wind_speed_k_m_h_changed",
                             "title": {
-                                "nl": "Verwachting windsnelheid KMH overmorgen is veranderd",
-                                "en": "Expected wind speed KMH day after tomorrow changed"
+                                "nl": "Verwachte windsnelheid (km/u) overmorgen is veranderd",
+                                "en": "Expected wind speed (km/h) day after tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_day_after_tomorrow_wind_speed_knots_changed",
                             "title": {
-                                "nl": "Verw. windsnelheid overmorgen (knopen) is veranderd",
-                                "en": "Exp. wind speed day after tomorrow (knots) changed"
+                                "nl": "Verwachte windsnelheid (knopen) overmorgen is veranderd",
+                                "en": "Expected wind speed (knots) day after tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_day_after_tomorrow_image_changed",
                             "title": {
                                 "nl": "Verwacht weericoon overmorgen is veranderd",
-                                "en": "Exp. weather icon day after tomorrow changed"
+                                "en": "Expected weather icon day after tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_day_after_tomorrow_precipitation_changed",
                             "title": {
-                                "nl": "Verwachting neerslag overmorgen is veranderd",
-                                "en": "Expected precipitation day after tomorrow changed"
+                                "nl": "Verwachte neerslagkans overmorgen is veranderd",
+                                "en": "Expected chance of precipitation day after tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_day_after_tomorrow_sunshine_changed",
                             "title": {
-                                "nl": "Verwachting zonkans overmorgen is veranderd",
-                                "en": "Expected sunshine day after tomorrow changed"
+                                "nl": "Verwachte zonkans overmorgen is veranderd",
+                                "en": "Expected chance of sunshine day after tomorrow changed"
                             }
                         },
                         {
                             "id": "expected_day4_max_temp_changed",
                             "title": {
-                                "nl": "Verwachting max temp dag 4 is veranderd",
-                                "en": "Expected max temp day 4 changed"
+                                "nl": "Verwachte maximumtemperatuur dag 4 is veranderd",
+                                "en": "Expected maximum temperature day 4 changed"
                             }
                         },
                         {
                             "id": "expected_day4_min_temp_changed",
                             "title": {
-                                "nl": "Verwachting min temp dag 4 is veranderd",
-                                "en": "Expected min temp day 4 changed"
+                                "nl": "Verwachte minimumtemperatuur dag 4 is veranderd",
+                                "en": "Expected minimum temperature day 4 changed"
                             }
                         },
                         {
                             "id": "expected_day4_wind_force_changed",
                             "title": {
-                                "nl": "Verwachting windkracht dag 4 is veranderd",
+                                "nl": "Verwachte windkracht dag 4 is veranderd",
                                 "en": "Expected wind force day 4 changed"
                             }
                         },
                         {
                             "id": "expected_day4_wind_speed_m_s_changed",
                             "title": {
-                                "nl": "Verwachting windsnelheid MS dag 4 is veranderd",
-                                "en": "Expected wind speed MS day 4 changed"
+                                "nl": "Verwachte windsnelheid (m/s) dag 4 is veranderd",
+                                "en": "Expected wind speed (m/s) day 4 changed"
                             }
                         },
                         {
                             "id": "expected_day4_wind_speed_k_m_h_changed",
                             "title": {
-                                "nl": "Verwachting windsnelheid KMH dag 4 is veranderd",
-                                "en": "Expected wind speed KMH day 4 changed"
+                                "nl": "Verwachte windsnelheid (km/u) dag 4 is veranderd",
+                                "en": "Expected wind speed (km/h) day 4 changed"
                             }
                         },
                         {
                             "id": "expected_day4_wind_speed_knots_changed",
                             "title": {
-                                "nl": "Verw. windsnelheid dag 4 (knopen) is veranderd",
-                                "en": "Exp. wind speed day 4 (knots) changed"
+                                "nl": "Verwachte windsnelheid (knopen) dag 4 is veranderd",
+                                "en": "Expected wind speed (knots) day 4 changed"
                             }
                         },
                         {
                             "id": "expected_day4_image_changed",
                             "title": {
                                 "nl": "Verwacht weericoon dag 4 is veranderd",
-                                "en": "Exp. weather icon day 4 changed"
+                                "en": "Expected weather icon day 4 changed"
                             }
                         },
                         {
                             "id": "expected_day4_precipitation_changed",
                             "title": {
-                                "nl": "Verwachting neerslag dag 4 is veranderd",
-                                "en": "Expected precipitation day 4 changed"
+                                "nl": "Verwachte neerslagkans dag 4 is veranderd",
+                                "en": "Expected chance of precipitation day 4 changed"
                             }
                         },
                         {
                             "id": "expected_day4_sunshine_changed",
                             "title": {
-                                "nl": "Verwachting zonkans dag 4 is veranderd",
-                                "en": "Expected sunshine day 4 changed"
+                                "nl": "Verwachte zonkans dag 4 is veranderd",
+                                "en": "Expected chance of sunshine day 4 changed"
                             }
                         },
                         {
                             "id": "expected_day5_max_temp_changed",
                             "title": {
-                                "nl": "Verwachting max temp dag 5 is veranderd",
-                                "en": "Expected max temp day 5 changed"
+                                "nl": "Verwachte maximumtemperatuur dag 5 is veranderd",
+                                "en": "Expected maximum temperature day 5 changed"
                             }
                         },
                         {
                             "id": "expected_day5_min_temp_changed",
                             "title": {
-                                "nl": "Verwachting min temp dag 5 is veranderd",
-                                "en": "Expected min temp day 5 changed"
+                                "nl": "Verwachte minimumtemperatuur dag 5 is veranderd",
+                                "en": "Expected minimum temperature day 5 changed"
                             }
                         },
                         {
                             "id": "expected_day5_wind_force_changed",
                             "title": {
-                                "nl": "Verwachting windkracht dag 5 is veranderd",
+                                "nl": "Verwachte windkracht dag 5 is veranderd",
                                 "en": "Expected wind force day 5 changed"
                             }
                         },
                         {
                             "id": "expected_day5_wind_speed_m_s_changed",
                             "title": {
-                                "nl": "Verwachting windsnelheid MS dag 5 is veranderd",
-                                "en": "Expected wind speed MS day 5 changed"
+                                "nl": "Verwachte windsnelheid (m/s) dag 5 is veranderd",
+                                "en": "Expected wind speed (m/s) day 5 changed"
                             }
                         },
                         {
                             "id": "expected_day5_wind_speed_k_m_h_changed",
                             "title": {
-                                "nl": "Verwachting windsnelheid KMH dag 5 is veranderd",
-                                "en": "Expected wind speed KMH day 5 changed"
+                                "nl": "Verwachte windsnelheid (km/u) dag 5 is veranderd",
+                                "en": "Expected wind speed (km/h) day 5 changed"
                             }
                         },
                         {
                             "id": "expected_day5_wind_speed_knots_changed",
                             "title": {
-                                "nl": "Verw. windsnelheid dag 5 (knopen) is veranderd",
-                                "en": "Exp. wind speed day 5 (knots) changed"
+                                "nl": "Verwachte windsnelheid (knopen) dag 5 is veranderd",
+                                "en": "Expected wind speed (knots) day 5 changed"
                             }
                         },
                         {
                             "id": "expected_day5_image_changed",
                             "title": {
                                 "nl": "Verwacht weericoon dag 5 is veranderd",
-                                "en": "Exp. weather icon day 5 changed"
+                                "en": "Expected weather icon day 5 changed"
                             }
                         },
                         {
                             "id": "expected_day5_precipitation_changed",
                             "title": {
-                                "nl": "Verwachting neerslag dag 5 is veranderd",
-                                "en": "Expected precipitation day 5 changed"
+                                "nl": "Verwachte neerslagkans dag 5 is veranderd",
+                                "en": "Expected chance of precipitation day 5 changed"
                             }
                         },
                         {
                             "id": "expected_day5_sunshine_changed",
                             "title": {
-                                "nl": "Verwachting zonkans dag 5 is veranderd",
-                                "en": "Expected sunshine day 5 changed"
+                                "nl": "Verwachte zonkans dag 5 is veranderd",
+                                "en": "Expected chance of sunshine day 5 changed"
+                            }
+                        },
+                        {
+                            "id": "last_refresh_changed",
+                            "title": {
+                                "nl": "Laatste dataverzoek is veranderd",
+                                "en": "Last data request changed"
+                            }
+                        },
+                        {
+                            "id": "expected_today_recap_changed",
+                            "title": {
+                                "nl": "Verwacht weerbeeld vandaag is veranderd",
+                                "en": "Expected weather recap today changed"
+                            }
+                        },
+                        {
+                            "id": "expected_tomorrow_recap_changed",
+                            "title": {
+                                "nl": "Verwacht weerbeeld morgen is veranderd",
+                                "en": "Expected weather recap tomorrow changed"
+                            }
+                        },
+                        {
+                            "id": "warning_count_changed",
+                            "title": {
+                                "nl": "Actieve weerwaarschuwingen is veranderd",
+                                "en": "Active weather warnings changed"
+                            }
+                        },
+                        {
+                            "id": "warning_phenomena_changed",
+                            "title": {
+                                "nl": "Verschijnselen weerwaarschuwing is veranderd",
+                                "en": "Weather warning phenomena changed"
+                            }
+                        },
+                        {
+                            "id": "warning_areas_changed",
+                            "title": {
+                                "nl": "Gebieden weerwaarschuwing is veranderd",
+                                "en": "Weather warning areas changed"
+                            }
+                        },
+                        {
+                            "id": "warning_start_changed",
+                            "title": {
+                                "nl": "Begin weerwaarschuwing is veranderd",
+                                "en": "Weather warning start changed"
+                            }
+                        },
+                        {
+                            "id": "warning_end_changed",
+                            "title": {
+                                "nl": "Einde weerwaarschuwing is veranderd",
+                                "en": "Weather warning end changed"
+                            }
+                        },
+                        {
+                            "id": "warning_local_changed",
+                            "title": {
+                                "nl": "Weeralarm op Homey-locatie is veranderd",
+                                "en": "Weather alert at Homey location changed"
+                            }
+                        },
+                        {
+                            "id": "warning_today_changed",
+                            "title": {
+                                "nl": "Weeralarm vandaag is veranderd",
+                                "en": "Weather alert today changed"
+                            }
+                        },
+                        {
+                            "id": "warning_tomorrow_changed",
+                            "title": {
+                                "nl": "Weeralarm morgen is veranderd",
+                                "en": "Weather alert tomorrow changed"
+                            }
+                        },
+                        {
+                            "id": "warning_day_after_tomorrow_changed",
+                            "title": {
+                                "nl": "Weeralarm overmorgen is veranderd",
+                                "en": "Weather alert day after tomorrow changed"
+                            }
+                        },
+                        {
+                            "id": "warning_issued",
+                            "title": {
+                                "nl": "Er is een nieuwe weerwaarschuwing uitgegeven",
+                                "en": "A new weather warning was issued"
+                            }
+                        },
+                        {
+                            "id": "warning_ended",
+                            "title": {
+                                "nl": "Een weerwaarschuwing is afgelopen",
+                                "en": "A weather warning has ended"
+                            }
+                        },
+                        {
+                            "id": "warning_period_started",
+                            "title": {
+                                "nl": "Er is een nieuw waarschuwingstijdvak begonnen",
+                                "en": "A new weather warning time block has started"
                             }
                         }
                     ],
@@ -5991,14 +6152,14 @@
                         {
                             "id": "con_weather_code",
                             "title": {
-                                "nl": "Er is een weer alarm",
+                                "nl": "Er is een weeralarm",
                                 "en": "There is a weather alert"
                             }
                         },
                         {
                             "id": "con_next_weather_code",
                             "title": {
-                                "nl": "Er is een volgende weer alarm",
+                                "nl": "Er is een volgend weeralarm",
                                 "en": "There is a next weather alert"
                             }
                         },
@@ -6013,7 +6174,7 @@
                             "id": "con_feel_temp",
                             "title": {
                                 "nl": "De gevoelstemperatuur is",
-                                "en": "The feel temperature is"
+                                "en": "The feels-like temperature is"
                             }
                         },
                         {
@@ -6026,8 +6187,22 @@
                         {
                             "id": "con_slightly_cloudy_or_clear",
                             "title": {
-                                "nl": "Het !{{is|is niet}} licht of on-bewolkt ...",
-                                "en": "It !{{is|isn't}} slightly cloudy or clear ..."
+                                "nl": "Het is licht bewolkt of onbewolkt",
+                                "en": "It is slightly cloudy or clear"
+                            }
+                        },
+                        {
+                            "id": "con_warning_phenomenon",
+                            "title": {
+                                "nl": "Er is een waarschuwing voor een verschijnsel",
+                                "en": "There is a warning for a phenomenon"
+                            }
+                        },
+                        {
+                            "id": "con_warning_level",
+                            "title": {
+                                "nl": "Een weeralarmniveau is van kracht",
+                                "en": "A weather alert level is in effect"
                             }
                         }
                     ],
@@ -6045,13 +6220,12 @@
                     "local",
                     "cloud"
                 ],
-                "compatibility": ">=5.0.0",
+                "compatibility": ">=12.3.0",
                 "color": "#0055ef",
                 "homepage": "https://lrvdlinden.app/",
                 "support": "https://community.homey.app/t/app-pro-kmi-belgium/97198",
                 "category": "internet",
-                "live": "2.2.1",
-                "test": "3.0.2"
+                "live": "3.0.2"
             },
             "nlOnly": true,
             "added": "2026-10-24"
@@ -8714,6 +8888,54 @@
             },
             "history": [
                 {
+                    "version": "0.4.8",
+                    "date": "2026-12-21",
+                    "notes": {
+                        "nl": "Een Insights-export naar een locatie wordt nu in delen van ongeveer 4 MB geschreven (één CSV per deel), zodat een grote export BackupTools niet meer over de geheugengrens van Homey duwt. Bij het vergelijken van twee back-ups wordt een onderdeel dat de oudere back-up niet heeft niet meer helemaal als toegevoegd getoond. Minder waarschuwingen in het app-log.",
+                        "en": "An Insights export to a location is now written in parts of about 4 MB (one CSV per part), so a big export no longer pushes BackupTools over Homey's memory limit. Comparing two backups no longer lists a whole part as added when the older backup does not have it. Fewer warnings in the app log."
+                    },
+                    "_src": {
+                        "nl": "Een Insights-export naar een locatie wordt nu in delen van ongeveer 4 MB geschreven (één CSV per deel), zodat een grote export BackupTools niet meer over de geheugengrens van Homey duwt. Bij het vergelijken van twee back-ups wordt een onderdeel dat de oudere back-up niet heeft niet meer helemaal als toegevoegd getoond. Minder waarschuwingen in het app-log.",
+                        "en": "An Insights export to a location is now written in parts of about 4 MB (one CSV per part), so a big export no longer pushes BackupTools over Homey's memory limit. Comparing two backups no longer lists a whole part as added when the older backup does not have it. Fewer warnings in the app log."
+                    }
+                },
+                {
+                    "version": "0.4.7",
+                    "date": "2026-12-21",
+                    "notes": {
+                        "nl": "Mappen overslaan geldt nu ook voor kapotte Logica-variabelen, BLL-variabelen, ontbrekende apps of kaarten en app-tags op het tabblad Herstellen.",
+                        "en": "Folders to skip now also apply to broken Logic variables, BLL variables, missing apps or cards and app tags in the Repair tab."
+                    },
+                    "_src": {
+                        "nl": "Mappen overslaan geldt nu ook voor kapotte Logica-variabelen, BLL-variabelen, ontbrekende apps of kaarten en app-tags op het tabblad Herstellen.",
+                        "en": "Folders to skip now also apply to broken Logic variables, BLL variables, missing apps or cards and app tags in the Repair tab."
+                    }
+                },
+                {
+                    "version": "0.4.6",
+                    "date": "2026-12-21",
+                    "notes": {
+                        "nl": "Mappen overslaan (Flows → Onderhoud) geldt nu ook voor kapotte Flows: Flows in die mappen staan niet meer onder Herstellen en tellen niet meer mee in het aantal kapotte Flows, de gezondheidsscore, de widgets, de meldingen en de kaart \"Een Flow is kapot gegaan\".",
+                        "en": "Folders to skip (Flows → Maintenance) now also count for broken Flows: Flows in those folders no longer appear under Repair and no longer count in the number of broken Flows, the health score, the widgets, the notifications or the card \"A Flow became broken\"."
+                    },
+                    "_src": {
+                        "nl": "Mappen overslaan (Flows → Onderhoud) geldt nu ook voor kapotte Flows: Flows in die mappen staan niet meer onder Herstellen en tellen niet meer mee in het aantal kapotte Flows, de gezondheidsscore, de widgets, de meldingen en de kaart \"Een Flow is kapot gegaan\".",
+                        "en": "Folders to skip (Flows → Maintenance) now also count for broken Flows: Flows in those folders no longer appear under Repair and no longer count in the number of broken Flows, the health score, the widgets, the notifications or the card \"A Flow became broken\"."
+                    }
+                },
+                {
+                    "version": "0.4.5",
+                    "date": "2026-12-21",
+                    "notes": {
+                        "nl": "Nieuwe instelling onder Instellingen → Bewaken: hoe vaak de automatische controle draait (apparaatgezondheid, kapotte Flows en Flow-geschiedenis): elke 15 of 30 minuten, elk uur of elke 2 uur. Standaard is nu elke 30 minuten in plaats van 15, wat geheugen en CPU spaart.",
+                        "en": "New setting under Settings → Watch: how often the automatic check runs (device health, broken Flows and Flow history): every 15 or 30 minutes, every hour or every 2 hours. The default is now every 30 minutes instead of 15, which saves memory and CPU."
+                    },
+                    "_src": {
+                        "nl": "Nieuwe instelling onder Instellingen → Bewaken: hoe vaak de automatische controle draait (apparaatgezondheid, kapotte Flows en Flow-geschiedenis): elke 15 of 30 minuten, elk uur of elke 2 uur. Standaard is nu elke 30 minuten in plaats van 15, wat geheugen en CPU spaart.",
+                        "en": "New setting under Settings → Watch: how often the automatic check runs (device health, broken Flows and Flow history): every 15 or 30 minutes, every hour or every 2 hours. The default is now every 30 minutes instead of 15, which saves memory and CPU."
+                    }
+                },
+                {
                     "version": "0.4.4",
                     "date": "2026-12-20",
                     "notes": {
@@ -8784,54 +9006,6 @@
                         "nl": "Betere bewaking: een back-up zodra een Homey-update klaarstaat, nieuwe triggers voor een herstart, updates en gemiste heartbeats, een onderhoudspauze voor apparaten en zones, één melding voor meerdere stille apparaten, meldingen via de kaart van een andere app, en vooraf zien welke rechten je API-sleutel heeft. Duidelijkere Flow-kaarten met hints, een duurkiezer en een optioneel zonefilter, meer widgetinstellingen, en snapshots terugzetten met opties. Door een nieuwe permissie voor Better Logic werk je deze versie één keer zelf bij.",
                         "en": "Better monitoring: a backup is made as soon as a Homey update is ready, new triggers for Homey restarts, updates and missed heartbeats, a maintenance pause for devices and zones, one notice for several quiet devices, notifications through another app's card, and your API key's permissions shown up front. Clearer Flow cards with hints, a duration picker and an optional zone filter, more widget settings, and snapshots you can restore with options. Because of a new permission for Better Logic, update this version once by hand."
                     }
-                },
-                {
-                    "version": "0.3.10",
-                    "date": "2026-12-20",
-                    "notes": {
-                        "nl": "Back-ups zijn vollediger: geïnstalleerde apps, HomeyScript- en Python-scripts, Better Logic-variabelen, tokens en timers van Custom Logic, wekkers, gebruikers, apparaatgroepen, widgetgegevens, Homey-instellingen en Tijdlijn-/pushinstellingen worden nu bewaard en kunnen terug. Kapotte Flows laten nu zien waarom ze kapot zijn (app ontbreekt of staat uit, kaart of tag weg), met meer reparatiemogelijkheden en een betere Waar gebruikt. Back-uplocaties tonen echte afbeeldingen van je Homey en van elke dienst.",
-                        "en": "Backups are more complete: installed apps, HomeyScript and Python scripts, Better Logic variables, Custom Logic tokens and timers, alarms, users, device groups, widget data, Homey settings and Timeline/push settings are now saved and can be restored. Broken Flows now show why they are broken (app missing or off, card or tag gone), with more repair options and a better Where used. Backup locations show real pictures of your Homey and of each service."
-                    },
-                    "_src": {
-                        "nl": "Back-ups zijn vollediger: geïnstalleerde apps, HomeyScript- en Python-scripts, Better Logic-variabelen, tokens en timers van Custom Logic, wekkers, gebruikers, apparaatgroepen, widgetgegevens, Homey-instellingen en Tijdlijn-/pushinstellingen worden nu bewaard en kunnen terug. Kapotte Flows laten nu zien waarom ze kapot zijn (app ontbreekt of staat uit, kaart of tag weg), met meer reparatiemogelijkheden en een betere Waar gebruikt. Back-uplocaties tonen echte afbeeldingen van je Homey en van elke dienst.",
-                        "en": "Backups are more complete: installed apps, HomeyScript and Python scripts, Better Logic variables, Custom Logic tokens and timers, alarms, users, device groups, widget data, Homey settings and Timeline/push settings are now saved and can be restored. Broken Flows now show why they are broken (app missing or off, card or tag gone), with more repair options and a better Where used. Backup locations show real pictures of your Homey and of each service."
-                    }
-                },
-                {
-                    "version": "0.3.9",
-                    "date": "2026-12-19",
-                    "notes": {
-                        "nl": "Beter gebruik van geheugen en CPU: BackupTools pauzeert zijn achtergrondcontroles als Homey weinig geheugen of een hoge belasting meldt, en bewaart zijn eigen bestanden op een nieuwe, robuustere manier. De acties voor back-up, verifiëren, controleren en exporteren werken nu ook in gewone Flows. Na het terugzetten van instellingen van andere apps worden die apps herstart, zodat ze de teruggezette instellingen gebruiken. Bij het terugzetten van apparaatinstellingen worden instellingen van Homey zelf overgeslagen.",
-                        "en": "Better memory and CPU use: BackupTools pauses its background checks when Homey reports low memory or a high load, and keeps its own files in a new, more robust way. Backup, verify, check and export actions now also work in standard Flows. After restoring the settings of other apps, those apps are restarted so they use the restored settings. Restoring device settings skips settings that belong to Homey itself."
-                    },
-                    "_src": {
-                        "nl": "Beter gebruik van geheugen en CPU: BackupTools pauzeert zijn achtergrondcontroles als Homey weinig geheugen of een hoge belasting meldt, en bewaart zijn eigen bestanden op een nieuwe, robuustere manier. De acties voor back-up, verifiëren, controleren en exporteren werken nu ook in gewone Flows. Na het terugzetten van instellingen van andere apps worden die apps herstart, zodat ze de teruggezette instellingen gebruiken. Bij het terugzetten van apparaatinstellingen worden instellingen van Homey zelf overgeslagen.",
-                        "en": "Better memory and CPU use: BackupTools pauses its background checks when Homey reports low memory or a high load, and keeps its own files in a new, more robust way. Backup, verify, check and export actions now also work in standard Flows. After restoring the settings of other apps, those apps are restarted so they use the restored settings. Restoring device settings skips settings that belong to Homey itself."
-                    }
-                },
-                {
-                    "version": "0.3.8",
-                    "date": "2026-12-19",
-                    "notes": {
-                        "nl": "HomeyScript-scripts worden nu volledig gelezen, zodat variabelen die alleen in een script staan als gebruikt tellen en bij Waar gebruikt verschijnen. FTP-back-ups tonen hun echte datum in plaats van 1-1-1970. Kapotte Flows worden overal hetzelfde geteld, ook bij ontbrekende Logic- en Better Logic-variabelen; uitgeschakelde kapotte Flows verlagen de gezondheidsscore niet meer. Widgets breken lange namen af over twee regels.",
-                        "en": "HomeyScript scripts are now read in full, so variables used only in a script count as used and show up under Where used. FTP backups show their real date instead of 1-1-1970. Broken Flows are counted the same everywhere and include missing Logic and Better Logic variables; disabled broken Flows no longer lower the health score. Widgets wrap long names instead of cutting them off."
-                    },
-                    "_src": {
-                        "nl": "HomeyScript-scripts worden nu volledig gelezen, zodat variabelen die alleen in een script staan als gebruikt tellen en bij Waar gebruikt verschijnen. FTP-back-ups tonen hun echte datum in plaats van 1-1-1970. Kapotte Flows worden overal hetzelfde geteld, ook bij ontbrekende Logic- en Better Logic-variabelen; uitgeschakelde kapotte Flows verlagen de gezondheidsscore niet meer. Widgets breken lange namen af over twee regels.",
-                        "en": "HomeyScript scripts are now read in full, so variables used only in a script count as used and show up under Where used. FTP backups show their real date instead of 1-1-1970. Broken Flows are counted the same everywhere and include missing Logic and Better Logic variables; disabled broken Flows no longer lower the health score. Widgets wrap long names instead of cutting them off."
-                    }
-                },
-                {
-                    "version": "0.3.7",
-                    "date": "2026-12-19",
-                    "notes": {
-                        "nl": "Nieuw uiterlijk voor alle Gezondheid-pagina's, met tegels bovenaan. Apps toont elke app met zijn echte icoon en kleur, filters, zoeken en een detailpaneel met de apparaten en Flows; met een API-sleutel kun je een gecrashte app herstarten of een uitgeschakelde app inschakelen. Insights toont hoeveel logs Homey per bron bijhoudt, wie het meeste bijhoudt en welke eenheden het meest worden gemeten, en je haalt logs zonder eigenaar per groep weg. Gezondheid, Batterijen, Instabiel en Systeem tonen het icoon van de app achter elk apparaat. CPU per app werkt nu ook als Homey geen CPU-geschiedenis bewaart: BackupTools toont dan het huidige gebruik.",
-                        "en": "New look for all Health pages, with tiles at the top. Apps shows every app with its real icon and colour, filters, search and a detail panel listing its devices and Flows; with an API key you can restart a crashed app or switch on a disabled one. Insights shows how many logs Homey keeps per source, who keeps the most and which units are measured most, and lets you remove logs without owner per group. Health, Batteries, Unstable and System show the icon of the app behind each device. CPU per app now also works when Homey keeps no CPU history: BackupTools then shows the current use."
-                    },
-                    "_src": {
-                        "nl": "Nieuw uiterlijk voor alle Gezondheid-pagina's, met tegels bovenaan. Apps toont elke app met zijn echte icoon en kleur, filters, zoeken en een detailpaneel met de apparaten en Flows; met een API-sleutel kun je een gecrashte app herstarten of een uitgeschakelde app inschakelen. Insights toont hoeveel logs Homey per bron bijhoudt, wie het meeste bijhoudt en welke eenheden het meest worden gemeten, en je haalt logs zonder eigenaar per groep weg. Gezondheid, Batterijen, Instabiel en Systeem tonen het icoon van de app achter elk apparaat. CPU per app werkt nu ook als Homey geen CPU-geschiedenis bewaart: BackupTools toont dan het huidige gebruik.",
-                        "en": "New look for all Health pages, with tiles at the top. Apps shows every app with its real icon and colour, filters, search and a detail panel listing its devices and Flows; with an API key you can restart a crashed app or switch on a disabled one. Insights shows how many logs Homey keeps per source, who keeps the most and which units are measured most, and lets you remove logs without owner per group. Health, Batteries, Unstable and System show the icon of the app behind each device. CPU per app now also works when Homey keeps no CPU history: BackupTools then shows the current use."
-                    }
                 }
             ],
             "added": "2026-12-18",
@@ -8845,8 +9019,8 @@
                             "en": "Backup location"
                         },
                         "class": "other",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/drivers/location/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/drivers/location/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/drivers/location/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/drivers/location/assets/icon.svg"
                     },
                     {
                         "id": "status",
@@ -8855,8 +9029,8 @@
                             "en": "BackupTools status"
                         },
                         "class": "sensor",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/drivers/status/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/drivers/status/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/drivers/status/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/drivers/status/assets/icon.svg"
                     }
                 ],
                 "widgets": [
@@ -8866,8 +9040,8 @@
                             "nl": "Back-upstatus",
                             "en": "Backup status"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/backup_status/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/backup_status/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/backup_status/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/backup_status/preview-dark.png"
                     },
                     {
                         "id": "batteries",
@@ -8875,8 +9049,8 @@
                             "nl": "Batterijen",
                             "en": "Batteries"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/batteries/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/batteries/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/batteries/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/batteries/preview-dark.png"
                     },
                     {
                         "id": "broken_flows",
@@ -8884,8 +9058,8 @@
                             "nl": "Kapotte Flows",
                             "en": "Broken Flows"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/broken_flows/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/broken_flows/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/broken_flows/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/broken_flows/preview-dark.png"
                     },
                     {
                         "id": "changes_today",
@@ -8893,8 +9067,8 @@
                             "nl": "Wijzigingen vandaag",
                             "en": "Changes today"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/changes_today/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/changes_today/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/changes_today/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/changes_today/preview-dark.png"
                     },
                     {
                         "id": "cpu",
@@ -8902,8 +9076,8 @@
                             "nl": "Apps met de meeste CPU",
                             "en": "Apps with the most CPU"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/cpu/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/cpu/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/cpu/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/cpu/preview-dark.png"
                     },
                     {
                         "id": "health_list",
@@ -8911,8 +9085,8 @@
                             "nl": "Stille apparaten & batterijen",
                             "en": "Silent devices & batteries"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/health_list/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/health_list/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/health_list/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/health_list/preview-dark.png"
                     },
                     {
                         "id": "health_score",
@@ -8920,8 +9094,8 @@
                             "nl": "Gezondheidsscore",
                             "en": "Health score"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/health_score/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/health_score/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/health_score/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/health_score/preview-dark.png"
                     },
                     {
                         "id": "house_check",
@@ -8929,8 +9103,8 @@
                             "nl": "Huis-check",
                             "en": "House check"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/house_check/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/house_check/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/house_check/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/house_check/preview-dark.png"
                     },
                     {
                         "id": "locations",
@@ -8938,8 +9112,8 @@
                             "nl": "Back-uplocaties",
                             "en": "Backup locations"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/locations/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/locations/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/locations/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/locations/preview-dark.png"
                     },
                     {
                         "id": "new_devices",
@@ -8947,8 +9121,8 @@
                             "nl": "Nieuwe apparaten",
                             "en": "New devices"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/new_devices/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/new_devices/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/new_devices/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/new_devices/preview-dark.png"
                     },
                     {
                         "id": "next_backup",
@@ -8956,8 +9130,8 @@
                             "nl": "Volgende back-up",
                             "en": "Next backup"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/next_backup/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/next_backup/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/next_backup/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/next_backup/preview-dark.png"
                     },
                     {
                         "id": "snapshot_buttons",
@@ -8965,8 +9139,8 @@
                             "nl": "Snapshot-knoppen",
                             "en": "Snapshot buttons"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/snapshot_buttons/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/snapshot_buttons/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/snapshot_buttons/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/snapshot_buttons/preview-dark.png"
                     },
                     {
                         "id": "system",
@@ -8974,8 +9148,8 @@
                             "nl": "Geheugen en opslag",
                             "en": "Memory and storage"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/system/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/system/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/system/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/system/preview-dark.png"
                     },
                     {
                         "id": "test_mode",
@@ -8983,8 +9157,8 @@
                             "nl": "Testmodus",
                             "en": "Test mode"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/test_mode/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/test_mode/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/test_mode/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/test_mode/preview-dark.png"
                     },
                     {
                         "id": "timeline",
@@ -8992,8 +9166,8 @@
                             "nl": "Tijdlijn",
                             "en": "Timeline"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/timeline/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/timeline/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/timeline/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/timeline/preview-dark.png"
                     },
                     {
                         "id": "undo",
@@ -9001,8 +9175,8 @@
                             "nl": "Ongedaan maken",
                             "en": "Undo"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/undo/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/32/14bbb403-7755-40ed-b8a2-d935c3a5c404/widgets/undo/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/undo/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/undo/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -9581,7 +9755,7 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
-                "test": "0.4.4"
+                "test": "0.4.8"
             }
         }
     ]
