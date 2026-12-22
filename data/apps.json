@@ -1585,8 +1585,7 @@
                 "en": "Your Weekdot calendar in Homey: Flows for your appointments and daily agenda, plus a calendar widget."
             },
             "links": {
-                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.weekdot/",
-                "homeyTest": "https://homey.app/nl-nl/app/nl.lrvdlinden.weekdot/Weekdot/test/"
+                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.weekdot/"
             },
             "promo": {
                 "image": {
@@ -1596,6 +1595,30 @@
                 "show": true
             },
             "history": [
+                {
+                    "version": "1.1.7",
+                    "date": "2026-12-22",
+                    "notes": {
+                        "nl": "Typfout in een Nederlandse melding verbeterd.",
+                        "en": "Fixed a typo in a Dutch message."
+                    },
+                    "_src": {
+                        "nl": "Typfout in een Nederlandse melding verbeterd.",
+                        "en": "Fixed a typo in a Dutch message."
+                    }
+                },
+                {
+                    "version": "1.1.6",
+                    "date": "2026-12-14",
+                    "notes": {
+                        "nl": "Voorbije afspraken blijven op het dashboard: met Geschiedenis op Homey in Weekdot (7, 14 of 30 dagen) worden ze grijs in plaats van te verdwijnen. Week- en maandoverzicht kunnen voorbije dagen tonen en de aftelwidget kan de laatste keer laten zien (“3 dagen geleden”). Oudere geschiedenis verdwijnt vanzelf.",
+                        "en": "Past events stay on the dashboard: with History on Homey in Weekdot (7, 14 or 30 days) they show grey instead of disappearing. Week and month overviews can show past days, and the countdown widget can show the last time (“3 days ago”). Older history is removed automatically."
+                    },
+                    "_src": {
+                        "nl": "Voorbije afspraken blijven op het dashboard: met Geschiedenis op Homey in Weekdot (7, 14 of 30 dagen) worden ze grijs in plaats van te verdwijnen. Week- en maandoverzicht kunnen voorbije dagen tonen en de aftelwidget kan de laatste keer laten zien (“3 dagen geleden”). Oudere geschiedenis verdwijnt vanzelf.",
+                        "en": "Past events stay on the dashboard: with History on Homey in Weekdot (7, 14 or 30 days) they show grey instead of disappearing. Week and month overviews can show past days, and the countdown widget can show the last time (“3 days ago”). Older history is removed automatically."
+                    }
+                },
                 {
                     "version": "1.1.5",
                     "date": "2026-12-14",
@@ -1691,33 +1714,21 @@
                         "nl": "Nieuwe actiekaart: zet vanuit een Flow of Advanced Flow een afspraak in een van je agenda's (titel, datum, tijd, duur of hele dag, locatie, notitie; tags werken in elk veld). Weekdot 1.0.7 of nieuwer op je iPhone, iPad of Mac zet hem erin bij de volgende synchronisatie. Nieuwe triggers melden wanneer hij is toegevoegd of waarom dat niet lukte.",
                         "en": "New action card: add an event to one of your calendars from a Flow or Advanced Flow (title, date, time, duration or all day, location, notes; tags work in every field). Weekdot 1.0.7 or later on your iPhone, iPad or Mac adds it at its next sync. New triggers tell you when it was added or why it could not be."
                     }
-                },
-                {
-                    "version": "1.0.7",
-                    "date": "2026-11-20",
-                    "notes": {
-                        "nl": "Nieuwe widgets Weekoverzicht en Maandoverzicht: een lijst van je afspraken voor de rest van deze week of maand, zoals de Agenda-widget. De widgets Deze week en Minimaand zijn nu aantikbaar: tik op een dag voor de afspraken van die dag, en tik op een afspraak voor tijd, plaats en agenda.",
-                        "en": "New Week overview and Month overview widgets: a list of your events for the rest of this week or month, like the Agenda widget. The This week and Mini month widgets are now tappable: tap a day to see its events, and tap an event for its time, place and calendar."
-                    },
-                    "_src": {
-                        "nl": "Nieuwe widgets Weekoverzicht en Maandoverzicht: een lijst van je afspraken voor de rest van deze week of maand, zoals de Agenda-widget. De widgets Deze week en Minimaand zijn nu aantikbaar: tik op een dag voor de afspraken van die dag, en tik op een afspraak voor tijd, plaats en agenda.",
-                        "en": "New Week overview and Month overview widgets: a list of your events for the rest of this week or month, like the Agenda widget. The This week and Mini month widgets are now tappable: tap a day to see its events, and tap an event for its time, place and calendar."
-                    }
-                },
-                {
-                    "version": "1.0.6",
-                    "date": "2026-11-11",
-                    "notes": {
-                        "nl": "Widget Volgend videogesprek: in de kleur van de dienst (Teams paars, Meet groen, Zoom blauw…), helemaal ingekleurd vanaf 10 minuten voor de start, net als de knoppen Deelnemen in Weekdot.",
-                        "en": "Next video call widget: the service's own colour (Teams purple, Meet green, Zoom blue…), filled in from 10 minutes before the start, just like the Join buttons in Weekdot."
-                    },
-                    "_src": {
-                        "nl": "Widget Volgend videogesprek: in de kleur van de dienst (Teams paars, Meet groen, Zoom blauw…), helemaal ingekleurd vanaf 10 minuten voor de start, net als de knoppen Deelnemen in Weekdot.",
-                        "en": "Next video call widget: the service's own colour (Teams purple, Meet green, Zoom blue…), filled in from 10 minutes before the start, just like the Join buttons in Weekdot."
-                    }
                 }
             ],
             "homey": {
+                "drivers": [
+                    {
+                        "id": "status",
+                        "name": {
+                            "nl": "Weekdot-status",
+                            "en": "Weekdot status"
+                        },
+                        "class": "other",
+                        "image": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/drivers/status/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/drivers/status/assets/icon.svg"
+                    }
+                ],
                 "widgets": [
                     {
                         "id": "agenda",
@@ -1725,8 +1736,8 @@
                             "nl": "Agenda",
                             "en": "Agenda"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/agenda/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/agenda/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/agenda/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/agenda/preview-dark.png"
                     },
                     {
                         "id": "countdown",
@@ -1734,8 +1745,8 @@
                             "nl": "Aftellen",
                             "en": "Countdown"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/countdown/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/countdown/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/countdown/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/countdown/preview-dark.png"
                     },
                     {
                         "id": "free_busy",
@@ -1743,8 +1754,8 @@
                             "nl": "Vrij of bezet",
                             "en": "Free or busy"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/free_busy/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/free_busy/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/free_busy/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/free_busy/preview-dark.png"
                     },
                     {
                         "id": "month",
@@ -1752,8 +1763,8 @@
                             "nl": "Minimaand",
                             "en": "Mini month"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/month/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/month/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/month/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/month/preview-dark.png"
                     },
                     {
                         "id": "month_list",
@@ -1761,8 +1772,8 @@
                             "nl": "Maandoverzicht",
                             "en": "Month overview"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/month_list/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/month_list/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/month_list/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/month_list/preview-dark.png"
                     },
                     {
                         "id": "next_call",
@@ -1770,8 +1781,8 @@
                             "nl": "Volgend videogesprek",
                             "en": "Next video call"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/next_call/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/next_call/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/next_call/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/next_call/preview-dark.png"
                     },
                     {
                         "id": "next_event",
@@ -1779,8 +1790,8 @@
                             "nl": "Volgende afspraak",
                             "en": "Next event"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/next_event/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/next_event/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/next_event/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/next_event/preview-dark.png"
                     },
                     {
                         "id": "timeline",
@@ -1788,8 +1799,8 @@
                             "nl": "Tijdlijn van vandaag",
                             "en": "Today's timeline"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/timeline/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/timeline/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/timeline/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/timeline/preview-dark.png"
                     },
                     {
                         "id": "week",
@@ -1797,8 +1808,8 @@
                             "nl": "Deze week",
                             "en": "This week"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/week/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/week/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/week/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/week/preview-dark.png"
                     },
                     {
                         "id": "week_list",
@@ -1806,8 +1817,8 @@
                             "nl": "Weekoverzicht",
                             "en": "Week overview"
                         },
-                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/week_list/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/17/ac569004-77fa-490b-a577-4671f14c1705/widgets/week_list/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/week_list/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/24/65a922b3-995d-4004-a722-a918f7bde8a3/widgets/week_list/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -1841,6 +1852,20 @@
                             }
                         },
                         {
+                            "id": "event_added",
+                            "title": {
+                                "nl": "Er is een afspraak toegevoegd",
+                                "en": "An event was added"
+                            }
+                        },
+                        {
+                            "id": "event_changed",
+                            "title": {
+                                "nl": "Er is een afspraak gewijzigd",
+                                "en": "An event was changed"
+                            }
+                        },
+                        {
                             "id": "event_create_failed",
                             "title": {
                                 "nl": "Een afspraak uit een Flow kon niet worden toegevoegd",
@@ -1862,10 +1887,38 @@
                             }
                         },
                         {
+                            "id": "event_delete_failed",
+                            "title": {
+                                "nl": "Afspraken uit een Flow konden niet worden verwijderd",
+                                "en": "Events from a Flow could not be deleted"
+                            }
+                        },
+                        {
+                            "id": "event_deleted",
+                            "title": {
+                                "nl": "Er is een afspraak verwijderd",
+                                "en": "An event was deleted"
+                            }
+                        },
+                        {
+                            "id": "event_deleted_by_flow",
+                            "title": {
+                                "nl": "Afspraken uit een Flow zijn verwijderd",
+                                "en": "Events from a Flow were deleted"
+                            }
+                        },
+                        {
                             "id": "event_ended",
                             "title": {
                                 "nl": "Een afspraak eindigt",
                                 "en": "An event ends"
+                            }
+                        },
+                        {
+                            "id": "event_ends_in",
+                            "title": {
+                                "nl": "Een afspraak eindigt over … minuten",
+                                "en": "An event ends in … minutes"
                             }
                         },
                         {
@@ -1897,6 +1950,13 @@
                             }
                         },
                         {
+                            "id": "sync_overdue",
+                            "title": {
+                                "nl": "Weekdot heeft al … uur geen afspraken gestuurd",
+                                "en": "Weekdot has not sent events for … hours"
+                            }
+                        },
+                        {
                             "id": "time_to_leave",
                             "title": {
                                 "nl": "Het is tijd om te vertrekken naar een afspraak",
@@ -1913,6 +1973,13 @@
                             }
                         },
                         {
+                            "id": "event_ends_within",
+                            "title": {
+                                "nl": "Een afspraak eindigt binnen … minuten",
+                                "en": "An event ends within … minutes"
+                            }
+                        },
+                        {
                             "id": "event_in_days",
                             "title": {
                                 "nl": "Er is over … dagen een afspraak",
@@ -1924,6 +1991,20 @@
                             "title": {
                                 "nl": "Er is nu een afspraak",
                                 "en": "There is an event right now"
+                            }
+                        },
+                        {
+                            "id": "event_property",
+                            "title": {
+                                "nl": "Er is een afspraak waarvan de titel, locatie of agenda … bevat",
+                                "en": "There is an event whose title, location or calendar contains …"
+                            }
+                        },
+                        {
+                            "id": "event_starts_within",
+                            "title": {
+                                "nl": "Een afspraak begint binnen … minuten",
+                                "en": "An event starts within … minutes"
                             }
                         },
                         {
@@ -1957,6 +2038,13 @@
                             }
                         },
                         {
+                            "id": "delete_event",
+                            "title": {
+                                "nl": "Afspraken uit een agenda verwijderen",
+                                "en": "Delete events from a calendar"
+                            }
+                        },
+                        {
                             "id": "get_agenda",
                             "title": {
                                 "nl": "Haal de agenda op",
@@ -1969,6 +2057,13 @@
                                 "nl": "Haal de volgende afspraak op",
                                 "en": "Get the next event"
                             }
+                        },
+                        {
+                            "id": "request_update",
+                            "title": {
+                                "nl": "Vraag Weekdot om bij te werken",
+                                "en": "Ask Weekdot to update"
+                            }
                         }
                     ]
                 },
@@ -1980,8 +2075,7 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-weekdot/161566",
                 "category": "tools",
-                "live": "1.1.0",
-                "test": "1.1.6"
+                "live": "1.1.7"
             },
             "added": "2026-10-30"
         },
@@ -2264,7 +2358,7 @@
             "languages": "NL",
             "chart": {
                 "nl": {
-                    "rank": 79,
+                    "rank": 78,
                     "genre": "Nieuws"
                 }
             },
@@ -6804,10 +6898,21 @@
                 "en": "All-in-one logic app."
             },
             "links": {
-                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.custom-tokens/",
-                "homeyTest": "https://homey.app/nl-nl/app/nl.lrvdlinden.custom-tokens/Custom-Logic/test/"
+                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.custom-tokens/"
             },
             "history": [
+                {
+                    "version": "2.1.2",
+                    "date": "2026-12-15",
+                    "notes": {
+                        "nl": "Grote update met 63 nieuwe kaarten: feestdagen voor 200+ landen, schoolvakanties, werkdagen, brugdagen, seizoenen, zomertijd, weeknummers, eigen datums, een dienstrooster en cron-schema's; timers en stopwatches die een herstart overleven; modi, tellers, één-keer- en maximaal-één-keer-controles; lijsten, statistieken, JSON- en tekstgereedschap; opmaak van datums, duur en getallen; een instellingenpagina en een widget Vandaag.",
+                        "en": "Big update with 63 new cards: public holidays for 200+ countries, school holidays, working days, bridge days, seasons, summer time, week numbers, own dates, a shift roster and cron schedules; timers and stopwatches that survive a restart; modes, counters, once-only and at-most-once checks; lists, value statistics, JSON and text tools; formatting of dates, durations and numbers; a settings page and a Today widget."
+                    },
+                    "_src": {
+                        "nl": "Grote update met 63 nieuwe kaarten: feestdagen voor 200+ landen, schoolvakanties, werkdagen, brugdagen, seizoenen, zomertijd, weeknummers, eigen datums, een dienstrooster en cron-schema's; timers en stopwatches die een herstart overleven; modi, tellers, één-keer- en maximaal-één-keer-controles; lijsten, statistieken, JSON- en tekstgereedschap; opmaak van datums, duur en getallen; een instellingenpagina en een widget Vandaag.",
+                        "en": "Big update with 63 new cards: public holidays for 200+ countries, school holidays, working days, bridge days, seasons, summer time, week numbers, own dates, a shift roster and cron schedules; timers and stopwatches that survive a restart; modes, counters, once-only and at-most-once checks; lists, value statistics, JSON and text tools; formatting of dates, durations and numbers; a settings page and a Today widget."
+                    }
+                },
                 {
                     "version": "2.1.1",
                     "date": "2026-12-15",
@@ -6908,20 +7013,20 @@
                     "_src": {
                         "en": "Updated Readme"
                     }
-                },
-                {
-                    "version": "1.0.0",
-                    "date": "2023-10-22",
-                    "notes": {
-                        "en": "Initial release",
-                        "nl": "Eerste release"
-                    },
-                    "_src": {
-                        "en": "Initial release"
-                    }
                 }
             ],
             "homey": {
+                "widgets": [
+                    {
+                        "id": "today",
+                        "name": {
+                            "nl": "Vandaag",
+                            "en": "Today"
+                        },
+                        "light": "https://apps.homeycdn.net/app/nl.lrvdlinden.custom-tokens/22/ef3751bf-4f64-4cb9-9ae0-d8e22bf29d97/widgets/today/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/nl.lrvdlinden.custom-tokens/22/ef3751bf-4f64-4cb9-9ae0-d8e22bf29d97/widgets/today/preview-dark.png"
+                    }
+                ],
                 "flow": {
                     "triggers": [
                         {
@@ -6929,6 +7034,111 @@
                             "title": {
                                 "nl": "Token gewijzigd",
                                 "en": "Token changed"
+                            }
+                        },
+                        {
+                            "id": "cl-counter-reached",
+                            "title": {
+                                "nl": "Teller bereikt een waarde",
+                                "en": "Counter reaches a value"
+                            }
+                        },
+                        {
+                            "id": "cl-day-at-time",
+                            "title": {
+                                "nl": "Dag op een tijdstip",
+                                "en": "Day at a time"
+                            }
+                        },
+                        {
+                            "id": "cl-dst-change",
+                            "title": {
+                                "nl": "Klok verzetten",
+                                "en": "Clock change"
+                            }
+                        },
+                        {
+                            "id": "cl-holiday-upcoming",
+                            "title": {
+                                "nl": "Feestdag komt eraan",
+                                "en": "Public holiday coming up"
+                            }
+                        },
+                        {
+                            "id": "cl-loop-item",
+                            "title": {
+                                "nl": "Lus-item",
+                                "en": "Loop item"
+                            }
+                        },
+                        {
+                            "id": "cl-mode-changed",
+                            "title": {
+                                "nl": "Modus gewijzigd",
+                                "en": "Mode changed"
+                            }
+                        },
+                        {
+                            "id": "cl-own-date",
+                            "title": {
+                                "nl": "Eigen datum komt eraan",
+                                "en": "Own date coming up"
+                            }
+                        },
+                        {
+                            "id": "cl-school-holiday",
+                            "title": {
+                                "nl": "Schoolvakantie begint of eindigt",
+                                "en": "School holiday starts or ends"
+                            }
+                        },
+                        {
+                            "id": "cl-season-starts",
+                            "title": {
+                                "nl": "Seizoen begint",
+                                "en": "Season starts"
+                            }
+                        },
+                        {
+                            "id": "cl-shift-start",
+                            "title": {
+                                "nl": "Dienst begint",
+                                "en": "Shift starts"
+                            }
+                        },
+                        {
+                            "id": "cl-stopwatch-reached",
+                            "title": {
+                                "nl": "Stopwatch bereikt een duur",
+                                "en": "Stopwatch reaches a duration"
+                            }
+                        },
+                        {
+                            "id": "cl-timer-finished",
+                            "title": {
+                                "nl": "Timer afgelopen",
+                                "en": "Timer finished"
+                            }
+                        },
+                        {
+                            "id": "cl-token-held",
+                            "title": {
+                                "nl": "Token houdt een waarde vast",
+                                "en": "Token keeps a value"
+                            }
+                        },
+                        {
+                            "id": "datetime-before-time",
+                            "title": {
+                                "nl": "Vóór een tijdstip",
+                                "en": "Before a time of day"
+                            }
+                        },
+                        {
+                            "id": "datetime-days-before-date",
+                            "title": {
+                                "nl": "Dagen vóór een datum",
+                                "en": "Days before a date"
                             }
                         },
                         {
@@ -6964,8 +7174,162 @@
                         {
                             "id": "boolean_is_exactly",
                             "title": {
-                                "nl": "Tekst is precies",
+                                "nl": "Ja/nee is precies",
                                 "en": "Boolean is exact"
+                            }
+                        },
+                        {
+                            "id": "cl-between",
+                            "title": {
+                                "nl": "Getal tussen",
+                                "en": "Number between"
+                            }
+                        },
+                        {
+                            "id": "cl-bool-logic",
+                            "title": {
+                                "nl": "Ja/nee combineren",
+                                "en": "Combine yes/no"
+                            }
+                        },
+                        {
+                            "id": "cl-chrono-running",
+                            "title": {
+                                "nl": "Timer of stopwatch loopt",
+                                "en": "Timer or stopwatch running"
+                            }
+                        },
+                        {
+                            "id": "cl-compare",
+                            "title": {
+                                "nl": "Getallen vergelijken",
+                                "en": "Compare numbers"
+                            }
+                        },
+                        {
+                            "id": "cl-counter-is",
+                            "title": {
+                                "nl": "Tellerwaarde",
+                                "en": "Counter value"
+                            }
+                        },
+                        {
+                            "id": "cl-cron",
+                            "title": {
+                                "nl": "Cron-schema",
+                                "en": "Cron schedule"
+                            }
+                        },
+                        {
+                            "id": "cl-day-is",
+                            "title": {
+                                "nl": "Soort dag",
+                                "en": "Type of day"
+                            }
+                        },
+                        {
+                            "id": "cl-dst-is",
+                            "title": {
+                                "nl": "Zomertijd",
+                                "en": "Summer time"
+                            }
+                        },
+                        {
+                            "id": "cl-holiday-is",
+                            "title": {
+                                "nl": "Specifieke feestdag",
+                                "en": "Specific holiday"
+                            }
+                        },
+                        {
+                            "id": "cl-is-empty",
+                            "title": {
+                                "nl": "Waarde is leeg",
+                                "en": "Value is empty"
+                            }
+                        },
+                        {
+                            "id": "cl-latch",
+                            "title": {
+                                "nl": "Eén keer tot vrijgegeven",
+                                "en": "Once until released"
+                            }
+                        },
+                        {
+                            "id": "cl-list-contains",
+                            "title": {
+                                "nl": "Lijst bevat",
+                                "en": "List contains"
+                            }
+                        },
+                        {
+                            "id": "cl-mode-is",
+                            "title": {
+                                "nl": "Modus actief",
+                                "en": "Mode active"
+                            }
+                        },
+                        {
+                            "id": "cl-nth-weekday",
+                            "title": {
+                                "nl": "Weekdag van de maand",
+                                "en": "Weekday of the month"
+                            }
+                        },
+                        {
+                            "id": "cl-own-date-is",
+                            "title": {
+                                "nl": "Eigen datum",
+                                "en": "Own date"
+                            }
+                        },
+                        {
+                            "id": "cl-season-is",
+                            "title": {
+                                "nl": "Seizoen",
+                                "en": "Season"
+                            }
+                        },
+                        {
+                            "id": "cl-shift-is",
+                            "title": {
+                                "nl": "Dienst",
+                                "en": "Shift"
+                            }
+                        },
+                        {
+                            "id": "cl-text-match",
+                            "title": {
+                                "nl": "Tekst controleren",
+                                "en": "Check text"
+                            }
+                        },
+                        {
+                            "id": "cl-throttle",
+                            "title": {
+                                "nl": "Maximaal één keer per periode",
+                                "en": "At most once per period"
+                            }
+                        },
+                        {
+                            "id": "cl-timer-left",
+                            "title": {
+                                "nl": "Resterende tijd van een timer",
+                                "en": "Time left on a timer"
+                            }
+                        },
+                        {
+                            "id": "cl-week-parity",
+                            "title": {
+                                "nl": "Even of oneven week",
+                                "en": "Even or odd week"
+                            }
+                        },
+                        {
+                            "id": "cl-within",
+                            "title": {
+                                "nl": "Binnen dagen",
+                                "en": "Coming up within days"
                             }
                         },
                         {
@@ -6973,6 +7337,27 @@
                             "title": {
                                 "nl": "Nummer is groter dan",
                                 "en": "Number is bigger than"
+                            }
+                        },
+                        {
+                            "id": "datetime-before-time-condition",
+                            "title": {
+                                "nl": "Vóór een tijdstip",
+                                "en": "Before a time of day"
+                            }
+                        },
+                        {
+                            "id": "datetime-compare",
+                            "title": {
+                                "nl": "Datums vergelijken",
+                                "en": "Compare dates"
+                            }
+                        },
+                        {
+                            "id": "datetime-days-before-date-condition",
+                            "title": {
+                                "nl": "Dagen vóór een datum",
+                                "en": "Days before a date"
                             }
                         },
                         {
@@ -7076,6 +7461,216 @@
                             }
                         },
                         {
+                            "id": "cl-calendar-info",
+                            "title": {
+                                "nl": "Kalenderinfo",
+                                "en": "Calendar info"
+                            }
+                        },
+                        {
+                            "id": "cl-chrono-control",
+                            "title": {
+                                "nl": "Pauzeren, hervatten of stoppen",
+                                "en": "Pause, resume or stop"
+                            }
+                        },
+                        {
+                            "id": "cl-chrono-get",
+                            "title": {
+                                "nl": "Timer of stopwatch ophalen",
+                                "en": "Get timer or stopwatch"
+                            }
+                        },
+                        {
+                            "id": "cl-convert",
+                            "title": {
+                                "nl": "Waarde omzetten",
+                                "en": "Convert value"
+                            }
+                        },
+                        {
+                            "id": "cl-counter-change",
+                            "title": {
+                                "nl": "Teller wijzigen",
+                                "en": "Change counter"
+                            }
+                        },
+                        {
+                            "id": "cl-counter-reset-every",
+                            "title": {
+                                "nl": "Teller automatisch resetten",
+                                "en": "Counter auto reset"
+                            }
+                        },
+                        {
+                            "id": "cl-foreach",
+                            "title": {
+                                "nl": "Voor elk item",
+                                "en": "For each item"
+                            }
+                        },
+                        {
+                            "id": "cl-format-date",
+                            "title": {
+                                "nl": "Datum opmaken",
+                                "en": "Format date"
+                            }
+                        },
+                        {
+                            "id": "cl-format-duration",
+                            "title": {
+                                "nl": "Duur opmaken",
+                                "en": "Format duration"
+                            }
+                        },
+                        {
+                            "id": "cl-format-number",
+                            "title": {
+                                "nl": "Getal opmaken",
+                                "en": "Format number"
+                            }
+                        },
+                        {
+                            "id": "cl-json-get",
+                            "title": {
+                                "nl": "JSON lezen",
+                                "en": "Read JSON"
+                            }
+                        },
+                        {
+                            "id": "cl-json-set",
+                            "title": {
+                                "nl": "JSON schrijven",
+                                "en": "Write JSON"
+                            }
+                        },
+                        {
+                            "id": "cl-list-change",
+                            "title": {
+                                "nl": "Lijst wijzigen",
+                                "en": "Change list"
+                            }
+                        },
+                        {
+                            "id": "cl-list-get",
+                            "title": {
+                                "nl": "Lijst ophalen",
+                                "en": "Get list"
+                            }
+                        },
+                        {
+                            "id": "cl-math",
+                            "title": {
+                                "nl": "Rekenfunctie",
+                                "en": "Math function"
+                            }
+                        },
+                        {
+                            "id": "cl-mode-set",
+                            "title": {
+                                "nl": "Modus instellen",
+                                "en": "Set mode"
+                            }
+                        },
+                        {
+                            "id": "cl-own-date-remove",
+                            "title": {
+                                "nl": "Eigen datum verwijderen",
+                                "en": "Remove own date"
+                            }
+                        },
+                        {
+                            "id": "cl-own-date-save",
+                            "title": {
+                                "nl": "Eigen datum opslaan",
+                                "en": "Save own date"
+                            }
+                        },
+                        {
+                            "id": "cl-release",
+                            "title": {
+                                "nl": "Naam vrijgeven",
+                                "en": "Release name"
+                            }
+                        },
+                        {
+                            "id": "cl-series-record",
+                            "title": {
+                                "nl": "Waarde vastleggen",
+                                "en": "Record a value"
+                            }
+                        },
+                        {
+                            "id": "cl-series-stats",
+                            "title": {
+                                "nl": "Statistieken van een reeks",
+                                "en": "Statistics of a series"
+                            }
+                        },
+                        {
+                            "id": "cl-stopwatch-start",
+                            "title": {
+                                "nl": "Stopwatch starten",
+                                "en": "Start stopwatch"
+                            }
+                        },
+                        {
+                            "id": "cl-text-case",
+                            "title": {
+                                "nl": "Tekst wijzigen",
+                                "en": "Change text"
+                            }
+                        },
+                        {
+                            "id": "cl-text-extract",
+                            "title": {
+                                "nl": "Uit tekst halen",
+                                "en": "Extract from text"
+                            }
+                        },
+                        {
+                            "id": "cl-text-replace",
+                            "title": {
+                                "nl": "Tekst vervangen",
+                                "en": "Replace text"
+                            }
+                        },
+                        {
+                            "id": "cl-text-split",
+                            "title": {
+                                "nl": "Tekst splitsen",
+                                "en": "Split text"
+                            }
+                        },
+                        {
+                            "id": "cl-timer-start",
+                            "title": {
+                                "nl": "Timer starten",
+                                "en": "Start timer"
+                            }
+                        },
+                        {
+                            "id": "cl-token-adjust",
+                            "title": {
+                                "nl": "Token aanpassen",
+                                "en": "Adjust token"
+                            }
+                        },
+                        {
+                            "id": "datetime-add",
+                            "title": {
+                                "nl": "Datum berekenen",
+                                "en": "Calculate a date"
+                            }
+                        },
+                        {
+                            "id": "datetime-between",
+                            "title": {
+                                "nl": "Tijd tussen datums berekenen",
+                                "en": "Calculate time between dates"
+                            }
+                        },
+                        {
                             "id": "generate-random-number",
                             "title": {
                                 "nl": "Genereer Willekeurig Getal",
@@ -7122,13 +7717,12 @@
                 "platforms": [
                     "local"
                 ],
-                "compatibility": ">=12.1.0",
+                "compatibility": ">=12.3.0",
                 "color": "#ff0000",
                 "homepage": "https://homey.app/nl-nl/apps/author/5d4da77a2c836a50f6936070/page/0/",
                 "support": "https://community.homey.app/t/app-pro-custom-tokens/92450",
                 "category": "tools",
-                "live": "2.0.3",
-                "test": "2.1.2"
+                "live": "2.1.2"
             },
             "added": "2026-10-24"
         },
@@ -8888,6 +9482,18 @@
             },
             "history": [
                 {
+                    "version": "0.4.9",
+                    "date": "2026-12-22",
+                    "notes": {
+                        "nl": "Bij het vergelijken van twee back-ups worden niet langer alle apps (of een ander onderdeel) als toegevoegd getoond wanneer de oudere back-up is gemaakt met een versie die dat onderdeel nog niet opsloeg. Er staat nu dat dat onderdeel niet is vergeleken.",
+                        "en": "Comparing two backups no longer lists every app (or another part) as added when the older backup was made with a version that did not save that part yet. It now says that part was not compared."
+                    },
+                    "_src": {
+                        "nl": "Bij het vergelijken van twee back-ups worden niet langer alle apps (of een ander onderdeel) als toegevoegd getoond wanneer de oudere back-up is gemaakt met een versie die dat onderdeel nog niet opsloeg. Er staat nu dat dat onderdeel niet is vergeleken.",
+                        "en": "Comparing two backups no longer lists every app (or another part) as added when the older backup was made with a version that did not save that part yet. It now says that part was not compared."
+                    }
+                },
+                {
                     "version": "0.4.8",
                     "date": "2026-12-21",
                     "notes": {
@@ -8994,18 +9600,6 @@
                         "nl": "Klaar voor de BackupTools-app op iPhone, iPad, Mac, Apple Watch en Android: de vaste link heeft nu ook een link voor onderweg en een QR-code die je met de app scant. Back-ups tonen op elke locatie dezelfde tijd: het moment van de back-up, niet de bestandstijd van de server. Back-ups vlak na elkaar overlappen niet meer in de grafiek van 30 dagen, en uitgeschakelde apps staan als zodanig in de CPU-lijst.",
                         "en": "Ready for the BackupTools app on iPhone, iPad, Mac, Apple Watch and Android: the fixed link now also has a link for away from home and a QR code you scan with the app. Backups show the same time on every location: the moment the backup was made, not the file time of the server. Backups close together no longer overlap in the 30-day chart, and switched-off apps are marked as such in the CPU list."
                     }
-                },
-                {
-                    "version": "0.3.11",
-                    "date": "2026-12-20",
-                    "notes": {
-                        "nl": "Betere bewaking: een back-up zodra een Homey-update klaarstaat, nieuwe triggers voor een herstart, updates en gemiste heartbeats, een onderhoudspauze voor apparaten en zones, één melding voor meerdere stille apparaten, meldingen via de kaart van een andere app, en vooraf zien welke rechten je API-sleutel heeft. Duidelijkere Flow-kaarten met hints, een duurkiezer en een optioneel zonefilter, meer widgetinstellingen, en snapshots terugzetten met opties. Door een nieuwe permissie voor Better Logic werk je deze versie één keer zelf bij.",
-                        "en": "Better monitoring: a backup is made as soon as a Homey update is ready, new triggers for Homey restarts, updates and missed heartbeats, a maintenance pause for devices and zones, one notice for several quiet devices, notifications through another app's card, and your API key's permissions shown up front. Clearer Flow cards with hints, a duration picker and an optional zone filter, more widget settings, and snapshots you can restore with options. Because of a new permission for Better Logic, update this version once by hand."
-                    },
-                    "_src": {
-                        "nl": "Betere bewaking: een back-up zodra een Homey-update klaarstaat, nieuwe triggers voor een herstart, updates en gemiste heartbeats, een onderhoudspauze voor apparaten en zones, één melding voor meerdere stille apparaten, meldingen via de kaart van een andere app, en vooraf zien welke rechten je API-sleutel heeft. Duidelijkere Flow-kaarten met hints, een duurkiezer en een optioneel zonefilter, meer widgetinstellingen, en snapshots terugzetten met opties. Door een nieuwe permissie voor Better Logic werk je deze versie één keer zelf bij.",
-                        "en": "Better monitoring: a backup is made as soon as a Homey update is ready, new triggers for Homey restarts, updates and missed heartbeats, a maintenance pause for devices and zones, one notice for several quiet devices, notifications through another app's card, and your API key's permissions shown up front. Clearer Flow cards with hints, a duration picker and an optional zone filter, more widget settings, and snapshots you can restore with options. Because of a new permission for Better Logic, update this version once by hand."
-                    }
                 }
             ],
             "added": "2026-12-18",
@@ -9019,8 +9613,8 @@
                             "en": "Backup location"
                         },
                         "class": "other",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/drivers/location/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/drivers/location/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/drivers/location/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/drivers/location/assets/icon.svg"
                     },
                     {
                         "id": "status",
@@ -9029,8 +9623,8 @@
                             "en": "BackupTools status"
                         },
                         "class": "sensor",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/drivers/status/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/drivers/status/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/drivers/status/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/drivers/status/assets/icon.svg"
                     }
                 ],
                 "widgets": [
@@ -9040,8 +9634,8 @@
                             "nl": "Back-upstatus",
                             "en": "Backup status"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/backup_status/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/backup_status/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/backup_status/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/backup_status/preview-dark.png"
                     },
                     {
                         "id": "batteries",
@@ -9049,8 +9643,8 @@
                             "nl": "Batterijen",
                             "en": "Batteries"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/batteries/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/batteries/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/batteries/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/batteries/preview-dark.png"
                     },
                     {
                         "id": "broken_flows",
@@ -9058,8 +9652,8 @@
                             "nl": "Kapotte Flows",
                             "en": "Broken Flows"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/broken_flows/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/broken_flows/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/broken_flows/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/broken_flows/preview-dark.png"
                     },
                     {
                         "id": "changes_today",
@@ -9067,8 +9661,8 @@
                             "nl": "Wijzigingen vandaag",
                             "en": "Changes today"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/changes_today/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/changes_today/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/changes_today/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/changes_today/preview-dark.png"
                     },
                     {
                         "id": "cpu",
@@ -9076,8 +9670,8 @@
                             "nl": "Apps met de meeste CPU",
                             "en": "Apps with the most CPU"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/cpu/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/cpu/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/cpu/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/cpu/preview-dark.png"
                     },
                     {
                         "id": "health_list",
@@ -9085,8 +9679,8 @@
                             "nl": "Stille apparaten & batterijen",
                             "en": "Silent devices & batteries"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/health_list/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/health_list/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/health_list/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/health_list/preview-dark.png"
                     },
                     {
                         "id": "health_score",
@@ -9094,8 +9688,8 @@
                             "nl": "Gezondheidsscore",
                             "en": "Health score"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/health_score/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/health_score/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/health_score/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/health_score/preview-dark.png"
                     },
                     {
                         "id": "house_check",
@@ -9103,8 +9697,8 @@
                             "nl": "Huis-check",
                             "en": "House check"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/house_check/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/house_check/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/house_check/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/house_check/preview-dark.png"
                     },
                     {
                         "id": "locations",
@@ -9112,8 +9706,8 @@
                             "nl": "Back-uplocaties",
                             "en": "Backup locations"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/locations/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/locations/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/locations/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/locations/preview-dark.png"
                     },
                     {
                         "id": "new_devices",
@@ -9121,8 +9715,8 @@
                             "nl": "Nieuwe apparaten",
                             "en": "New devices"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/new_devices/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/new_devices/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/new_devices/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/new_devices/preview-dark.png"
                     },
                     {
                         "id": "next_backup",
@@ -9130,8 +9724,8 @@
                             "nl": "Volgende back-up",
                             "en": "Next backup"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/next_backup/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/next_backup/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/next_backup/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/next_backup/preview-dark.png"
                     },
                     {
                         "id": "snapshot_buttons",
@@ -9139,8 +9733,8 @@
                             "nl": "Snapshot-knoppen",
                             "en": "Snapshot buttons"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/snapshot_buttons/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/snapshot_buttons/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/snapshot_buttons/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/snapshot_buttons/preview-dark.png"
                     },
                     {
                         "id": "system",
@@ -9148,8 +9742,8 @@
                             "nl": "Geheugen en opslag",
                             "en": "Memory and storage"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/system/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/system/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/system/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/system/preview-dark.png"
                     },
                     {
                         "id": "test_mode",
@@ -9157,8 +9751,8 @@
                             "nl": "Testmodus",
                             "en": "Test mode"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/test_mode/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/test_mode/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/test_mode/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/test_mode/preview-dark.png"
                     },
                     {
                         "id": "timeline",
@@ -9166,8 +9760,8 @@
                             "nl": "Tijdlijn",
                             "en": "Timeline"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/timeline/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/timeline/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/timeline/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/timeline/preview-dark.png"
                     },
                     {
                         "id": "undo",
@@ -9175,8 +9769,8 @@
                             "nl": "Ongedaan maken",
                             "en": "Undo"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/undo/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/36/89fa8f28-d460-4595-b8cf-b4366113862b/widgets/undo/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/undo/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/37/dd823163-532d-4eaa-b668-ae86a63a276f/widgets/undo/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -9755,7 +10349,7 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
-                "test": "0.4.8"
+                "test": "0.4.9"
             }
         }
     ]
