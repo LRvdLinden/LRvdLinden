@@ -574,6 +574,18 @@
             },
             "history": [
                 {
+                    "version": "1.1.3",
+                    "date": "2026-12-23",
+                    "notes": {
+                        "nl": "Nieuw in Weekdot\n\n- Bijlagen bij afspraken: voeg een bestand, een foto of een gescand document toe aan een afspraak, bijvoorbeeld een ticket of een pdf. Kies uit Bestanden of Foto's, maak een foto of scan een document. Tik op een bijlage om hem te openen, te delen of te verwijderen. Bijlagen synchroniseren via iCloud met je andere apparaten en zijn alleen in Weekdot te zien.\n- Bijlagen in Agenda: bij een afspraak uit Apple Agenda opent Weekdot het afspraakscherm van Apple, waar je de bijlagen ziet die Agenda bij die afspraak bewaart en er nieuwe kunt toevoegen.\n- Instellingen › Bijlagen: zie hoeveel bestanden en ruimte je bijlagen gebruiken en ruim bijlagen van verwijderde afspraken op.\n\nWe werken voortdurend aan Weekdot om het beheren van je agenda makkelijker en prettiger te maken.",
+                        "en": "What's new in Weekdot\n\n- Attachments for events: add a file, a photo or a scanned document to an event, such as a ticket or a PDF. Choose from Files or Photos, take a photo or scan a document. Tap an attachment to open, share or delete it. Attachments sync with your other devices through iCloud and are only visible in Weekdot.\n- Attachments in Calendar: for an Apple Calendar event, Weekdot opens Apple's event screen, where you see the attachments Calendar keeps with that event and can add new ones.\n- Settings › Attachments: see how many files and how much space your attachments use, and clean up attachments of deleted events.\n\nWe're constantly working on Weekdot to make managing your calendar easier and more enjoyable."
+                    },
+                    "_src": {
+                        "nl": "Nieuw in Weekdot\n\n- Bijlagen bij afspraken: voeg een bestand, een foto of een gescand document toe aan een afspraak, bijvoorbeeld een ticket of een pdf. Kies uit Bestanden of Foto's, maak een foto of scan een document. Tik op een bijlage om hem te openen, te delen of te verwijderen. Bijlagen synchroniseren via iCloud met je andere apparaten en zijn alleen in Weekdot te zien.\n- Bijlagen in Agenda: bij een afspraak uit Apple Agenda opent Weekdot het afspraakscherm van Apple, waar je de bijlagen ziet die Agenda bij die afspraak bewaart en er nieuwe kunt toevoegen.\n- Instellingen › Bijlagen: zie hoeveel bestanden en ruimte je bijlagen gebruiken en ruim bijlagen van verwijderde afspraken op.\n\nWe werken voortdurend aan Weekdot om het beheren van je agenda makkelijker en prettiger te maken.",
+                        "en": "What's new in Weekdot\n\n- Attachments for events: add a file, a photo or a scanned document to an event, such as a ticket or a PDF. Choose from Files or Photos, take a photo or scan a document. Tap an attachment to open, share or delete it. Attachments sync with your other devices through iCloud and are only visible in Weekdot.\n- Attachments in Calendar: for an Apple Calendar event, Weekdot opens Apple's event screen, where you see the attachments Calendar keeps with that event and can add new ones.\n- Settings › Attachments: see how many files and how much space your attachments use, and clean up attachments of deleted events.\n\nWe're constantly working on Weekdot to make managing your calendar easier and more enjoyable."
+                    }
+                },
+                {
                     "version": "1.1.2",
                     "date": "2026-12-14",
                     "notes": {
@@ -707,7 +719,7 @@
                 "en": "New"
             },
             "languages": "NL + 32",
-            "size": "36,9 MB",
+            "size": "37,4 MB",
             "reviews": 13,
             "rating": 4.8,
             "added": "2026-10-25",
@@ -733,7 +745,7 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/08/5a/3f085a48-85e7-0ebc-bf7e-dd3498635ce6/07-list.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/32/e5/d832e51e-a591-b781-652a-265587248b81/08-week-dark.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-14"
+                "date": "2026-12-23"
             },
             "storeText": {
                 "en": "YOUR WEEK, YOUR WAY\n\n• See seven days at once by default, or choose anywhere from one to seven days.\n• Switch between day, week, month, year and list views.\n• Drag events to another day, resize them and copy them in a tap.\n\nMAKE IT YOURS\n\n• Add your own colours and emoji to events.\n• Automatically apply them with title-based rules.\n• Save templates for events you plan often.\n• Create calendar sets to switch between work, family and more.\n\nALL YOUR CALENDARS TOGETHER\n\nUse the calendars already connected to Apple's Calendar app, including iCloud, Google and Outlook. Or create your own Weekdot calendars, synced through your iCloud. Subscribe to public holidays or any .ics calendar.\n\nON ALL YOUR APPLE DEVICES\n\nKeep track with Today, Up Next and Week widgets. On Apple Watch, see today's events, the week ahead and handy watch-face complications. On your Mac, use keyboard shortcuts to plan faster.\n\nWeekdot also includes recurring events, notifications, places with Apple Maps, optional weather, dark mode and more than 30 languages.\n\nNo Weekdot account, ads or tracking. Your calendar remains yours.",
@@ -9205,17 +9217,28 @@
             "id": "homey-butlr",
             "name": "Butlr",
             "section": "homey",
-            "status": "beta",
+            "status": "live",
             "bundleId": "app.lrvdlinden.butlr",
             "description": {
                 "nl": "Een slimme assistent voor je huis, die werkt met Claude AI van Anthropic.",
                 "en": "A smart assistant for your home that works with Claude AI by Anthropic."
             },
             "links": {
-                "homey": "https://homey.app/nl-nl/app/app.lrvdlinden.butlr/Butlr/test/",
+                "homey": "https://homey.app/nl-nl/app/app.lrvdlinden.butlr/",
                 "homeyTest": "https://homey.app/nl-nl/app/app.lrvdlinden.butlr/Butlr/test/"
             },
             "history": [
+                {
+                    "version": "1.0.1",
+                    "date": "2026-12-15",
+                    "notes": {
+                        "en": "Added Homey Community topic",
+                        "nl": "Homey Community-topic toegevoegd"
+                    },
+                    "_src": {
+                        "en": "Added Homey Community topic"
+                    }
+                },
                 {
                     "version": "1.0.0",
                     "date": "2026-12-15",
@@ -9462,7 +9485,8 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-butlr/163543",
                 "category": "tools",
-                "test": "1.0.1"
+                "live": "1.0.1",
+                "test": "1.0.2"
             }
         },
         {
@@ -9481,6 +9505,30 @@
                 "website": "https://backuptools.lrvdlinden.app"
             },
             "history": [
+                {
+                    "version": "0.4.14",
+                    "date": "2026-12-24",
+                    "notes": {
+                        "nl": "BackupTools kan niet meer worden geïnstalleerd op een Homey of Homey Pro van 2016 tot 2019. Die modellen hebben geen API-sleutels, dus BackupTools kon daar niets terugzetten of repareren. De app draait op Homey Pro (2023 en 2026), Homey Pro mini en Homey Self-Hosted Server.",
+                        "en": "BackupTools can no longer be installed on a Homey or Homey Pro from 2016 to 2019. Those models have no API keys, so BackupTools could not restore or repair anything there. It runs on Homey Pro (2023 and 2026), Homey Pro mini and Homey Self-Hosted Server."
+                    },
+                    "_src": {
+                        "nl": "BackupTools kan niet meer worden geïnstalleerd op een Homey of Homey Pro van 2016 tot 2019. Die modellen hebben geen API-sleutels, dus BackupTools kon daar niets terugzetten of repareren. De app draait op Homey Pro (2023 en 2026), Homey Pro mini en Homey Self-Hosted Server.",
+                        "en": "BackupTools can no longer be installed on a Homey or Homey Pro from 2016 to 2019. Those models have no API keys, so BackupTools could not restore or repair anything there. It runs on Homey Pro (2023 and 2026), Homey Pro mini and Homey Self-Hosted Server."
+                    }
+                },
+                {
+                    "version": "0.4.13",
+                    "date": "2026-12-24",
+                    "notes": {
+                        "nl": "De grafiek Back-ups per dag op het Overzicht zet elke back-up nu op zijn eigen dag. Eerder werd een drukke week over de hele grafiek uitgesmeerd, waardoor 7, 14 en 30 dagen er hetzelfde uitzagen.",
+                        "en": "The Backups per day chart on the Overview now places every backup on its own day. Before, a busy week was spread over the whole chart, so 7, 14 and 30 days looked the same."
+                    },
+                    "_src": {
+                        "nl": "De grafiek Back-ups per dag op het Overzicht zet elke back-up nu op zijn eigen dag. Eerder werd een drukke week over de hele grafiek uitgesmeerd, waardoor 7, 14 en 30 dagen er hetzelfde uitzagen.",
+                        "en": "The Backups per day chart on the Overview now places every backup on its own day. Before, a busy week was spread over the whole chart, so 7, 14 and 30 days looked the same."
+                    }
+                },
                 {
                     "version": "0.4.12",
                     "date": "2026-12-22",
@@ -9576,30 +9624,6 @@
                         "nl": "Nieuwe instelling onder Instellingen → Bewaken: hoe vaak de automatische controle draait (apparaatgezondheid, kapotte Flows en Flow-geschiedenis): elke 15 of 30 minuten, elk uur of elke 2 uur. Standaard is nu elke 30 minuten in plaats van 15, wat geheugen en CPU spaart.",
                         "en": "New setting under Settings → Watch: how often the automatic check runs (device health, broken Flows and Flow history): every 15 or 30 minutes, every hour or every 2 hours. The default is now every 30 minutes instead of 15, which saves memory and CPU."
                     }
-                },
-                {
-                    "version": "0.4.4",
-                    "date": "2026-12-20",
-                    "notes": {
-                        "nl": "Flows die een apparaat van een uitgeschakelde, gestopte of verwijderde app gebruiken (de kaarten of apparaat-tags) worden nu als kapot gevonden. Elke Flow wordt gecontroleerd, ook als Homey hem niet als kapot markeert. Bij weinig geheugen loopt nog een lichte controle. Minder geheugen: de Flows worden één keer per controleronde gelezen in plaats van vijf keer, de lijsten met kaarten en tags worden een uur bewaard, en de Flow-controle draait elke 15 minuten in plaats van elke 5.",
-                        "en": "Flows that use a device of a switched-off, stopped or removed app (its cards or device tags) are now found as broken. Every Flow is checked, also when Homey has not marked it as broken. With low memory a light check still runs. Less memory: the Flows are read once per check round instead of five times, the card and tag lists are kept for an hour, and the Flow check runs every 15 minutes instead of every 5."
-                    },
-                    "_src": {
-                        "nl": "Flows die een apparaat van een uitgeschakelde, gestopte of verwijderde app gebruiken (de kaarten of apparaat-tags) worden nu als kapot gevonden. Elke Flow wordt gecontroleerd, ook als Homey hem niet als kapot markeert. Bij weinig geheugen loopt nog een lichte controle. Minder geheugen: de Flows worden één keer per controleronde gelezen in plaats van vijf keer, de lijsten met kaarten en tags worden een uur bewaard, en de Flow-controle draait elke 15 minuten in plaats van elke 5.",
-                        "en": "Flows that use a device of a switched-off, stopped or removed app (its cards or device tags) are now found as broken. Every Flow is checked, also when Homey has not marked it as broken. With low memory a light check still runs. Less memory: the Flows are read once per check round instead of five times, the card and tag lists are kept for an hour, and the Flow check runs every 15 minutes instead of every 5."
-                    }
-                },
-                {
-                    "version": "0.4.3",
-                    "date": "2026-12-20",
-                    "notes": {
-                        "nl": "Flows die een uitgeschakelde, gestopte of verwijderde app gebruiken worden nu meteen als kapot gevonden, ook op het tabblad Herstellen, en de kaart ‘Een Flow is kapot gegaan’ gaat dan af. In de kaart kies je nu op welke oorzaak hij reageert, of elke oorzaak.",
-                        "en": "Flows that use a switched-off, stopped or removed app are now found as broken right away, also in the Repair tab, and the card “A Flow became broken” fires for them. In the card you can now choose the cause to react to, or any cause."
-                    },
-                    "_src": {
-                        "nl": "Flows die een uitgeschakelde, gestopte of verwijderde app gebruiken worden nu meteen als kapot gevonden, ook op het tabblad Herstellen, en de kaart ‘Een Flow is kapot gegaan’ gaat dan af. In de kaart kies je nu op welke oorzaak hij reageert, of elke oorzaak.",
-                        "en": "Flows that use a switched-off, stopped or removed app are now found as broken right away, also in the Repair tab, and the card “A Flow became broken” fires for them. In the card you can now choose the cause to react to, or any cause."
-                    }
                 }
             ],
             "added": "2026-12-18",
@@ -9613,8 +9637,8 @@
                             "en": "Backup location"
                         },
                         "class": "other",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/drivers/location/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/drivers/location/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/drivers/location/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/drivers/location/assets/icon.svg"
                     },
                     {
                         "id": "status",
@@ -9623,8 +9647,8 @@
                             "en": "BackupTools status"
                         },
                         "class": "sensor",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/drivers/status/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/drivers/status/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/drivers/status/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/drivers/status/assets/icon.svg"
                     }
                 ],
                 "widgets": [
@@ -9634,8 +9658,8 @@
                             "nl": "Back-upstatus",
                             "en": "Backup status"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/backup_status/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/backup_status/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/backup_status/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/backup_status/preview-dark.png"
                     },
                     {
                         "id": "batteries",
@@ -9643,8 +9667,8 @@
                             "nl": "Batterijen",
                             "en": "Batteries"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/batteries/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/batteries/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/batteries/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/batteries/preview-dark.png"
                     },
                     {
                         "id": "broken_flows",
@@ -9652,8 +9676,8 @@
                             "nl": "Kapotte Flows",
                             "en": "Broken Flows"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/broken_flows/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/broken_flows/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/broken_flows/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/broken_flows/preview-dark.png"
                     },
                     {
                         "id": "changes_today",
@@ -9661,8 +9685,8 @@
                             "nl": "Wijzigingen vandaag",
                             "en": "Changes today"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/changes_today/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/changes_today/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/changes_today/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/changes_today/preview-dark.png"
                     },
                     {
                         "id": "cpu",
@@ -9670,8 +9694,8 @@
                             "nl": "Apps met de meeste CPU",
                             "en": "Apps with the most CPU"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/cpu/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/cpu/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/cpu/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/cpu/preview-dark.png"
                     },
                     {
                         "id": "health_list",
@@ -9679,8 +9703,8 @@
                             "nl": "Stille apparaten & batterijen",
                             "en": "Silent devices & batteries"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/health_list/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/health_list/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/health_list/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/health_list/preview-dark.png"
                     },
                     {
                         "id": "health_score",
@@ -9688,8 +9712,8 @@
                             "nl": "Gezondheidsscore",
                             "en": "Health score"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/health_score/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/health_score/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/health_score/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/health_score/preview-dark.png"
                     },
                     {
                         "id": "house_check",
@@ -9697,8 +9721,8 @@
                             "nl": "Huis-check",
                             "en": "House check"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/house_check/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/house_check/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/house_check/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/house_check/preview-dark.png"
                     },
                     {
                         "id": "locations",
@@ -9706,8 +9730,8 @@
                             "nl": "Back-uplocaties",
                             "en": "Backup locations"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/locations/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/locations/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/locations/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/locations/preview-dark.png"
                     },
                     {
                         "id": "new_devices",
@@ -9715,8 +9739,8 @@
                             "nl": "Nieuwe apparaten",
                             "en": "New devices"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/new_devices/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/new_devices/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/new_devices/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/new_devices/preview-dark.png"
                     },
                     {
                         "id": "next_backup",
@@ -9724,8 +9748,8 @@
                             "nl": "Volgende back-up",
                             "en": "Next backup"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/next_backup/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/next_backup/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/next_backup/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/next_backup/preview-dark.png"
                     },
                     {
                         "id": "snapshot_buttons",
@@ -9733,8 +9757,8 @@
                             "nl": "Snapshot-knoppen",
                             "en": "Snapshot buttons"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/snapshot_buttons/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/snapshot_buttons/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/snapshot_buttons/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/snapshot_buttons/preview-dark.png"
                     },
                     {
                         "id": "system",
@@ -9742,8 +9766,8 @@
                             "nl": "Geheugen en opslag",
                             "en": "Memory and storage"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/system/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/system/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/system/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/system/preview-dark.png"
                     },
                     {
                         "id": "test_mode",
@@ -9751,8 +9775,8 @@
                             "nl": "Testmodus",
                             "en": "Test mode"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/test_mode/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/test_mode/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/test_mode/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/test_mode/preview-dark.png"
                     },
                     {
                         "id": "timeline",
@@ -9760,8 +9784,8 @@
                             "nl": "Tijdlijn",
                             "en": "Timeline"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/timeline/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/timeline/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/timeline/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/timeline/preview-dark.png"
                     },
                     {
                         "id": "undo",
@@ -9769,8 +9793,8 @@
                             "nl": "Ongedaan maken",
                             "en": "Undo"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/undo/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/40/44afbf9e-b065-4d85-b088-813ed59327b7/widgets/undo/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/undo/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/42/fe04045c-0007-4529-964e-ca3d27fecf85/widgets/undo/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -10349,7 +10373,7 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
-                "test": "0.4.12"
+                "test": "0.4.14"
             }
         }
     ]
