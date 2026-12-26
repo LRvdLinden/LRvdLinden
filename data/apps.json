@@ -9506,6 +9506,42 @@
             },
             "history": [
                 {
+                    "version": "0.4.21",
+                    "date": "2026-12-26",
+                    "notes": {
+                        "nl": "Geheugen per taak (Gezondheid → Systeem) toont geen 0 MB meer op Homeys waar de app zijn eigen geheugen niet kan meten: dan wordt het geheugen gebruikt dat Homey voor BackupTools doorgeeft, of staat er dat het niet gemeten kon worden.",
+                        "en": "Memory per task (Health → System) no longer shows 0 MB on Homeys where the app cannot measure its own memory: it then uses the memory Homey reports for BackupTools, or says it could not be measured."
+                    },
+                    "_src": {
+                        "nl": "Geheugen per taak (Gezondheid → Systeem) toont geen 0 MB meer op Homeys waar de app zijn eigen geheugen niet kan meten: dan wordt het geheugen gebruikt dat Homey voor BackupTools doorgeeft, of staat er dat het niet gemeten kon worden.",
+                        "en": "Memory per task (Health → System) no longer shows 0 MB on Homeys where the app cannot measure its own memory: it then uses the memory Homey reports for BackupTools, or says it could not be measured."
+                    }
+                },
+                {
+                    "version": "0.4.20",
+                    "date": "2026-12-26",
+                    "notes": {
+                        "nl": "Minder geheugen na een back-up: de kopie van alle Flows wordt alleen bewaard als na de back-up de ZIP met Flow-bestanden wordt gemaakt, en direct daarna losgelaten.",
+                        "en": "Less memory after a backup: the copy of all Flows is only kept when the Flow files ZIP is made after the backup, and is let go right after it."
+                    },
+                    "_src": {
+                        "nl": "Minder geheugen na een back-up: de kopie van alle Flows wordt alleen bewaard als na de back-up de ZIP met Flow-bestanden wordt gemaakt, en direct daarna losgelaten.",
+                        "en": "Less memory after a backup: the copy of all Flows is only kept when the Flow files ZIP is made after the backup, and is let go right after it."
+                    }
+                },
+                {
+                    "version": "0.4.19",
+                    "date": "2026-12-26",
+                    "notes": {
+                        "nl": "Het kopiëren van de link naar de webinterface werkt op iPad: de link wordt nu echt geselecteerd als je op de knop of het veld tikt.",
+                        "en": "Copying the link to the web interface works on iPad: the link is now really selected when you tap the button or the field."
+                    },
+                    "_src": {
+                        "nl": "Het kopiëren van de link naar de webinterface werkt op iPad: de link wordt nu echt geselecteerd als je op de knop of het veld tikt.",
+                        "en": "Copying the link to the web interface works on iPad: the link is now really selected when you tap the button or the field."
+                    }
+                },
+                {
                     "version": "0.4.18",
                     "date": "2026-12-25",
                     "notes": {
@@ -9588,42 +9624,6 @@
                         "nl": "In het app-overzicht telt een uitgeschakelde app nu alleen als probleem zolang een apparaat, Flow of widget hem nog gebruikt. Uit en nergens gebruikt telt als ongebruikt, en het filter Ongebruikt toont nu elke app die het telt.",
                         "en": "In the app overview, a switched-off app now only counts as a problem while a device, Flow or widget still uses it. Switched off and used nowhere counts as unused, and the Unused filter now shows every app it counts."
                     }
-                },
-                {
-                    "version": "0.4.11",
-                    "date": "2026-12-22",
-                    "notes": {
-                        "nl": "Verwijderde apparaten verdwijnen nu uit het batterijlogboek. Bij Rechten wordt de app zelf alleen op lezen gecontroleerd, omdat terugzetten en herstellen via de API-sleutel gaan; een leesrecht staat er nu als “Lezen” in plaats van “Ontbreekt”.",
-                        "en": "Removed devices now leave the battery log. Under Rights, the app itself is checked for reading only, because restoring and repairing go through the API key; a read-only right shows as “Read” instead of “Missing”."
-                    },
-                    "_src": {
-                        "nl": "Verwijderde apparaten verdwijnen nu uit het batterijlogboek. Bij Rechten wordt de app zelf alleen op lezen gecontroleerd, omdat terugzetten en herstellen via de API-sleutel gaan; een leesrecht staat er nu als “Lezen” in plaats van “Ontbreekt”.",
-                        "en": "Removed devices now leave the battery log. Under Rights, the app itself is checked for reading only, because restoring and repairing go through the API key; a read-only right shows as “Read” instead of “Missing”."
-                    }
-                },
-                {
-                    "version": "0.4.10",
-                    "date": "2026-12-22",
-                    "notes": {
-                        "nl": "De Huis-check slaat nu de apparaten, zones en eigenschappen over die je bij Terugzetten met opties van die snapshot hebt uitgezet. De Insights-export toont per log weer het apparaat en de zone, ook in de CSV.",
-                        "en": "The house check now skips the devices, zones and capabilities you left out under Restore with options of that snapshot. The Insights export shows the device and its zone again for each log, also in the CSV."
-                    },
-                    "_src": {
-                        "nl": "De Huis-check slaat nu de apparaten, zones en eigenschappen over die je bij Terugzetten met opties van die snapshot hebt uitgezet. De Insights-export toont per log weer het apparaat en de zone, ook in de CSV.",
-                        "en": "The house check now skips the devices, zones and capabilities you left out under Restore with options of that snapshot. The Insights export shows the device and its zone again for each log, also in the CSV."
-                    }
-                },
-                {
-                    "version": "0.4.9",
-                    "date": "2026-12-22",
-                    "notes": {
-                        "nl": "Bij het vergelijken van twee back-ups worden niet langer alle apps (of een ander onderdeel) als toegevoegd getoond wanneer de oudere back-up is gemaakt met een versie die dat onderdeel nog niet opsloeg. Er staat nu dat dat onderdeel niet is vergeleken.",
-                        "en": "Comparing two backups no longer lists every app (or another part) as added when the older backup was made with a version that did not save that part yet. It now says that part was not compared."
-                    },
-                    "_src": {
-                        "nl": "Bij het vergelijken van twee back-ups worden niet langer alle apps (of een ander onderdeel) als toegevoegd getoond wanneer de oudere back-up is gemaakt met een versie die dat onderdeel nog niet opsloeg. Er staat nu dat dat onderdeel niet is vergeleken.",
-                        "en": "Comparing two backups no longer lists every app (or another part) as added when the older backup was made with a version that did not save that part yet. It now says that part was not compared."
-                    }
                 }
             ],
             "added": "2026-12-18",
@@ -9637,8 +9637,8 @@
                             "en": "Backup location"
                         },
                         "class": "other",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/drivers/location/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/drivers/location/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/drivers/location/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/drivers/location/assets/icon.svg"
                     },
                     {
                         "id": "status",
@@ -9647,8 +9647,8 @@
                             "en": "BackupTools status"
                         },
                         "class": "sensor",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/drivers/status/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/drivers/status/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/drivers/status/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/drivers/status/assets/icon.svg"
                     }
                 ],
                 "widgets": [
@@ -9658,8 +9658,8 @@
                             "nl": "Back-upstatus",
                             "en": "Backup status"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/backup_status/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/backup_status/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/backup_status/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/backup_status/preview-dark.png"
                     },
                     {
                         "id": "batteries",
@@ -9667,8 +9667,8 @@
                             "nl": "Batterijen",
                             "en": "Batteries"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/batteries/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/batteries/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/batteries/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/batteries/preview-dark.png"
                     },
                     {
                         "id": "broken_flows",
@@ -9676,8 +9676,8 @@
                             "nl": "Kapotte Flows",
                             "en": "Broken Flows"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/broken_flows/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/broken_flows/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/broken_flows/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/broken_flows/preview-dark.png"
                     },
                     {
                         "id": "changes_today",
@@ -9685,8 +9685,8 @@
                             "nl": "Wijzigingen vandaag",
                             "en": "Changes today"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/changes_today/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/changes_today/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/changes_today/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/changes_today/preview-dark.png"
                     },
                     {
                         "id": "cpu",
@@ -9694,8 +9694,8 @@
                             "nl": "Apps met de meeste CPU",
                             "en": "Apps with the most CPU"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/cpu/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/cpu/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/cpu/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/cpu/preview-dark.png"
                     },
                     {
                         "id": "health_list",
@@ -9703,8 +9703,8 @@
                             "nl": "Stille apparaten & batterijen",
                             "en": "Silent devices & batteries"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/health_list/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/health_list/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/health_list/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/health_list/preview-dark.png"
                     },
                     {
                         "id": "health_score",
@@ -9712,8 +9712,8 @@
                             "nl": "Gezondheidsscore",
                             "en": "Health score"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/health_score/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/health_score/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/health_score/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/health_score/preview-dark.png"
                     },
                     {
                         "id": "house_check",
@@ -9721,8 +9721,8 @@
                             "nl": "Huis-check",
                             "en": "House check"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/house_check/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/house_check/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/house_check/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/house_check/preview-dark.png"
                     },
                     {
                         "id": "locations",
@@ -9730,8 +9730,8 @@
                             "nl": "Back-uplocaties",
                             "en": "Backup locations"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/locations/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/locations/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/locations/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/locations/preview-dark.png"
                     },
                     {
                         "id": "new_devices",
@@ -9739,8 +9739,8 @@
                             "nl": "Nieuwe apparaten",
                             "en": "New devices"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/new_devices/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/new_devices/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/new_devices/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/new_devices/preview-dark.png"
                     },
                     {
                         "id": "next_backup",
@@ -9748,8 +9748,8 @@
                             "nl": "Volgende back-up",
                             "en": "Next backup"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/next_backup/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/next_backup/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/next_backup/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/next_backup/preview-dark.png"
                     },
                     {
                         "id": "snapshot_buttons",
@@ -9757,8 +9757,8 @@
                             "nl": "Snapshot-knoppen",
                             "en": "Snapshot buttons"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/snapshot_buttons/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/snapshot_buttons/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/snapshot_buttons/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/snapshot_buttons/preview-dark.png"
                     },
                     {
                         "id": "system",
@@ -9766,8 +9766,8 @@
                             "nl": "Geheugen en opslag",
                             "en": "Memory and storage"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/system/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/system/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/system/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/system/preview-dark.png"
                     },
                     {
                         "id": "test_mode",
@@ -9775,8 +9775,8 @@
                             "nl": "Testmodus",
                             "en": "Test mode"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/test_mode/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/test_mode/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/test_mode/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/test_mode/preview-dark.png"
                     },
                     {
                         "id": "timeline",
@@ -9784,8 +9784,8 @@
                             "nl": "Tijdlijn",
                             "en": "Timeline"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/timeline/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/timeline/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/timeline/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/timeline/preview-dark.png"
                     },
                     {
                         "id": "undo",
@@ -9793,8 +9793,8 @@
                             "nl": "Ongedaan maken",
                             "en": "Undo"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/undo/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/46/c95e4bac-532a-4d28-a853-86f6099557c3/widgets/undo/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/undo/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/undo/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -10373,7 +10373,7 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
-                "test": "0.4.18"
+                "test": "0.4.21"
             }
         }
     ]
