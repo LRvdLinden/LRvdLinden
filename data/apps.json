@@ -574,6 +574,18 @@
             },
             "history": [
                 {
+                    "version": "1.1.4",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Nieuw in Weekdot\n\n- Kies je eigen app-icoon onder Instellingen › Weergave › App-icoon: Standaard, Nacht, Rood, Blauw, Groen, Paars of Roze. Standaard, Blauw, Groen, Paars en Roze worden vanzelf donker in de donkere modus.\n- Weeknummer of dag op het app-icoon: kies onder Instellingen › Weergave › App-icoon of het weeknummer of de dag van de maand als badge op het icoon staat. Het getal wisselt vanzelf om middernacht of als een nieuwe week begint, ook als Weekdot dicht is.\n- Op de Mac staat het gekozen icoon in het Dock zolang Weekdot open is.\n\nWe werken voortdurend aan Weekdot om het beheren van je agenda makkelijker en prettiger te maken.",
+                        "en": "What's new in Weekdot\n\n- Choose your own app icon in Settings › Display › App Icon: Standard, Night, Red, Blue, Green, Purple or Pink. Standard, Blue, Green, Purple and Pink turn dark automatically in dark mode.\n- Week number or day on the app icon: in Settings › Display › App Icon, choose whether the week number or the day of the month appears as a badge on the icon. The number changes by itself at midnight or when a new week starts, even when Weekdot is closed.\n- On the Mac, the Dock shows the chosen icon while Weekdot is open.\n\nWe're constantly working on Weekdot to make managing your calendar easier and more enjoyable."
+                    },
+                    "_src": {
+                        "nl": "Nieuw in Weekdot\n\n- Kies je eigen app-icoon onder Instellingen › Weergave › App-icoon: Standaard, Nacht, Rood, Blauw, Groen, Paars of Roze. Standaard, Blauw, Groen, Paars en Roze worden vanzelf donker in de donkere modus.\n- Weeknummer of dag op het app-icoon: kies onder Instellingen › Weergave › App-icoon of het weeknummer of de dag van de maand als badge op het icoon staat. Het getal wisselt vanzelf om middernacht of als een nieuwe week begint, ook als Weekdot dicht is.\n- Op de Mac staat het gekozen icoon in het Dock zolang Weekdot open is.\n\nWe werken voortdurend aan Weekdot om het beheren van je agenda makkelijker en prettiger te maken.",
+                        "en": "What's new in Weekdot\n\n- Choose your own app icon in Settings › Display › App Icon: Standard, Night, Red, Blue, Green, Purple or Pink. Standard, Blue, Green, Purple and Pink turn dark automatically in dark mode.\n- Week number or day on the app icon: in Settings › Display › App Icon, choose whether the week number or the day of the month appears as a badge on the icon. The number changes by itself at midnight or when a new week starts, even when Weekdot is closed.\n- On the Mac, the Dock shows the chosen icon while Weekdot is open.\n\nWe're constantly working on Weekdot to make managing your calendar easier and more enjoyable."
+                    }
+                },
+                {
                     "version": "1.1.3",
                     "date": "2026-12-23",
                     "notes": {
@@ -719,7 +731,7 @@
                 "en": "New"
             },
             "languages": "NL + 32",
-            "size": "37,4 MB",
+            "size": "38,7 MB",
             "reviews": 13,
             "rating": 4.8,
             "added": "2026-10-25",
@@ -745,7 +757,7 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/08/5a/3f085a48-85e7-0ebc-bf7e-dd3498635ce6/07-list.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/32/e5/d832e51e-a591-b781-652a-265587248b81/08-week-dark.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-23"
+                "date": "2026-12-27"
             },
             "storeText": {
                 "en": "YOUR WEEK, YOUR WAY\n\n• See seven days at once by default, or choose anywhere from one to seven days.\n• Switch between day, week, month, year and list views.\n• Drag events to another day, resize them and copy them in a tap.\n\nMAKE IT YOURS\n\n• Add your own colours and emoji to events.\n• Automatically apply them with title-based rules.\n• Save templates for events you plan often.\n• Create calendar sets to switch between work, family and more.\n\nALL YOUR CALENDARS TOGETHER\n\nUse the calendars already connected to Apple's Calendar app, including iCloud, Google and Outlook. Or create your own Weekdot calendars, synced through your iCloud. Subscribe to public holidays or any .ics calendar.\n\nON ALL YOUR APPLE DEVICES\n\nKeep track with Today, Up Next and Week widgets. On Apple Watch, see today's events, the week ahead and handy watch-face complications. On your Mac, use keyboard shortcuts to plan faster.\n\nWeekdot also includes recurring events, notifications, places with Apple Maps, optional weather, dark mode and more than 30 languages.\n\nNo Weekdot account, ads or tracking. Your calendar remains yours.",
@@ -9514,123 +9526,123 @@
             },
             "history": [
                 {
-                    "version": "0.5.5",
+                    "version": "0.7.3",
                     "date": "2026-12-27",
                     "notes": {
-                        "nl": "Het statusapparaat is verhuisd naar BackupTools Health: voeg het daar toe. Het oude in BackupTools werkt voorlopig nog en toont een melding. De widget Volgende back-up toont het tijdstip groot en hoe lang het nog duurt klein. De webinterface toont de BackupTools-apps met installatieknoppen.",
-                        "en": "The status device moved to BackupTools Health: add it there. The old one in BackupTools keeps working for now and shows a note. The Next backup widget shows the time big and how long until it small. The web interface shows the BackupTools apps with install buttons."
+                        "nl": "Webinterface: een pagina van een BackupTools-app die je niet hebt geïnstalleerd toont nu een duidelijke melding met een installatieknop, in plaats van een foutmelding. Ook verholpen: het app-overzicht en de Android-knop in de webinterface.",
+                        "en": "Web interface: a page of a BackupTools app you have not installed now shows a clear notice with an install button, instead of an error. Also fixed: the app overview and the Android button in the web interface."
                     },
                     "_src": {
-                        "nl": "Het statusapparaat is verhuisd naar BackupTools Health: voeg het daar toe. Het oude in BackupTools werkt voorlopig nog en toont een melding. De widget Volgende back-up toont het tijdstip groot en hoe lang het nog duurt klein. De webinterface toont de BackupTools-apps met installatieknoppen.",
-                        "en": "The status device moved to BackupTools Health: add it there. The old one in BackupTools keeps working for now and shows a note. The Next backup widget shows the time big and how long until it small. The web interface shows the BackupTools apps with install buttons."
+                        "nl": "Webinterface: een pagina van een BackupTools-app die je niet hebt geïnstalleerd toont nu een duidelijke melding met een installatieknop, in plaats van een foutmelding. Ook verholpen: het app-overzicht en de Android-knop in de webinterface.",
+                        "en": "Web interface: a page of a BackupTools app you have not installed now shows a clear notice with an install button, instead of an error. Also fixed: the app overview and the Android button in the web interface."
                     }
                 },
                 {
-                    "version": "0.5.4",
+                    "version": "0.7.2",
                     "date": "2026-12-27",
                     "notes": {
-                        "nl": "De app-instellingen tonen installatieknoppen voor BackupTools Health en BackupTools Flows, met hun icoon. Een knop wordt grijs zodra die app is geïnstalleerd.",
-                        "en": "The app settings show install buttons for BackupTools Health and BackupTools Flows, with their icons. A button turns grey once that app is installed."
+                        "nl": "Nieuwe tag Map op de Flow-kaarten van BackupTools Flows (Flow toegevoegd, gewijzigd of verwijderd, kapot, werkt weer, kapotte variabele): het volledige mappad van de Flow.",
+                        "en": "New Folder tag on the Flow cards of BackupTools Flows (Flow added, changed or deleted, became broken, works again, broken variable): the full folder path of the Flow."
                     },
                     "_src": {
-                        "nl": "De app-instellingen tonen installatieknoppen voor BackupTools Health en BackupTools Flows, met hun icoon. Een knop wordt grijs zodra die app is geïnstalleerd.",
-                        "en": "The app settings show install buttons for BackupTools Health and BackupTools Flows, with their icons. A button turns grey once that app is installed."
+                        "nl": "Nieuwe tag Map op de Flow-kaarten van BackupTools Flows (Flow toegevoegd, gewijzigd of verwijderd, kapot, werkt weer, kapotte variabele): het volledige mappad van de Flow.",
+                        "en": "New Folder tag on the Flow cards of BackupTools Flows (Flow added, changed or deleted, became broken, works again, broken variable): the full folder path of the Flow."
                     }
                 },
                 {
-                    "version": "0.5.3",
+                    "version": "0.7.1",
                     "date": "2026-12-27",
                     "notes": {
-                        "nl": "Geheugen per taak bij Gezondheid → Systeem toont in welke BackupTools-app elke taak draaide, en toont geen oude taken van vóór de opsplitsing meer. De drie apps overschrijven elkaars cijfers niet meer.",
-                        "en": "Memory per task on Health → System shows which BackupTools app ran each task, and no longer shows old tasks from before the split. The three apps no longer overwrite each other's figures."
+                        "nl": "Een waarschuwing in het applog bij het starten van BackupTools verholpen.",
+                        "en": "Fixed a warning in the app log when BackupTools starts."
                     },
                     "_src": {
-                        "nl": "Geheugen per taak bij Gezondheid → Systeem toont in welke BackupTools-app elke taak draaide, en toont geen oude taken van vóór de opsplitsing meer. De drie apps overschrijven elkaars cijfers niet meer.",
-                        "en": "Memory per task on Health → System shows which BackupTools app ran each task, and no longer shows old tasks from before the split. The three apps no longer overwrite each other's figures."
+                        "nl": "Een waarschuwing in het applog bij het starten van BackupTools verholpen.",
+                        "en": "Fixed a warning in the app log when BackupTools starts."
                     }
                 },
                 {
-                    "version": "0.5.2",
+                    "version": "0.7.0",
                     "date": "2026-12-27",
                     "notes": {
-                        "nl": "Recente activiteit op het overzicht heeft een knop Alles tonen voor de hele lijst. Een melding over CPU of geheugen zegt nu over welke van de drie BackupTools-apps het ging.",
-                        "en": "Recent activity on the overview has a Show all button for the whole list. A warning about CPU or memory now says which of the three BackupTools apps it was about."
+                        "nl": "Nieuwe app BackupTools Move: stap voor stap verhuizen naar een nieuwe Homey, vanuit een back-up van je oude Homey. De webinterface heeft een nieuw onderdeel Verhuizen, en elke BackupTools-app toont er een installatieknop voor.",
+                        "en": "New app BackupTools Move: move to a new Homey step by step, from a backup of your old Homey. The web interface has a new Move section, and every BackupTools app shows an install button for it."
                     },
                     "_src": {
-                        "nl": "Recente activiteit op het overzicht heeft een knop Alles tonen voor de hele lijst. Een melding over CPU of geheugen zegt nu over welke van de drie BackupTools-apps het ging.",
-                        "en": "Recent activity on the overview has a Show all button for the whole list. A warning about CPU or memory now says which of the three BackupTools apps it was about."
+                        "nl": "Nieuwe app BackupTools Move: stap voor stap verhuizen naar een nieuwe Homey, vanuit een back-up van je oude Homey. De webinterface heeft een nieuw onderdeel Verhuizen, en elke BackupTools-app toont er een installatieknop voor.",
+                        "en": "New app BackupTools Move: move to a new Homey step by step, from a backup of your old Homey. The web interface has a new Move section, and every BackupTools app shows an install button for it."
                     }
                 },
                 {
-                    "version": "0.5.1",
+                    "version": "0.6.2",
                     "date": "2026-12-27",
                     "notes": {
-                        "nl": "Als een back-up naar een locatie mislukte en opnieuw wordt geprobeerd, blijft de back-up niet meer tot de volgende keer in het geheugen: elke poging leest hem terug van Homey.",
-                        "en": "When a backup to a location failed and is tried again, the backup no longer stays in memory until the next run: each try reads it back from Homey."
+                        "nl": "Flows van vóór de splitsing die \"Kaart niet beschikbaar\" toonden, worden automatisch hersteld: hun kaarten gaan na een veiligheidsback-up naar BackupTools Health of BackupTools Flows.",
+                        "en": "Flows from before the split that showed \"Card unavailable\" are repaired automatically: their cards are moved to BackupTools Health or BackupTools Flows, after a safety backup."
                     },
                     "_src": {
-                        "nl": "Als een back-up naar een locatie mislukte en opnieuw wordt geprobeerd, blijft de back-up niet meer tot de volgende keer in het geheugen: elke poging leest hem terug van Homey.",
-                        "en": "When a backup to a location failed and is tried again, the backup no longer stays in memory until the next run: each try reads it back from Homey."
+                        "nl": "Flows van vóór de splitsing die \"Kaart niet beschikbaar\" toonden, worden automatisch hersteld: hun kaarten gaan na een veiligheidsback-up naar BackupTools Health of BackupTools Flows.",
+                        "en": "Flows from before the split that showed \"Card unavailable\" are repaired automatically: their cards are moved to BackupTools Health or BackupTools Flows, after a safety backup."
                     }
                 },
                 {
-                    "version": "0.5.0",
+                    "version": "0.6.1",
                     "date": "2026-12-27",
                     "notes": {
-                        "nl": "BackupTools is nu opgesplitst in drie apps, zodat een zware controle de back-up-app niet meer over de geheugengrens van Homey kan duwen. BackupTools houdt back-ups, herstel, snapshots, locaties en de webinterface. De controleronde (apparaten, batterijen, geheugen, CPU, updates) is verhuisd naar BackupTools Health, en kapotte Flows, reparatie, verwijzingen, Flow-geschiedenis, sjablonen en variabelen naar BackupTools Flows. Hun Flow-kaarten en widgets zijn meeverhuisd: Flows en dashboards die ze gebruiken hebben de kaart of widget uit de nieuwe app nodig. De webinterface en de telefoon-apps werken zoals voorheen.",
-                        "en": "BackupTools is now split into three apps, so a heavy check can no longer push the backup app over Homey's memory limit. BackupTools keeps backups, restore, snapshots, locations and the web interface. The check round (devices, batteries, memory, CPU, updates) moved to BackupTools Health, and broken Flows, repair, references, Flow history, templates and variables moved to BackupTools Flows. Their Flow cards and widgets moved along: Flows and dashboards that use them need the card or widget from the new app. The web interface and the phone apps keep working as before."
+                        "nl": "Back-ups naar GitHub gebruiken veel minder geheugen, zodat BackupTools niet meer halverwege herstart. Een locatie waarvan de back-up is onderbroken, staat nu als mislukt.",
+                        "en": "Backups to GitHub use much less memory, so BackupTools no longer restarts halfway. A location whose backup was interrupted now shows as failed."
                     },
                     "_src": {
-                        "nl": "BackupTools is nu opgesplitst in drie apps, zodat een zware controle de back-up-app niet meer over de geheugengrens van Homey kan duwen. BackupTools houdt back-ups, herstel, snapshots, locaties en de webinterface. De controleronde (apparaten, batterijen, geheugen, CPU, updates) is verhuisd naar BackupTools Health, en kapotte Flows, reparatie, verwijzingen, Flow-geschiedenis, sjablonen en variabelen naar BackupTools Flows. Hun Flow-kaarten en widgets zijn meeverhuisd: Flows en dashboards die ze gebruiken hebben de kaart of widget uit de nieuwe app nodig. De webinterface en de telefoon-apps werken zoals voorheen.",
-                        "en": "BackupTools is now split into three apps, so a heavy check can no longer push the backup app over Homey's memory limit. BackupTools keeps backups, restore, snapshots, locations and the web interface. The check round (devices, batteries, memory, CPU, updates) moved to BackupTools Health, and broken Flows, repair, references, Flow history, templates and variables moved to BackupTools Flows. Their Flow cards and widgets moved along: Flows and dashboards that use them need the card or widget from the new app. The web interface and the phone apps keep working as before."
+                        "nl": "Back-ups naar GitHub gebruiken veel minder geheugen, zodat BackupTools niet meer halverwege herstart. Een locatie waarvan de back-up is onderbroken, staat nu als mislukt.",
+                        "en": "Backups to GitHub use much less memory, so BackupTools no longer restarts halfway. A location whose backup was interrupted now shows as failed."
                     }
                 },
                 {
-                    "version": "0.4.21",
-                    "date": "2026-12-26",
+                    "version": "0.6.0",
+                    "date": "2026-12-27",
                     "notes": {
-                        "nl": "Geheugen per taak (Gezondheid → Systeem) toont geen 0 MB meer op Homeys waar de app zijn eigen geheugen niet kan meten: dan wordt het geheugen gebruikt dat Homey voor BackupTools doorgeeft, of staat er dat het niet gemeten kon worden.",
-                        "en": "Memory per task (Health → System) no longer shows 0 MB on Homeys where the app cannot measure its own memory: it then uses the memory Homey reports for BackupTools, or says it could not be measured."
+                        "nl": "Flows: Flow-documentatie (bekijken, PDF, Markdown), opruimen (lege mappen, namen in bulk aanpassen, mapvoorstellen), \"waar wordt deze app gebruikt?\", en het onderhoudsrapport vindt nu Flows die elkaar tegenwerken en Flows die al lang uit staan. Health: app-bewaking (gecrashte apps met automatisch herstarten, groeiend geheugen), opslag-opruimer, batterijplanning voor de komende 30 dagen en een weekrapport dat vergelijkt met vorige week. BackupTools: wekelijkse hersteltest en een bewaarregel per locatie.",
+                        "en": "Flows: Flow documentation (view, PDF, Markdown), tidy up (empty folders, rename in bulk, folder suggestions), \"where is this app used?\", and the maintenance report now finds Flows that work against each other and Flows that have been off for a long time. Health: app watch (crashed apps with automatic restart, growing memory), storage cleaner, battery planning for the next 30 days and a weekly report that compares with last week. BackupTools: weekly restore test and a retention rule per location."
                     },
                     "_src": {
-                        "nl": "Geheugen per taak (Gezondheid → Systeem) toont geen 0 MB meer op Homeys waar de app zijn eigen geheugen niet kan meten: dan wordt het geheugen gebruikt dat Homey voor BackupTools doorgeeft, of staat er dat het niet gemeten kon worden.",
-                        "en": "Memory per task (Health → System) no longer shows 0 MB on Homeys where the app cannot measure its own memory: it then uses the memory Homey reports for BackupTools, or says it could not be measured."
+                        "nl": "Flows: Flow-documentatie (bekijken, PDF, Markdown), opruimen (lege mappen, namen in bulk aanpassen, mapvoorstellen), \"waar wordt deze app gebruikt?\", en het onderhoudsrapport vindt nu Flows die elkaar tegenwerken en Flows die al lang uit staan. Health: app-bewaking (gecrashte apps met automatisch herstarten, groeiend geheugen), opslag-opruimer, batterijplanning voor de komende 30 dagen en een weekrapport dat vergelijkt met vorige week. BackupTools: wekelijkse hersteltest en een bewaarregel per locatie.",
+                        "en": "Flows: Flow documentation (view, PDF, Markdown), tidy up (empty folders, rename in bulk, folder suggestions), \"where is this app used?\", and the maintenance report now finds Flows that work against each other and Flows that have been off for a long time. Health: app watch (crashed apps with automatic restart, growing memory), storage cleaner, battery planning for the next 30 days and a weekly report that compares with last week. BackupTools: weekly restore test and a retention rule per location."
                     }
                 },
                 {
-                    "version": "0.4.20",
-                    "date": "2026-12-26",
+                    "version": "0.5.8",
+                    "date": "2026-12-27",
                     "notes": {
-                        "nl": "Minder geheugen na een back-up: de kopie van alle Flows wordt alleen bewaard als na de back-up de ZIP met Flow-bestanden wordt gemaakt, en direct daarna losgelaten.",
-                        "en": "Less memory after a backup: the copy of all Flows is only kept when the Flow files ZIP is made after the backup, and is let go right after it."
+                        "nl": "Backup-widgets: de backupknop staat nu vast rechtsboven, de status staat naast de tijd en de locaties lopen door op een nieuwe regel. De widget Volgende backup toont waar de volgende automatische backup naartoe gaat.",
+                        "en": "Backup widgets: the backup button now stays fixed at the top right, the state sits next to the time and the locations wrap onto a new line. The Next backup widget shows where the next automatic backup goes."
                     },
                     "_src": {
-                        "nl": "Minder geheugen na een back-up: de kopie van alle Flows wordt alleen bewaard als na de back-up de ZIP met Flow-bestanden wordt gemaakt, en direct daarna losgelaten.",
-                        "en": "Less memory after a backup: the copy of all Flows is only kept when the Flow files ZIP is made after the backup, and is let go right after it."
+                        "nl": "Backup-widgets: de backupknop staat nu vast rechtsboven, de status staat naast de tijd en de locaties lopen door op een nieuwe regel. De widget Volgende backup toont waar de volgende automatische backup naartoe gaat.",
+                        "en": "Backup widgets: the backup button now stays fixed at the top right, the state sits next to the time and the locations wrap onto a new line. The Next backup widget shows where the next automatic backup goes."
                     }
                 },
                 {
-                    "version": "0.4.19",
-                    "date": "2026-12-26",
+                    "version": "0.5.7",
+                    "date": "2026-12-27",
                     "notes": {
-                        "nl": "Het kopiëren van de link naar de webinterface werkt op iPad: de link wordt nu echt geselecteerd als je op de knop of het veld tikt.",
-                        "en": "Copying the link to the web interface works on iPad: the link is now really selected when you tap the button or the field."
+                        "nl": "Is BackupTools Health of Flows ouder dan de andere BackupTools-apps, dan toont de knop nu \"Update naar\" met de nieuwste versie. Het Overzicht in de webinterface toont nu ook de App Store- en Android-knoppen.",
+                        "en": "When BackupTools Health or Flows is older than the other BackupTools apps, its button now shows \"Update to\" with the newest version. The web interface Overview now also shows the App Store and Android buttons."
                     },
                     "_src": {
-                        "nl": "Het kopiëren van de link naar de webinterface werkt op iPad: de link wordt nu echt geselecteerd als je op de knop of het veld tikt.",
-                        "en": "Copying the link to the web interface works on iPad: the link is now really selected when you tap the button or the field."
+                        "nl": "Is BackupTools Health of Flows ouder dan de andere BackupTools-apps, dan toont de knop nu \"Update naar\" met de nieuwste versie. Het Overzicht in de webinterface toont nu ook de App Store- en Android-knoppen.",
+                        "en": "When BackupTools Health or Flows is older than the other BackupTools apps, its button now shows \"Update to\" with the newest version. The web interface Overview now also shows the App Store and Android buttons."
                     }
                 },
                 {
-                    "version": "0.4.18",
-                    "date": "2026-12-25",
+                    "version": "0.5.6",
+                    "date": "2026-12-27",
                     "notes": {
-                        "nl": "Met een eigen naampatroon voor back-ups krijgt de ZIP met Flow-bestanden nu dezelfde naam als zijn back-up plus -flows. Ook deze ZIP's worden opgeruimd zoals andere exports.",
-                        "en": "With your own name pattern for backups, the ZIP with Flow files now gets the same name as its backup plus -flows. These ZIPs are also cleaned up like other exports."
+                        "nl": "De widget Wijzigingen vandaag geeft geen netwerkfout meer: hij toont direct het laatste resultaat en werkt op de achtergrond bij.",
+                        "en": "The Changes today widget no longer fails with a network error: it shows the last result at once and updates in the background."
                     },
                     "_src": {
-                        "nl": "Met een eigen naampatroon voor back-ups krijgt de ZIP met Flow-bestanden nu dezelfde naam als zijn back-up plus -flows. Ook deze ZIP's worden opgeruimd zoals andere exports.",
-                        "en": "With your own name pattern for backups, the ZIP with Flow files now gets the same name as its backup plus -flows. These ZIPs are also cleaned up like other exports."
+                        "nl": "De widget Wijzigingen vandaag geeft geen netwerkfout meer: hij toont direct het laatste resultaat en werkt op de achtergrond bij.",
+                        "en": "The Changes today widget no longer fails with a network error: it shows the last result at once and updates in the background."
                     }
                 }
             ],
@@ -9645,8 +9657,8 @@
                             "en": "Backup location"
                         },
                         "class": "other",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/drivers/location/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/drivers/location/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/drivers/location/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/drivers/location/assets/icon.svg"
                     },
                     {
                         "id": "status",
@@ -9655,8 +9667,8 @@
                             "en": "BackupTools status"
                         },
                         "class": "sensor",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/drivers/status/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/drivers/status/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/drivers/status/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/drivers/status/assets/icon.svg"
                     }
                 ],
                 "widgets": [
@@ -9666,8 +9678,8 @@
                             "nl": "Back-upstatus",
                             "en": "Backup status"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/backup_status/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/backup_status/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/backup_status/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/backup_status/preview-dark.png"
                     },
                     {
                         "id": "house_check",
@@ -9675,8 +9687,8 @@
                             "nl": "Huis-check",
                             "en": "House check"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/house_check/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/house_check/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/house_check/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/house_check/preview-dark.png"
                     },
                     {
                         "id": "locations",
@@ -9684,8 +9696,8 @@
                             "nl": "Back-uplocaties",
                             "en": "Backup locations"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/locations/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/locations/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/locations/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/locations/preview-dark.png"
                     },
                     {
                         "id": "next_backup",
@@ -9693,8 +9705,8 @@
                             "nl": "Volgende back-up",
                             "en": "Next backup"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/next_backup/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/next_backup/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/next_backup/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/next_backup/preview-dark.png"
                     },
                     {
                         "id": "snapshot_buttons",
@@ -9702,8 +9714,8 @@
                             "nl": "Snapshot-knoppen",
                             "en": "Snapshot buttons"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/snapshot_buttons/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/snapshot_buttons/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/snapshot_buttons/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/snapshot_buttons/preview-dark.png"
                     },
                     {
                         "id": "test_mode",
@@ -9711,8 +9723,8 @@
                             "nl": "Testmodus",
                             "en": "Test mode"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/test_mode/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/test_mode/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/test_mode/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/test_mode/preview-dark.png"
                     },
                     {
                         "id": "timeline",
@@ -9720,8 +9732,8 @@
                             "nl": "Tijdlijn",
                             "en": "Timeline"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/timeline/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/timeline/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/timeline/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/timeline/preview-dark.png"
                     },
                     {
                         "id": "undo",
@@ -9729,8 +9741,8 @@
                             "nl": "Ongedaan maken",
                             "en": "Undo"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/undo/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/undo/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/undo/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/65/a135b536-d2e1-459d-87f4-d54b7d01b466/widgets/undo/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -10064,7 +10076,7 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
-                "test": "0.5.5"
+                "test": "0.7.3"
             }
         },
         {
@@ -10083,55 +10095,43 @@
             },
             "history": [
                 {
-                    "version": "0.5.5",
+                    "version": "0.7.3",
                     "date": "2026-12-27",
                     "notes": {
-                        "nl": "Het statusapparaat is verhuisd naar BackupTools Health: voeg het daar toe. Het oude in BackupTools werkt voorlopig nog en toont een melding. De widget Volgende back-up toont het tijdstip groot en hoe lang het nog duurt klein. De webinterface toont de BackupTools-apps met installatieknoppen.",
-                        "en": "The status device moved to BackupTools Health: add it there. The old one in BackupTools keeps working for now and shows a note. The Next backup widget shows the time big and how long until it small. The web interface shows the BackupTools apps with install buttons."
+                        "nl": "Webinterface: een pagina van een BackupTools-app die je niet hebt geïnstalleerd toont nu een duidelijke melding met een installatieknop, in plaats van een foutmelding. Ook verholpen: het app-overzicht en de Android-knop in de webinterface.",
+                        "en": "Web interface: a page of a BackupTools app you have not installed now shows a clear notice with an install button, instead of an error. Also fixed: the app overview and the Android button in the web interface."
                     },
                     "_src": {
-                        "nl": "Het statusapparaat is verhuisd naar BackupTools Health: voeg het daar toe. Het oude in BackupTools werkt voorlopig nog en toont een melding. De widget Volgende back-up toont het tijdstip groot en hoe lang het nog duurt klein. De webinterface toont de BackupTools-apps met installatieknoppen.",
-                        "en": "The status device moved to BackupTools Health: add it there. The old one in BackupTools keeps working for now and shows a note. The Next backup widget shows the time big and how long until it small. The web interface shows the BackupTools apps with install buttons."
+                        "nl": "Webinterface: een pagina van een BackupTools-app die je niet hebt geïnstalleerd toont nu een duidelijke melding met een installatieknop, in plaats van een foutmelding. Ook verholpen: het app-overzicht en de Android-knop in de webinterface.",
+                        "en": "Web interface: a page of a BackupTools app you have not installed now shows a clear notice with an install button, instead of an error. Also fixed: the app overview and the Android button in the web interface."
                     }
                 },
                 {
-                    "version": "0.5.4",
+                    "version": "0.7.2",
                     "date": "2026-12-27",
                     "notes": {
-                        "nl": "De app-instellingen tonen installatieknoppen voor BackupTools Health en BackupTools Flows, met hun icoon. Een knop wordt grijs zodra die app is geïnstalleerd.",
-                        "en": "The app settings show install buttons for BackupTools Health and BackupTools Flows, with their icons. A button turns grey once that app is installed."
+                        "nl": "Nieuwe tag Map op de Flow-kaarten van BackupTools Flows (Flow toegevoegd, gewijzigd of verwijderd, kapot, werkt weer, kapotte variabele): het volledige mappad van de Flow.",
+                        "en": "New Folder tag on the Flow cards of BackupTools Flows (Flow added, changed or deleted, became broken, works again, broken variable): the full folder path of the Flow."
                     },
                     "_src": {
-                        "nl": "De app-instellingen tonen installatieknoppen voor BackupTools Health en BackupTools Flows, met hun icoon. Een knop wordt grijs zodra die app is geïnstalleerd.",
-                        "en": "The app settings show install buttons for BackupTools Health and BackupTools Flows, with their icons. A button turns grey once that app is installed."
+                        "nl": "Nieuwe tag Map op de Flow-kaarten van BackupTools Flows (Flow toegevoegd, gewijzigd of verwijderd, kapot, werkt weer, kapotte variabele): het volledige mappad van de Flow.",
+                        "en": "New Folder tag on the Flow cards of BackupTools Flows (Flow added, changed or deleted, became broken, works again, broken variable): the full folder path of the Flow."
                     }
                 },
                 {
-                    "version": "0.5.3",
+                    "version": "0.7.1",
                     "date": "2026-12-27",
                     "notes": {
-                        "nl": "Geheugen per taak bij Gezondheid → Systeem toont in welke BackupTools-app elke taak draaide, en toont geen oude taken van vóór de opsplitsing meer. De drie apps overschrijven elkaars cijfers niet meer.",
-                        "en": "Memory per task on Health → System shows which BackupTools app ran each task, and no longer shows old tasks from before the split. The three apps no longer overwrite each other's figures."
+                        "nl": "Een waarschuwing in het applog bij het starten van BackupTools verholpen.",
+                        "en": "Fixed a warning in the app log when BackupTools starts."
                     },
                     "_src": {
-                        "nl": "Geheugen per taak bij Gezondheid → Systeem toont in welke BackupTools-app elke taak draaide, en toont geen oude taken van vóór de opsplitsing meer. De drie apps overschrijven elkaars cijfers niet meer.",
-                        "en": "Memory per task on Health → System shows which BackupTools app ran each task, and no longer shows old tasks from before the split. The three apps no longer overwrite each other's figures."
+                        "nl": "Een waarschuwing in het applog bij het starten van BackupTools verholpen.",
+                        "en": "Fixed a warning in the app log when BackupTools starts."
                     }
                 },
                 {
-                    "version": "0.5.2",
-                    "date": "2026-12-27",
-                    "notes": {
-                        "nl": "Recente activiteit op het overzicht heeft een knop Alles tonen voor de hele lijst. Een melding over CPU of geheugen zegt nu over welke van de drie BackupTools-apps het ging.",
-                        "en": "Recent activity on the overview has a Show all button for the whole list. A warning about CPU or memory now says which of the three BackupTools apps it was about."
-                    },
-                    "_src": {
-                        "nl": "Recente activiteit op het overzicht heeft een knop Alles tonen voor de hele lijst. Een melding over CPU of geheugen zegt nu over welke van de drie BackupTools-apps het ging.",
-                        "en": "Recent activity on the overview has a Show all button for the whole list. A warning about CPU or memory now says which of the three BackupTools apps it was about."
-                    }
-                },
-                {
-                    "version": "0.5.0",
+                    "version": "0.7.0",
                     "date": "2026-12-27",
                     "notes": {
                         "nl": "Eerste versie: de controleronde van BackupTools (apparaten, batterijen, geheugen, CPU, updates) draait nu in een eigen app, met de Flow-kaarten en widgets daarvan.",
@@ -10140,6 +10140,78 @@
                     "_src": {
                         "nl": "Eerste versie: de controleronde van BackupTools (apparaten, batterijen, geheugen, CPU, updates) draait nu in een eigen app, met de Flow-kaarten en widgets daarvan.",
                         "en": "First version: the check round of BackupTools (devices, batteries, memory, CPU, updates) now runs in its own app, with its Flow cards and widgets."
+                    }
+                },
+                {
+                    "version": "0.6.2",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Flows van vóór de splitsing die \"Kaart niet beschikbaar\" toonden, worden automatisch hersteld: hun kaarten gaan na een veiligheidsback-up naar BackupTools Health of BackupTools Flows.",
+                        "en": "Flows from before the split that showed \"Card unavailable\" are repaired automatically: their cards are moved to BackupTools Health or BackupTools Flows, after a safety backup."
+                    },
+                    "_src": {
+                        "nl": "Flows van vóór de splitsing die \"Kaart niet beschikbaar\" toonden, worden automatisch hersteld: hun kaarten gaan na een veiligheidsback-up naar BackupTools Health of BackupTools Flows.",
+                        "en": "Flows from before the split that showed \"Card unavailable\" are repaired automatically: their cards are moved to BackupTools Health or BackupTools Flows, after a safety backup."
+                    }
+                },
+                {
+                    "version": "0.6.1",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Back-ups naar GitHub gebruiken veel minder geheugen, zodat BackupTools niet meer halverwege herstart. Een locatie waarvan de back-up is onderbroken, staat nu als mislukt.",
+                        "en": "Backups to GitHub use much less memory, so BackupTools no longer restarts halfway. A location whose backup was interrupted now shows as failed."
+                    },
+                    "_src": {
+                        "nl": "Back-ups naar GitHub gebruiken veel minder geheugen, zodat BackupTools niet meer halverwege herstart. Een locatie waarvan de back-up is onderbroken, staat nu als mislukt.",
+                        "en": "Backups to GitHub use much less memory, so BackupTools no longer restarts halfway. A location whose backup was interrupted now shows as failed."
+                    }
+                },
+                {
+                    "version": "0.6.0",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Eerste versie: de controleronde van BackupTools (apparaten, batterijen, geheugen, CPU, updates) draait nu in een eigen app, met de Flow-kaarten en widgets daarvan.",
+                        "en": "First version: the check round of BackupTools (devices, batteries, memory, CPU, updates) now runs in its own app, with its Flow cards and widgets."
+                    },
+                    "_src": {
+                        "nl": "Eerste versie: de controleronde van BackupTools (apparaten, batterijen, geheugen, CPU, updates) draait nu in een eigen app, met de Flow-kaarten en widgets daarvan.",
+                        "en": "First version: the check round of BackupTools (devices, batteries, memory, CPU, updates) now runs in its own app, with its Flow cards and widgets."
+                    }
+                },
+                {
+                    "version": "0.5.8",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Backup-widgets: de backupknop staat nu vast rechtsboven, de status staat naast de tijd en de locaties lopen door op een nieuwe regel. De widget Volgende backup toont waar de volgende automatische backup naartoe gaat.",
+                        "en": "Backup widgets: the backup button now stays fixed at the top right, the state sits next to the time and the locations wrap onto a new line. The Next backup widget shows where the next automatic backup goes."
+                    },
+                    "_src": {
+                        "nl": "Backup-widgets: de backupknop staat nu vast rechtsboven, de status staat naast de tijd en de locaties lopen door op een nieuwe regel. De widget Volgende backup toont waar de volgende automatische backup naartoe gaat.",
+                        "en": "Backup widgets: the backup button now stays fixed at the top right, the state sits next to the time and the locations wrap onto a new line. The Next backup widget shows where the next automatic backup goes."
+                    }
+                },
+                {
+                    "version": "0.5.7",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Is BackupTools Health of Flows ouder dan de andere BackupTools-apps, dan toont de knop nu \"Update naar\" met de nieuwste versie.",
+                        "en": "When BackupTools Health or Flows is older than the other BackupTools apps, its button now shows \"Update to\" with the newest version."
+                    },
+                    "_src": {
+                        "nl": "Is BackupTools Health of Flows ouder dan de andere BackupTools-apps, dan toont de knop nu \"Update naar\" met de nieuwste versie.",
+                        "en": "When BackupTools Health or Flows is older than the other BackupTools apps, its button now shows \"Update to\" with the newest version."
+                    }
+                },
+                {
+                    "version": "0.5.6",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "De widget Wijzigingen vandaag geeft geen netwerkfout meer: hij toont direct het laatste resultaat en werkt op de achtergrond bij.",
+                        "en": "The Changes today widget no longer fails with a network error: it shows the last result at once and updates in the background."
+                    },
+                    "_src": {
+                        "nl": "De widget Wijzigingen vandaag geeft geen netwerkfout meer: hij toont direct het laatste resultaat en werkt op de achtergrond bij.",
+                        "en": "The Changes today widget no longer fails with a network error: it shows the last result at once and updates in the background."
                     }
                 }
             ],
@@ -10154,8 +10226,8 @@
                             "en": "BackupTools status"
                         },
                         "class": "sensor",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/drivers/status/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/drivers/status/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/15/45df0f51-3bb9-4acf-9d5d-bf33901b9cba/drivers/status/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/15/45df0f51-3bb9-4acf-9d5d-bf33901b9cba/drivers/status/assets/icon.svg"
                     }
                 ],
                 "widgets": [
@@ -10165,8 +10237,8 @@
                             "nl": "Batterijen",
                             "en": "Batteries"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/batteries/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/batteries/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/15/45df0f51-3bb9-4acf-9d5d-bf33901b9cba/widgets/batteries/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/15/45df0f51-3bb9-4acf-9d5d-bf33901b9cba/widgets/batteries/preview-dark.png"
                     },
                     {
                         "id": "cpu",
@@ -10174,8 +10246,8 @@
                             "nl": "Apps met de meeste CPU",
                             "en": "Apps with the most CPU"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/cpu/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/cpu/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/15/45df0f51-3bb9-4acf-9d5d-bf33901b9cba/widgets/cpu/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/15/45df0f51-3bb9-4acf-9d5d-bf33901b9cba/widgets/cpu/preview-dark.png"
                     },
                     {
                         "id": "health_list",
@@ -10183,8 +10255,8 @@
                             "nl": "Stille apparaten & batterijen",
                             "en": "Silent devices & batteries"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/health_list/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/health_list/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/15/45df0f51-3bb9-4acf-9d5d-bf33901b9cba/widgets/health_list/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/15/45df0f51-3bb9-4acf-9d5d-bf33901b9cba/widgets/health_list/preview-dark.png"
                     },
                     {
                         "id": "health_score",
@@ -10192,8 +10264,8 @@
                             "nl": "Gezondheidsscore",
                             "en": "Health score"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/health_score/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/health_score/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/15/45df0f51-3bb9-4acf-9d5d-bf33901b9cba/widgets/health_score/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/15/45df0f51-3bb9-4acf-9d5d-bf33901b9cba/widgets/health_score/preview-dark.png"
                     },
                     {
                         "id": "new_devices",
@@ -10201,8 +10273,8 @@
                             "nl": "Nieuwe apparaten",
                             "en": "New devices"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/new_devices/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/new_devices/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/15/45df0f51-3bb9-4acf-9d5d-bf33901b9cba/widgets/new_devices/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/15/45df0f51-3bb9-4acf-9d5d-bf33901b9cba/widgets/new_devices/preview-dark.png"
                     },
                     {
                         "id": "system",
@@ -10210,8 +10282,8 @@
                             "nl": "Geheugen en opslag",
                             "en": "Memory and storage"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/system/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/system/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/15/45df0f51-3bb9-4acf-9d5d-bf33901b9cba/widgets/system/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/15/45df0f51-3bb9-4acf-9d5d-bf33901b9cba/widgets/system/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -10398,7 +10470,7 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
-                "test": "0.5.5"
+                "test": "0.7.3"
             }
         },
         {
@@ -10417,55 +10489,43 @@
             },
             "history": [
                 {
-                    "version": "0.5.5",
+                    "version": "0.7.3",
                     "date": "2026-12-27",
                     "notes": {
-                        "nl": "Het statusapparaat is verhuisd naar BackupTools Health: voeg het daar toe. Het oude in BackupTools werkt voorlopig nog en toont een melding. De widget Volgende back-up toont het tijdstip groot en hoe lang het nog duurt klein. De webinterface toont de BackupTools-apps met installatieknoppen.",
-                        "en": "The status device moved to BackupTools Health: add it there. The old one in BackupTools keeps working for now and shows a note. The Next backup widget shows the time big and how long until it small. The web interface shows the BackupTools apps with install buttons."
+                        "nl": "Webinterface: een pagina van een BackupTools-app die je niet hebt geïnstalleerd toont nu een duidelijke melding met een installatieknop, in plaats van een foutmelding. Ook verholpen: het app-overzicht en de Android-knop in de webinterface.",
+                        "en": "Web interface: a page of a BackupTools app you have not installed now shows a clear notice with an install button, instead of an error. Also fixed: the app overview and the Android button in the web interface."
                     },
                     "_src": {
-                        "nl": "Het statusapparaat is verhuisd naar BackupTools Health: voeg het daar toe. Het oude in BackupTools werkt voorlopig nog en toont een melding. De widget Volgende back-up toont het tijdstip groot en hoe lang het nog duurt klein. De webinterface toont de BackupTools-apps met installatieknoppen.",
-                        "en": "The status device moved to BackupTools Health: add it there. The old one in BackupTools keeps working for now and shows a note. The Next backup widget shows the time big and how long until it small. The web interface shows the BackupTools apps with install buttons."
+                        "nl": "Webinterface: een pagina van een BackupTools-app die je niet hebt geïnstalleerd toont nu een duidelijke melding met een installatieknop, in plaats van een foutmelding. Ook verholpen: het app-overzicht en de Android-knop in de webinterface.",
+                        "en": "Web interface: a page of a BackupTools app you have not installed now shows a clear notice with an install button, instead of an error. Also fixed: the app overview and the Android button in the web interface."
                     }
                 },
                 {
-                    "version": "0.5.4",
+                    "version": "0.7.2",
                     "date": "2026-12-27",
                     "notes": {
-                        "nl": "De app-instellingen tonen installatieknoppen voor BackupTools Health en BackupTools Flows, met hun icoon. Een knop wordt grijs zodra die app is geïnstalleerd.",
-                        "en": "The app settings show install buttons for BackupTools Health and BackupTools Flows, with their icons. A button turns grey once that app is installed."
+                        "nl": "Nieuwe tag Map op de Flow-kaarten van BackupTools Flows (Flow toegevoegd, gewijzigd of verwijderd, kapot, werkt weer, kapotte variabele): het volledige mappad van de Flow.",
+                        "en": "New Folder tag on the Flow cards of BackupTools Flows (Flow added, changed or deleted, became broken, works again, broken variable): the full folder path of the Flow."
                     },
                     "_src": {
-                        "nl": "De app-instellingen tonen installatieknoppen voor BackupTools Health en BackupTools Flows, met hun icoon. Een knop wordt grijs zodra die app is geïnstalleerd.",
-                        "en": "The app settings show install buttons for BackupTools Health and BackupTools Flows, with their icons. A button turns grey once that app is installed."
+                        "nl": "Nieuwe tag Map op de Flow-kaarten van BackupTools Flows (Flow toegevoegd, gewijzigd of verwijderd, kapot, werkt weer, kapotte variabele): het volledige mappad van de Flow.",
+                        "en": "New Folder tag on the Flow cards of BackupTools Flows (Flow added, changed or deleted, became broken, works again, broken variable): the full folder path of the Flow."
                     }
                 },
                 {
-                    "version": "0.5.3",
+                    "version": "0.7.1",
                     "date": "2026-12-27",
                     "notes": {
-                        "nl": "Geheugen per taak bij Gezondheid → Systeem toont in welke BackupTools-app elke taak draaide, en toont geen oude taken van vóór de opsplitsing meer. De drie apps overschrijven elkaars cijfers niet meer.",
-                        "en": "Memory per task on Health → System shows which BackupTools app ran each task, and no longer shows old tasks from before the split. The three apps no longer overwrite each other's figures."
+                        "nl": "Een waarschuwing in het applog bij het starten van BackupTools verholpen.",
+                        "en": "Fixed a warning in the app log when BackupTools starts."
                     },
                     "_src": {
-                        "nl": "Geheugen per taak bij Gezondheid → Systeem toont in welke BackupTools-app elke taak draaide, en toont geen oude taken van vóór de opsplitsing meer. De drie apps overschrijven elkaars cijfers niet meer.",
-                        "en": "Memory per task on Health → System shows which BackupTools app ran each task, and no longer shows old tasks from before the split. The three apps no longer overwrite each other's figures."
+                        "nl": "Een waarschuwing in het applog bij het starten van BackupTools verholpen.",
+                        "en": "Fixed a warning in the app log when BackupTools starts."
                     }
                 },
                 {
-                    "version": "0.5.2",
-                    "date": "2026-12-27",
-                    "notes": {
-                        "nl": "Recente activiteit op het overzicht heeft een knop Alles tonen voor de hele lijst. Een melding over CPU of geheugen zegt nu over welke van de drie BackupTools-apps het ging.",
-                        "en": "Recent activity on the overview has a Show all button for the whole list. A warning about CPU or memory now says which of the three BackupTools apps it was about."
-                    },
-                    "_src": {
-                        "nl": "Recente activiteit op het overzicht heeft een knop Alles tonen voor de hele lijst. Een melding over CPU of geheugen zegt nu over welke van de drie BackupTools-apps het ging.",
-                        "en": "Recent activity on the overview has a Show all button for the whole list. A warning about CPU or memory now says which of the three BackupTools apps it was about."
-                    }
-                },
-                {
-                    "version": "0.5.0",
+                    "version": "0.7.0",
                     "date": "2026-12-27",
                     "notes": {
                         "nl": "Eerste versie: het Flow-deel van BackupTools (kapotte Flows, reparatie, verwijzingen, Flow-geschiedenis, sjablonen, variabelen) draait nu in een eigen app, met de Flow-kaarten en widgets daarvan.",
@@ -10474,6 +10534,78 @@
                     "_src": {
                         "nl": "Eerste versie: het Flow-deel van BackupTools (kapotte Flows, reparatie, verwijzingen, Flow-geschiedenis, sjablonen, variabelen) draait nu in een eigen app, met de Flow-kaarten en widgets daarvan.",
                         "en": "First version: the Flow part of BackupTools (broken Flows, repair, references, Flow history, templates, variables) now runs in its own app, with its Flow cards and widgets."
+                    }
+                },
+                {
+                    "version": "0.6.2",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Flows van vóór de splitsing die \"Kaart niet beschikbaar\" toonden, worden automatisch hersteld: hun kaarten gaan na een veiligheidsback-up naar BackupTools Health of BackupTools Flows.",
+                        "en": "Flows from before the split that showed \"Card unavailable\" are repaired automatically: their cards are moved to BackupTools Health or BackupTools Flows, after a safety backup."
+                    },
+                    "_src": {
+                        "nl": "Flows van vóór de splitsing die \"Kaart niet beschikbaar\" toonden, worden automatisch hersteld: hun kaarten gaan na een veiligheidsback-up naar BackupTools Health of BackupTools Flows.",
+                        "en": "Flows from before the split that showed \"Card unavailable\" are repaired automatically: their cards are moved to BackupTools Health or BackupTools Flows, after a safety backup."
+                    }
+                },
+                {
+                    "version": "0.6.1",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Back-ups naar GitHub gebruiken veel minder geheugen, zodat BackupTools niet meer halverwege herstart. Een locatie waarvan de back-up is onderbroken, staat nu als mislukt.",
+                        "en": "Backups to GitHub use much less memory, so BackupTools no longer restarts halfway. A location whose backup was interrupted now shows as failed."
+                    },
+                    "_src": {
+                        "nl": "Back-ups naar GitHub gebruiken veel minder geheugen, zodat BackupTools niet meer halverwege herstart. Een locatie waarvan de back-up is onderbroken, staat nu als mislukt.",
+                        "en": "Backups to GitHub use much less memory, so BackupTools no longer restarts halfway. A location whose backup was interrupted now shows as failed."
+                    }
+                },
+                {
+                    "version": "0.6.0",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Eerste versie: het Flow-deel van BackupTools (kapotte Flows, reparatie, verwijzingen, Flow-geschiedenis, sjablonen, variabelen) draait nu in een eigen app, met de Flow-kaarten en widgets daarvan.",
+                        "en": "First version: the Flow part of BackupTools (broken Flows, repair, references, Flow history, templates, variables) now runs in its own app, with its Flow cards and widgets."
+                    },
+                    "_src": {
+                        "nl": "Eerste versie: het Flow-deel van BackupTools (kapotte Flows, reparatie, verwijzingen, Flow-geschiedenis, sjablonen, variabelen) draait nu in een eigen app, met de Flow-kaarten en widgets daarvan.",
+                        "en": "First version: the Flow part of BackupTools (broken Flows, repair, references, Flow history, templates, variables) now runs in its own app, with its Flow cards and widgets."
+                    }
+                },
+                {
+                    "version": "0.5.8",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Backup-widgets: de backupknop staat nu vast rechtsboven, de status staat naast de tijd en de locaties lopen door op een nieuwe regel. De widget Volgende backup toont waar de volgende automatische backup naartoe gaat.",
+                        "en": "Backup widgets: the backup button now stays fixed at the top right, the state sits next to the time and the locations wrap onto a new line. The Next backup widget shows where the next automatic backup goes."
+                    },
+                    "_src": {
+                        "nl": "Backup-widgets: de backupknop staat nu vast rechtsboven, de status staat naast de tijd en de locaties lopen door op een nieuwe regel. De widget Volgende backup toont waar de volgende automatische backup naartoe gaat.",
+                        "en": "Backup widgets: the backup button now stays fixed at the top right, the state sits next to the time and the locations wrap onto a new line. The Next backup widget shows where the next automatic backup goes."
+                    }
+                },
+                {
+                    "version": "0.5.7",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Is BackupTools Health of Flows ouder dan de andere BackupTools-apps, dan toont de knop nu \"Update naar\" met de nieuwste versie.",
+                        "en": "When BackupTools Health or Flows is older than the other BackupTools apps, its button now shows \"Update to\" with the newest version."
+                    },
+                    "_src": {
+                        "nl": "Is BackupTools Health of Flows ouder dan de andere BackupTools-apps, dan toont de knop nu \"Update naar\" met de nieuwste versie.",
+                        "en": "When BackupTools Health or Flows is older than the other BackupTools apps, its button now shows \"Update to\" with the newest version."
+                    }
+                },
+                {
+                    "version": "0.5.6",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "De widget Wijzigingen vandaag geeft geen netwerkfout meer: hij toont direct het laatste resultaat en werkt op de achtergrond bij.",
+                        "en": "The Changes today widget no longer fails with a network error: it shows the last result at once and updates in the background."
+                    },
+                    "_src": {
+                        "nl": "De widget Wijzigingen vandaag geeft geen netwerkfout meer: hij toont direct het laatste resultaat en werkt op de achtergrond bij.",
+                        "en": "The Changes today widget no longer fails with a network error: it shows the last result at once and updates in the background."
                     }
                 }
             ],
@@ -10487,8 +10619,8 @@
                             "nl": "Kapotte Flows",
                             "en": "Broken Flows"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/5/66b5248e-e25a-4c44-b8f9-4518087d1037/widgets/broken_flows/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/5/66b5248e-e25a-4c44-b8f9-4518087d1037/widgets/broken_flows/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/15/8abdbb22-e035-4247-885d-3cd19819c9fc/widgets/broken_flows/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/15/8abdbb22-e035-4247-885d-3cd19819c9fc/widgets/broken_flows/preview-dark.png"
                     },
                     {
                         "id": "changes_today",
@@ -10496,8 +10628,8 @@
                             "nl": "Wijzigingen vandaag",
                             "en": "Changes today"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/5/66b5248e-e25a-4c44-b8f9-4518087d1037/widgets/changes_today/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/5/66b5248e-e25a-4c44-b8f9-4518087d1037/widgets/changes_today/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/15/8abdbb22-e035-4247-885d-3cd19819c9fc/widgets/changes_today/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/15/8abdbb22-e035-4247-885d-3cd19819c9fc/widgets/changes_today/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -10591,7 +10723,7 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
-                "test": "0.5.5"
+                "test": "0.7.3"
             }
         },
         {
@@ -10610,16 +10742,110 @@
             },
             "history": [
                 {
+                    "version": "0.7.3",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Webinterface: een pagina van een BackupTools-app die je niet hebt geïnstalleerd toont nu een duidelijke melding met een installatieknop, in plaats van een foutmelding. Ook verholpen: het app-overzicht en de Android-knop in de webinterface.",
+                        "en": "Web interface: a page of a BackupTools app you have not installed now shows a clear notice with an install button, instead of an error. Also fixed: the app overview and the Android button in the web interface."
+                    },
+                    "_src": {
+                        "nl": "Webinterface: een pagina van een BackupTools-app die je niet hebt geïnstalleerd toont nu een duidelijke melding met een installatieknop, in plaats van een foutmelding. Ook verholpen: het app-overzicht en de Android-knop in de webinterface.",
+                        "en": "Web interface: a page of a BackupTools app you have not installed now shows a clear notice with an install button, instead of an error. Also fixed: the app overview and the Android button in the web interface."
+                    }
+                },
+                {
+                    "version": "0.7.2",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Nieuwe tag Map op de Flow-kaarten van BackupTools Flows (Flow toegevoegd, gewijzigd of verwijderd, kapot, werkt weer, kapotte variabele): het volledige mappad van de Flow.",
+                        "en": "New Folder tag on the Flow cards of BackupTools Flows (Flow added, changed or deleted, became broken, works again, broken variable): the full folder path of the Flow."
+                    },
+                    "_src": {
+                        "nl": "Nieuwe tag Map op de Flow-kaarten van BackupTools Flows (Flow toegevoegd, gewijzigd of verwijderd, kapot, werkt weer, kapotte variabele): het volledige mappad van de Flow.",
+                        "en": "New Folder tag on the Flow cards of BackupTools Flows (Flow added, changed or deleted, became broken, works again, broken variable): the full folder path of the Flow."
+                    }
+                },
+                {
+                    "version": "0.7.1",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Een waarschuwing in het applog bij het starten van BackupTools verholpen.",
+                        "en": "Fixed a warning in the app log when BackupTools starts."
+                    },
+                    "_src": {
+                        "nl": "Een waarschuwing in het applog bij het starten van BackupTools verholpen.",
+                        "en": "Fixed a warning in the app log when BackupTools starts."
+                    }
+                },
+                {
                     "version": "0.7.0",
                     "date": "2026-12-27",
                     "notes": {
+                        "nl": "Eerste versie: stap voor stap verhuizen naar een nieuwe Homey. Zones, variabelen, Flows en Advanced Flows komen mee uit een back-up, nieuwe apparaten worden aan de oude gekoppeld en Flows gaan vanzelf weer aan.",
+                        "en": "First version: move to a new Homey step by step. Zones, variables, Flows and Advanced Flows come along from a backup, new devices are linked to the old ones and Flows switch on again by themselves."
+                    },
+                    "_src": {
                         "nl": "Eerste versie: stap voor stap verhuizen naar een nieuwe Homey. Zones, variabelen, Flows en Advanced Flows komen mee uit een back-up, nieuwe apparaten worden aan de oude gekoppeld en Flows gaan vanzelf weer aan.",
                         "en": "First version: move to a new Homey step by step. Zones, variables, Flows and Advanced Flows come along from a backup, new devices are linked to the old ones and Flows switch on again by themselves."
                     }
                 }
             ],
             "added": "2026-12-27",
-            "icon": "img/homey-move.svg"
+            "icon": "img/homey-move.svg",
+            "homey": {
+                "flow": {
+                    "triggers": [
+                        {
+                            "id": "move_device_linked",
+                            "title": {
+                                "nl": "Een apparaat is gekoppeld aan zijn nieuwe apparaat",
+                                "en": "A device was linked to its new device"
+                            }
+                        },
+                        {
+                            "id": "move_finished",
+                            "title": {
+                                "nl": "De verhuizing naar deze Homey is klaar",
+                                "en": "The move to this Homey is finished"
+                            }
+                        }
+                    ],
+                    "conditions": [
+                        {
+                            "id": "move_busy",
+                            "title": {
+                                "nl": "Een verhuizing is !{{bezig|niet bezig}}",
+                                "en": "A move is !{{going on|not going on}}"
+                            }
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "id": "move_enable_ready",
+                            "title": {
+                                "nl": "Zet de Flows aan die klaar zijn",
+                                "en": "Switch on the Flows that are ready"
+                            }
+                        },
+                        {
+                            "id": "move_rescan",
+                            "title": {
+                                "nl": "Zoek duidelijke koppelingen en koppel ze",
+                                "en": "Look for clear matches and link them"
+                            }
+                        }
+                    ]
+                },
+                "platforms": [
+                    "local"
+                ],
+                "compatibility": ">=12.3.0",
+                "color": "#2747E8",
+                "homepage": "https://lrvdlinden.app",
+                "support": "https://community.homey.app/t/app-pro-backuptool/163701",
+                "category": "tools",
+                "test": "0.7.3"
+            }
         }
     ]
 }
