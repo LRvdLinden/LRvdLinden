@@ -2736,6 +2736,11 @@
             "storeText": {
                 "nl": "Standr laat zien wat je huis elke maand kost. Vul je meterstanden in, of koppel Tibber, en zie direct je verbruik en kosten van stroom, gas, water en stadsverwarming.\n\n• Eén overzicht: kosten deze maand tot nu toe, een prognose voor de hele maand en een vergelijking met vorige maand.\n• Stroomprijs nu: de actuele prijs per kWh en een grafiek per uur, zodat je het goedkoopste moment kiest.\n• Indicatie jaarafrekening: vul je termijnbedrag en afrekenmaand in en zie per voorziening of je ongeveer moet bijbetalen of geld terugkrijgt, met een advies voor je termijnbedrag.\n• Meterstand of verbruik: Standr rekent het verbruik uit tussen twee standen en waarschuwt bij een stand die niet klopt. Meter vervangen? Zet 'Nieuwe meter' aan.\n• Automatisch met Tibber: verbruik en prijzen komen vanzelf binnen. Je kunt alles controleren en aanpassen.\n• Grafieken: verbruik, kosten en stroomprijs per uur, dag, week, maand en jaar, en vergelijken met vorig jaar.\n• Tarieven 2026 en 2027: energiebelasting, belasting op leidingwater en de ACM-maximumtarieven voor stadsverwarming zitten erin. Staat je leverancier er niet bij? Maak hem zelf aan met al je kosten.\n• Eenmalige kosten, zoals een nieuwe watermeter, tellen mee in de juiste maand.\n• Herinnering op de 1e van de maand om je meterstanden in te vullen.\n• Begin met je postcode: Standr stelt je netbeheerder en waterbedrijf voor.\n• Widgets voor je beginscherm, Siri-opdrachten en een app voor de Apple Watch om bij de meterkast je stand in te vullen.\n• Synchroniseert via je eigen iCloud tussen iPhone, iPad en Apple Watch.\n\nPrivacy: Standr heeft geen account nodig en verzamelt geen gegevens. Je meterstanden staan op je apparaten en in je eigen iCloud.\n\nStandr is gemaakt in Nederland voor Nederlandse huishoudens en is alleen in het Nederlands. Bedragen zijn een indicatie; de echte afrekening hangt af van je leverancier.\n\nMeer apps van de ontwikkelaar vind je op lrvdlinden.app.",
                 "promo_nl": "Wat kost je huis per maand? Houd stroom, gas, water en stadsverwarming bij en zie of je bij de jaarafrekening moet bijbetalen of geld terugkrijgt."
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/standr/promo-nl.webp"
+                }
             }
         },
         {
@@ -9509,6 +9514,78 @@
             },
             "history": [
                 {
+                    "version": "0.5.5",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Het statusapparaat is verhuisd naar BackupTools Health: voeg het daar toe. Het oude in BackupTools werkt voorlopig nog en toont een melding. De widget Volgende back-up toont het tijdstip groot en hoe lang het nog duurt klein. De webinterface toont de BackupTools-apps met installatieknoppen.",
+                        "en": "The status device moved to BackupTools Health: add it there. The old one in BackupTools keeps working for now and shows a note. The Next backup widget shows the time big and how long until it small. The web interface shows the BackupTools apps with install buttons."
+                    },
+                    "_src": {
+                        "nl": "Het statusapparaat is verhuisd naar BackupTools Health: voeg het daar toe. Het oude in BackupTools werkt voorlopig nog en toont een melding. De widget Volgende back-up toont het tijdstip groot en hoe lang het nog duurt klein. De webinterface toont de BackupTools-apps met installatieknoppen.",
+                        "en": "The status device moved to BackupTools Health: add it there. The old one in BackupTools keeps working for now and shows a note. The Next backup widget shows the time big and how long until it small. The web interface shows the BackupTools apps with install buttons."
+                    }
+                },
+                {
+                    "version": "0.5.4",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "De app-instellingen tonen installatieknoppen voor BackupTools Health en BackupTools Flows, met hun icoon. Een knop wordt grijs zodra die app is geïnstalleerd.",
+                        "en": "The app settings show install buttons for BackupTools Health and BackupTools Flows, with their icons. A button turns grey once that app is installed."
+                    },
+                    "_src": {
+                        "nl": "De app-instellingen tonen installatieknoppen voor BackupTools Health en BackupTools Flows, met hun icoon. Een knop wordt grijs zodra die app is geïnstalleerd.",
+                        "en": "The app settings show install buttons for BackupTools Health and BackupTools Flows, with their icons. A button turns grey once that app is installed."
+                    }
+                },
+                {
+                    "version": "0.5.3",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Geheugen per taak bij Gezondheid → Systeem toont in welke BackupTools-app elke taak draaide, en toont geen oude taken van vóór de opsplitsing meer. De drie apps overschrijven elkaars cijfers niet meer.",
+                        "en": "Memory per task on Health → System shows which BackupTools app ran each task, and no longer shows old tasks from before the split. The three apps no longer overwrite each other's figures."
+                    },
+                    "_src": {
+                        "nl": "Geheugen per taak bij Gezondheid → Systeem toont in welke BackupTools-app elke taak draaide, en toont geen oude taken van vóór de opsplitsing meer. De drie apps overschrijven elkaars cijfers niet meer.",
+                        "en": "Memory per task on Health → System shows which BackupTools app ran each task, and no longer shows old tasks from before the split. The three apps no longer overwrite each other's figures."
+                    }
+                },
+                {
+                    "version": "0.5.2",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Recente activiteit op het overzicht heeft een knop Alles tonen voor de hele lijst. Een melding over CPU of geheugen zegt nu over welke van de drie BackupTools-apps het ging.",
+                        "en": "Recent activity on the overview has a Show all button for the whole list. A warning about CPU or memory now says which of the three BackupTools apps it was about."
+                    },
+                    "_src": {
+                        "nl": "Recente activiteit op het overzicht heeft een knop Alles tonen voor de hele lijst. Een melding over CPU of geheugen zegt nu over welke van de drie BackupTools-apps het ging.",
+                        "en": "Recent activity on the overview has a Show all button for the whole list. A warning about CPU or memory now says which of the three BackupTools apps it was about."
+                    }
+                },
+                {
+                    "version": "0.5.1",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Als een back-up naar een locatie mislukte en opnieuw wordt geprobeerd, blijft de back-up niet meer tot de volgende keer in het geheugen: elke poging leest hem terug van Homey.",
+                        "en": "When a backup to a location failed and is tried again, the backup no longer stays in memory until the next run: each try reads it back from Homey."
+                    },
+                    "_src": {
+                        "nl": "Als een back-up naar een locatie mislukte en opnieuw wordt geprobeerd, blijft de back-up niet meer tot de volgende keer in het geheugen: elke poging leest hem terug van Homey.",
+                        "en": "When a backup to a location failed and is tried again, the backup no longer stays in memory until the next run: each try reads it back from Homey."
+                    }
+                },
+                {
+                    "version": "0.5.0",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "BackupTools is nu opgesplitst in drie apps, zodat een zware controle de back-up-app niet meer over de geheugengrens van Homey kan duwen. BackupTools houdt back-ups, herstel, snapshots, locaties en de webinterface. De controleronde (apparaten, batterijen, geheugen, CPU, updates) is verhuisd naar BackupTools Health, en kapotte Flows, reparatie, verwijzingen, Flow-geschiedenis, sjablonen en variabelen naar BackupTools Flows. Hun Flow-kaarten en widgets zijn meeverhuisd: Flows en dashboards die ze gebruiken hebben de kaart of widget uit de nieuwe app nodig. De webinterface en de telefoon-apps werken zoals voorheen.",
+                        "en": "BackupTools is now split into three apps, so a heavy check can no longer push the backup app over Homey's memory limit. BackupTools keeps backups, restore, snapshots, locations and the web interface. The check round (devices, batteries, memory, CPU, updates) moved to BackupTools Health, and broken Flows, repair, references, Flow history, templates and variables moved to BackupTools Flows. Their Flow cards and widgets moved along: Flows and dashboards that use them need the card or widget from the new app. The web interface and the phone apps keep working as before."
+                    },
+                    "_src": {
+                        "nl": "BackupTools is nu opgesplitst in drie apps, zodat een zware controle de back-up-app niet meer over de geheugengrens van Homey kan duwen. BackupTools houdt back-ups, herstel, snapshots, locaties en de webinterface. De controleronde (apparaten, batterijen, geheugen, CPU, updates) is verhuisd naar BackupTools Health, en kapotte Flows, reparatie, verwijzingen, Flow-geschiedenis, sjablonen en variabelen naar BackupTools Flows. Hun Flow-kaarten en widgets zijn meeverhuisd: Flows en dashboards die ze gebruiken hebben de kaart of widget uit de nieuwe app nodig. De webinterface en de telefoon-apps werken zoals voorheen.",
+                        "en": "BackupTools is now split into three apps, so a heavy check can no longer push the backup app over Homey's memory limit. BackupTools keeps backups, restore, snapshots, locations and the web interface. The check round (devices, batteries, memory, CPU, updates) moved to BackupTools Health, and broken Flows, repair, references, Flow history, templates and variables moved to BackupTools Flows. Their Flow cards and widgets moved along: Flows and dashboards that use them need the card or widget from the new app. The web interface and the phone apps keep working as before."
+                    }
+                },
+                {
                     "version": "0.4.21",
                     "date": "2026-12-26",
                     "notes": {
@@ -9555,78 +9632,6 @@
                         "nl": "Met een eigen naampatroon voor back-ups krijgt de ZIP met Flow-bestanden nu dezelfde naam als zijn back-up plus -flows. Ook deze ZIP's worden opgeruimd zoals andere exports.",
                         "en": "With your own name pattern for backups, the ZIP with Flow files now gets the same name as its backup plus -flows. These ZIPs are also cleaned up like other exports."
                     }
-                },
-                {
-                    "version": "0.4.17",
-                    "date": "2026-12-25",
-                    "notes": {
-                        "nl": "Nieuw, optioneel: een eigen naampatroon voor back-ups, bijvoorbeeld my_backup_homey_YYYY_MM_DD-HH-mm_ss. Het geldt voor elke nieuwe back-up op elke locatie. De Android-downloadknop in de app-instellingen heeft geen grijze achtergrond meer op iPhone en Android.",
-                        "en": "New, optional: your own file name pattern for backups, for example my_backup_homey_YYYY_MM_DD-HH-mm_ss. It applies to every new backup on every location. The Android download button in the app settings no longer shows a grey background on iPhone and Android."
-                    },
-                    "_src": {
-                        "nl": "Nieuw, optioneel: een eigen naampatroon voor back-ups, bijvoorbeeld my_backup_homey_YYYY_MM_DD-HH-mm_ss. Het geldt voor elke nieuwe back-up op elke locatie. De Android-downloadknop in de app-instellingen heeft geen grijze achtergrond meer op iPhone en Android.",
-                        "en": "New, optional: your own file name pattern for backups, for example my_backup_homey_YYYY_MM_DD-HH-mm_ss. It applies to every new backup on every location. The Android download button in the app settings no longer shows a grey background on iPhone and Android."
-                    }
-                },
-                {
-                    "version": "0.4.16",
-                    "date": "2026-12-24",
-                    "notes": {
-                        "nl": "De Flow-kaart die controleert op stille apparaten en lege batterijen werkt weer direct nadat Homey een drukke CPU meldt. Tijdens een back-up zegt hij nu dat je het daarna opnieuw kunt proberen.",
-                        "en": "The Flow card that checks for silent devices and empty batteries works again right after Homey reports a busy CPU. During a backup it now tells you to try again afterwards."
-                    },
-                    "_src": {
-                        "nl": "De Flow-kaart die controleert op stille apparaten en lege batterijen werkt weer direct nadat Homey een drukke CPU meldt. Tijdens een back-up zegt hij nu dat je het daarna opnieuw kunt proberen.",
-                        "en": "The Flow card that checks for silent devices and empty batteries works again right after Homey reports a busy CPU. During a backup it now tells you to try again afterwards."
-                    }
-                },
-                {
-                    "version": "0.4.15",
-                    "date": "2026-12-24",
-                    "notes": {
-                        "nl": "Insights-export: één maand, alles ouder dan een aantal dagen, of meerdere apps tegelijk; de geëxporteerde logs kun je daarna leegmaken. Gezondheid: markeer een apparaat of een uitgezette app als OK. Snapshots: één uitsluitlijst voor alle snapshots. Geheugengebruik per taak en een lagere piek tijdens een back-up. De knop om de link te kopiëren werkt weer op iPad.",
-                        "en": "Insights export: one month, everything older than a number of days, or several apps at once; optionally empty the exported logs. Health: mark a device or a switched-off app as OK. Snapshots: one exclusion list for all snapshots. Memory use per task and a lower peak during a backup. The copy-link button works again on iPad."
-                    },
-                    "_src": {
-                        "nl": "Insights-export: één maand, alles ouder dan een aantal dagen, of meerdere apps tegelijk; de geëxporteerde logs kun je daarna leegmaken. Gezondheid: markeer een apparaat of een uitgezette app als OK. Snapshots: één uitsluitlijst voor alle snapshots. Geheugengebruik per taak en een lagere piek tijdens een back-up. De knop om de link te kopiëren werkt weer op iPad.",
-                        "en": "Insights export: one month, everything older than a number of days, or several apps at once; optionally empty the exported logs. Health: mark a device or a switched-off app as OK. Snapshots: one exclusion list for all snapshots. Memory use per task and a lower peak during a backup. The copy-link button works again on iPad."
-                    }
-                },
-                {
-                    "version": "0.4.14",
-                    "date": "2026-12-24",
-                    "notes": {
-                        "nl": "BackupTools kan niet meer worden geïnstalleerd op een Homey of Homey Pro van 2016 tot 2019. Die modellen hebben geen API-sleutels, dus BackupTools kon daar niets terugzetten of repareren. De app draait op Homey Pro (2023 en 2026), Homey Pro mini en Homey Self-Hosted Server.",
-                        "en": "BackupTools can no longer be installed on a Homey or Homey Pro from 2016 to 2019. Those models have no API keys, so BackupTools could not restore or repair anything there. It runs on Homey Pro (2023 and 2026), Homey Pro mini and Homey Self-Hosted Server."
-                    },
-                    "_src": {
-                        "nl": "BackupTools kan niet meer worden geïnstalleerd op een Homey of Homey Pro van 2016 tot 2019. Die modellen hebben geen API-sleutels, dus BackupTools kon daar niets terugzetten of repareren. De app draait op Homey Pro (2023 en 2026), Homey Pro mini en Homey Self-Hosted Server.",
-                        "en": "BackupTools can no longer be installed on a Homey or Homey Pro from 2016 to 2019. Those models have no API keys, so BackupTools could not restore or repair anything there. It runs on Homey Pro (2023 and 2026), Homey Pro mini and Homey Self-Hosted Server."
-                    }
-                },
-                {
-                    "version": "0.4.13",
-                    "date": "2026-12-24",
-                    "notes": {
-                        "nl": "De grafiek Back-ups per dag op het Overzicht zet elke back-up nu op zijn eigen dag. Eerder werd een drukke week over de hele grafiek uitgesmeerd, waardoor 7, 14 en 30 dagen er hetzelfde uitzagen.",
-                        "en": "The Backups per day chart on the Overview now places every backup on its own day. Before, a busy week was spread over the whole chart, so 7, 14 and 30 days looked the same."
-                    },
-                    "_src": {
-                        "nl": "De grafiek Back-ups per dag op het Overzicht zet elke back-up nu op zijn eigen dag. Eerder werd een drukke week over de hele grafiek uitgesmeerd, waardoor 7, 14 en 30 dagen er hetzelfde uitzagen.",
-                        "en": "The Backups per day chart on the Overview now places every backup on its own day. Before, a busy week was spread over the whole chart, so 7, 14 and 30 days looked the same."
-                    }
-                },
-                {
-                    "version": "0.4.12",
-                    "date": "2026-12-22",
-                    "notes": {
-                        "nl": "In het app-overzicht telt een uitgeschakelde app nu alleen als probleem zolang een apparaat, Flow of widget hem nog gebruikt. Uit en nergens gebruikt telt als ongebruikt, en het filter Ongebruikt toont nu elke app die het telt.",
-                        "en": "In the app overview, a switched-off app now only counts as a problem while a device, Flow or widget still uses it. Switched off and used nowhere counts as unused, and the Unused filter now shows every app it counts."
-                    },
-                    "_src": {
-                        "nl": "In het app-overzicht telt een uitgeschakelde app nu alleen als probleem zolang een apparaat, Flow of widget hem nog gebruikt. Uit en nergens gebruikt telt als ongebruikt, en het filter Ongebruikt toont nu elke app die het telt.",
-                        "en": "In the app overview, a switched-off app now only counts as a problem while a device, Flow or widget still uses it. Switched off and used nowhere counts as unused, and the Unused filter now shows every app it counts."
-                    }
                 }
             ],
             "added": "2026-12-18",
@@ -9640,8 +9645,8 @@
                             "en": "Backup location"
                         },
                         "class": "other",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/drivers/location/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/drivers/location/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/drivers/location/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/drivers/location/assets/icon.svg"
                     },
                     {
                         "id": "status",
@@ -9650,8 +9655,8 @@
                             "en": "BackupTools status"
                         },
                         "class": "sensor",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/drivers/status/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/drivers/status/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/drivers/status/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/drivers/status/assets/icon.svg"
                     }
                 ],
                 "widgets": [
@@ -9661,62 +9666,8 @@
                             "nl": "Back-upstatus",
                             "en": "Backup status"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/backup_status/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/backup_status/preview-dark.png"
-                    },
-                    {
-                        "id": "batteries",
-                        "name": {
-                            "nl": "Batterijen",
-                            "en": "Batteries"
-                        },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/batteries/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/batteries/preview-dark.png"
-                    },
-                    {
-                        "id": "broken_flows",
-                        "name": {
-                            "nl": "Kapotte Flows",
-                            "en": "Broken Flows"
-                        },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/broken_flows/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/broken_flows/preview-dark.png"
-                    },
-                    {
-                        "id": "changes_today",
-                        "name": {
-                            "nl": "Wijzigingen vandaag",
-                            "en": "Changes today"
-                        },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/changes_today/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/changes_today/preview-dark.png"
-                    },
-                    {
-                        "id": "cpu",
-                        "name": {
-                            "nl": "Apps met de meeste CPU",
-                            "en": "Apps with the most CPU"
-                        },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/cpu/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/cpu/preview-dark.png"
-                    },
-                    {
-                        "id": "health_list",
-                        "name": {
-                            "nl": "Stille apparaten & batterijen",
-                            "en": "Silent devices & batteries"
-                        },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/health_list/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/health_list/preview-dark.png"
-                    },
-                    {
-                        "id": "health_score",
-                        "name": {
-                            "nl": "Gezondheidsscore",
-                            "en": "Health score"
-                        },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/health_score/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/health_score/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/backup_status/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/backup_status/preview-dark.png"
                     },
                     {
                         "id": "house_check",
@@ -9724,8 +9675,8 @@
                             "nl": "Huis-check",
                             "en": "House check"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/house_check/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/house_check/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/house_check/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/house_check/preview-dark.png"
                     },
                     {
                         "id": "locations",
@@ -9733,17 +9684,8 @@
                             "nl": "Back-uplocaties",
                             "en": "Backup locations"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/locations/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/locations/preview-dark.png"
-                    },
-                    {
-                        "id": "new_devices",
-                        "name": {
-                            "nl": "Nieuwe apparaten",
-                            "en": "New devices"
-                        },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/new_devices/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/new_devices/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/locations/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/locations/preview-dark.png"
                     },
                     {
                         "id": "next_backup",
@@ -9751,8 +9693,8 @@
                             "nl": "Volgende back-up",
                             "en": "Next backup"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/next_backup/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/next_backup/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/next_backup/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/next_backup/preview-dark.png"
                     },
                     {
                         "id": "snapshot_buttons",
@@ -9760,17 +9702,8 @@
                             "nl": "Snapshot-knoppen",
                             "en": "Snapshot buttons"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/snapshot_buttons/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/snapshot_buttons/preview-dark.png"
-                    },
-                    {
-                        "id": "system",
-                        "name": {
-                            "nl": "Geheugen en opslag",
-                            "en": "Memory and storage"
-                        },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/system/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/system/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/snapshot_buttons/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/snapshot_buttons/preview-dark.png"
                     },
                     {
                         "id": "test_mode",
@@ -9778,8 +9711,8 @@
                             "nl": "Testmodus",
                             "en": "Test mode"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/test_mode/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/test_mode/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/test_mode/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/test_mode/preview-dark.png"
                     },
                     {
                         "id": "timeline",
@@ -9787,8 +9720,8 @@
                             "nl": "Tijdlijn",
                             "en": "Timeline"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/timeline/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/timeline/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/timeline/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/timeline/preview-dark.png"
                     },
                     {
                         "id": "undo",
@@ -9796,26 +9729,12 @@
                             "nl": "Ongedaan maken",
                             "en": "Undo"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/undo/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/49/fd42bd62-d49a-491e-a910-1f3ea585f0aa/widgets/undo/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/undo/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/55/b994c604-a965-454c-92f9-39de8f69daa5/widgets/undo/preview-dark.png"
                     }
                 ],
                 "flow": {
                     "triggers": [
-                        {
-                            "id": "app_cpu_high",
-                            "title": {
-                                "nl": "Een app gebruikt veel CPU",
-                                "en": "An app uses a lot of CPU"
-                            }
-                        },
-                        {
-                            "id": "app_devices_silent",
-                            "title": {
-                                "nl": "Apparaten van een app zijn stil",
-                                "en": "Devices of one app stopped working"
-                            }
-                        },
                         {
                             "id": "backup_completed",
                             "title": {
@@ -9835,111 +9754,6 @@
                             "title": {
                                 "nl": "Een back-up naar een locatie is mislukt",
                                 "en": "A backup to a location failed"
-                            }
-                        },
-                        {
-                            "id": "battery_low",
-                            "title": {
-                                "nl": "Een batterij is bijna leeg",
-                                "en": "A battery is running low"
-                            }
-                        },
-                        {
-                            "id": "battery_replaced",
-                            "title": {
-                                "nl": "Er is een batterij vervangen",
-                                "en": "A battery was replaced"
-                            }
-                        },
-                        {
-                            "id": "broken_flows_found",
-                            "title": {
-                                "nl": "Er zijn kapotte Flows gevonden",
-                                "en": "Broken Flows were found"
-                            }
-                        },
-                        {
-                            "id": "broken_variable_found",
-                            "title": {
-                                "nl": "Een Flow heeft een kapotte variabele",
-                                "en": "A Flow has a broken variable"
-                            }
-                        },
-                        {
-                            "id": "daily_changes",
-                            "title": {
-                                "nl": "Wijzigingen van vandaag gevonden",
-                                "en": "Changes found today"
-                            }
-                        },
-                        {
-                            "id": "device_added",
-                            "title": {
-                                "nl": "Er is een nieuw apparaat toegevoegd",
-                                "en": "A new device was added"
-                            }
-                        },
-                        {
-                            "id": "device_available",
-                            "title": {
-                                "nl": "Een apparaat is weer bereikbaar",
-                                "en": "A device is available again"
-                            }
-                        },
-                        {
-                            "id": "device_back_online",
-                            "title": {
-                                "nl": "Een apparaat meldt zich weer",
-                                "en": "A device is reporting again"
-                            }
-                        },
-                        {
-                            "id": "device_deleted",
-                            "title": {
-                                "nl": "Een apparaat is verwijderd",
-                                "en": "A device was deleted"
-                            }
-                        },
-                        {
-                            "id": "device_unavailable",
-                            "title": {
-                                "nl": "Een apparaat wordt onbereikbaar",
-                                "en": "A device becomes unavailable"
-                            }
-                        },
-                        {
-                            "id": "device_went_silent",
-                            "title": {
-                                "nl": "Een apparaat meldt niets meer",
-                                "en": "A device stopped reporting"
-                            }
-                        },
-                        {
-                            "id": "flow_became_broken",
-                            "title": {
-                                "nl": "Een Flow is kapot gegaan",
-                                "en": "A Flow became broken"
-                            }
-                        },
-                        {
-                            "id": "flow_changed",
-                            "title": {
-                                "nl": "Een Flow is toegevoegd, gewijzigd of verwijderd",
-                                "en": "A Flow was added, changed or deleted"
-                            }
-                        },
-                        {
-                            "id": "flow_works_again",
-                            "title": {
-                                "nl": "Een Flow werkt weer",
-                                "en": "A Flow works again"
-                            }
-                        },
-                        {
-                            "id": "health_score_changed",
-                            "title": {
-                                "nl": "De gezondheidsscore is veranderd",
-                                "en": "The health score changed"
                             }
                         },
                         {
@@ -9964,13 +9778,6 @@
                             }
                         },
                         {
-                            "id": "memory_low",
-                            "title": {
-                                "nl": "Homey heeft weinig vrij geheugen",
-                                "en": "Homey is low on memory"
-                            }
-                        },
-                        {
                             "id": "restore_completed",
                             "title": {
                                 "nl": "Een herstel is voltooid",
@@ -9992,20 +9799,6 @@
                             }
                         },
                         {
-                            "id": "storage_low",
-                            "title": {
-                                "nl": "Homey heeft weinig vrije opslag",
-                                "en": "Homey is low on storage"
-                            }
-                        },
-                        {
-                            "id": "update_detected",
-                            "title": {
-                                "nl": "Homey of een app is bijgewerkt",
-                                "en": "Homey or an app was updated"
-                            }
-                        },
-                        {
                             "id": "location_backup_done",
                             "title": {
                                 "nl": "Een back-up naar deze locatie is gelukt",
@@ -10021,34 +9814,6 @@
                         }
                     ],
                     "conditions": [
-                        {
-                            "id": "app_cpu_above",
-                            "title": {
-                                "nl": "Een app gebruikt meer dan … CPU",
-                                "en": "An app uses more than … CPU"
-                            }
-                        },
-                        {
-                            "id": "device_is_silent",
-                            "title": {
-                                "nl": "Apparaat is stil",
-                                "en": "Device is silent"
-                            }
-                        },
-                        {
-                            "id": "has_silent_devices",
-                            "title": {
-                                "nl": "Er zijn stille apparaten",
-                                "en": "There are silent devices"
-                            }
-                        },
-                        {
-                            "id": "health_score_below",
-                            "title": {
-                                "nl": "De gezondheidsscore is lager dan…",
-                                "en": "The health score is lower than…"
-                            }
-                        },
                         {
                             "id": "last_backup_location_ok",
                             "title": {
@@ -10071,24 +9836,10 @@
                             }
                         },
                         {
-                            "id": "memory_below",
-                            "title": {
-                                "nl": "Vrij geheugen is lager dan…",
-                                "en": "Free memory is lower than…"
-                            }
-                        },
-                        {
                             "id": "snapshot_exists",
                             "title": {
                                 "nl": "Snapshot bestaat",
                                 "en": "Snapshot exists"
-                            }
-                        },
-                        {
-                            "id": "storage_below",
-                            "title": {
-                                "nl": "Vrije opslag is lager dan…",
-                                "en": "Free storage is lower than…"
                             }
                         },
                         {
@@ -10112,34 +9863,6 @@
                             "title": {
                                 "nl": "Annuleer een gepland terugzetten",
                                 "en": "Cancel a planned restore"
-                            }
-                        },
-                        {
-                            "id": "check_broken_flows",
-                            "title": {
-                                "nl": "Controleer op kapotte Flows",
-                                "en": "Check for broken Flows"
-                            }
-                        },
-                        {
-                            "id": "check_broken_flows_simple",
-                            "title": {
-                                "nl": "Controleer op kapotte Flows",
-                                "en": "Check for broken Flows"
-                            }
-                        },
-                        {
-                            "id": "check_health",
-                            "title": {
-                                "nl": "Controleer op stille apparaten en lege batterijen",
-                                "en": "Check for silent devices and low batteries"
-                            }
-                        },
-                        {
-                            "id": "check_health_simple",
-                            "title": {
-                                "nl": "Controleer op stille apparaten en lege batterijen",
-                                "en": "Check for silent devices and low batteries"
                             }
                         },
                         {
@@ -10241,38 +9964,10 @@
                             }
                         },
                         {
-                            "id": "flow_maintenance",
-                            "title": {
-                                "nl": "Flows controleren op onderhoud",
-                                "en": "Check Flows for maintenance"
-                            }
-                        },
-                        {
-                            "id": "flow_maintenance_simple",
-                            "title": {
-                                "nl": "Flows controleren op onderhoud",
-                                "en": "Check Flows for maintenance"
-                            }
-                        },
-                        {
-                            "id": "get_system",
-                            "title": {
-                                "nl": "Homey-systeemwaarden ophalen",
-                                "en": "Read Homey system values"
-                            }
-                        },
-                        {
                             "id": "heartbeat",
                             "title": {
                                 "nl": "Flow leeft",
                                 "en": "Flow is alive"
-                            }
-                        },
-                        {
-                            "id": "report_changes",
-                            "title": {
-                                "nl": "Wijzigingen sinds het laatste dagoverzicht ophalen",
-                                "en": "Get changes since the last daily report"
                             }
                         },
                         {
@@ -10308,13 +10003,6 @@
                             "title": {
                                 "nl": "Bewaar alle variabelen als snapshot",
                                 "en": "Save all variables as a snapshot"
-                            }
-                        },
-                        {
-                            "id": "send_status_report",
-                            "title": {
-                                "nl": "Stuur een statusrapport als melding",
-                                "en": "Send a status report as notification"
                             }
                         },
                         {
@@ -10376,8 +10064,562 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
-                "test": "0.4.21"
+                "test": "0.5.5"
             }
+        },
+        {
+            "id": "homey-health",
+            "name": "BackupTools Health",
+            "section": "homey",
+            "status": "beta",
+            "bundleId": "app.lrvdlinden.backuptools.health",
+            "description": {
+                "nl": "Houdt apparaten, batterijen en het geheugen van je Homey in de gaten.",
+                "en": "Keeps an eye on devices, batteries and your Homey’s memory."
+            },
+            "links": {
+                "homey": "https://homey.app/nl-nl/app/app.lrvdlinden.backuptools.health/BackupTools-Health/test/",
+                "homeyTest": "https://homey.app/nl-nl/app/app.lrvdlinden.backuptools.health/BackupTools-Health/test/"
+            },
+            "history": [
+                {
+                    "version": "0.5.5",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Het statusapparaat is verhuisd naar BackupTools Health: voeg het daar toe. Het oude in BackupTools werkt voorlopig nog en toont een melding. De widget Volgende back-up toont het tijdstip groot en hoe lang het nog duurt klein. De webinterface toont de BackupTools-apps met installatieknoppen.",
+                        "en": "The status device moved to BackupTools Health: add it there. The old one in BackupTools keeps working for now and shows a note. The Next backup widget shows the time big and how long until it small. The web interface shows the BackupTools apps with install buttons."
+                    },
+                    "_src": {
+                        "nl": "Het statusapparaat is verhuisd naar BackupTools Health: voeg het daar toe. Het oude in BackupTools werkt voorlopig nog en toont een melding. De widget Volgende back-up toont het tijdstip groot en hoe lang het nog duurt klein. De webinterface toont de BackupTools-apps met installatieknoppen.",
+                        "en": "The status device moved to BackupTools Health: add it there. The old one in BackupTools keeps working for now and shows a note. The Next backup widget shows the time big and how long until it small. The web interface shows the BackupTools apps with install buttons."
+                    }
+                },
+                {
+                    "version": "0.5.4",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "De app-instellingen tonen installatieknoppen voor BackupTools Health en BackupTools Flows, met hun icoon. Een knop wordt grijs zodra die app is geïnstalleerd.",
+                        "en": "The app settings show install buttons for BackupTools Health and BackupTools Flows, with their icons. A button turns grey once that app is installed."
+                    },
+                    "_src": {
+                        "nl": "De app-instellingen tonen installatieknoppen voor BackupTools Health en BackupTools Flows, met hun icoon. Een knop wordt grijs zodra die app is geïnstalleerd.",
+                        "en": "The app settings show install buttons for BackupTools Health and BackupTools Flows, with their icons. A button turns grey once that app is installed."
+                    }
+                },
+                {
+                    "version": "0.5.3",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Geheugen per taak bij Gezondheid → Systeem toont in welke BackupTools-app elke taak draaide, en toont geen oude taken van vóór de opsplitsing meer. De drie apps overschrijven elkaars cijfers niet meer.",
+                        "en": "Memory per task on Health → System shows which BackupTools app ran each task, and no longer shows old tasks from before the split. The three apps no longer overwrite each other's figures."
+                    },
+                    "_src": {
+                        "nl": "Geheugen per taak bij Gezondheid → Systeem toont in welke BackupTools-app elke taak draaide, en toont geen oude taken van vóór de opsplitsing meer. De drie apps overschrijven elkaars cijfers niet meer.",
+                        "en": "Memory per task on Health → System shows which BackupTools app ran each task, and no longer shows old tasks from before the split. The three apps no longer overwrite each other's figures."
+                    }
+                },
+                {
+                    "version": "0.5.2",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Recente activiteit op het overzicht heeft een knop Alles tonen voor de hele lijst. Een melding over CPU of geheugen zegt nu over welke van de drie BackupTools-apps het ging.",
+                        "en": "Recent activity on the overview has a Show all button for the whole list. A warning about CPU or memory now says which of the three BackupTools apps it was about."
+                    },
+                    "_src": {
+                        "nl": "Recente activiteit op het overzicht heeft een knop Alles tonen voor de hele lijst. Een melding over CPU of geheugen zegt nu over welke van de drie BackupTools-apps het ging.",
+                        "en": "Recent activity on the overview has a Show all button for the whole list. A warning about CPU or memory now says which of the three BackupTools apps it was about."
+                    }
+                },
+                {
+                    "version": "0.5.0",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Eerste versie: de controleronde van BackupTools (apparaten, batterijen, geheugen, CPU, updates) draait nu in een eigen app, met de Flow-kaarten en widgets daarvan.",
+                        "en": "First version: the check round of BackupTools (devices, batteries, memory, CPU, updates) now runs in its own app, with its Flow cards and widgets."
+                    },
+                    "_src": {
+                        "nl": "Eerste versie: de controleronde van BackupTools (apparaten, batterijen, geheugen, CPU, updates) draait nu in een eigen app, met de Flow-kaarten en widgets daarvan.",
+                        "en": "First version: the check round of BackupTools (devices, batteries, memory, CPU, updates) now runs in its own app, with its Flow cards and widgets."
+                    }
+                }
+            ],
+            "added": "2026-12-27",
+            "icon": "img/homey-health.svg",
+            "homey": {
+                "drivers": [
+                    {
+                        "id": "status",
+                        "name": {
+                            "nl": "BackupTools-status",
+                            "en": "BackupTools status"
+                        },
+                        "class": "sensor",
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/drivers/status/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/drivers/status/assets/icon.svg"
+                    }
+                ],
+                "widgets": [
+                    {
+                        "id": "batteries",
+                        "name": {
+                            "nl": "Batterijen",
+                            "en": "Batteries"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/batteries/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/batteries/preview-dark.png"
+                    },
+                    {
+                        "id": "cpu",
+                        "name": {
+                            "nl": "Apps met de meeste CPU",
+                            "en": "Apps with the most CPU"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/cpu/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/cpu/preview-dark.png"
+                    },
+                    {
+                        "id": "health_list",
+                        "name": {
+                            "nl": "Stille apparaten & batterijen",
+                            "en": "Silent devices & batteries"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/health_list/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/health_list/preview-dark.png"
+                    },
+                    {
+                        "id": "health_score",
+                        "name": {
+                            "nl": "Gezondheidsscore",
+                            "en": "Health score"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/health_score/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/health_score/preview-dark.png"
+                    },
+                    {
+                        "id": "new_devices",
+                        "name": {
+                            "nl": "Nieuwe apparaten",
+                            "en": "New devices"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/new_devices/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/new_devices/preview-dark.png"
+                    },
+                    {
+                        "id": "system",
+                        "name": {
+                            "nl": "Geheugen en opslag",
+                            "en": "Memory and storage"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/system/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/5/c54b6e6d-10b1-48cd-b257-53f19bef7e91/widgets/system/preview-dark.png"
+                    }
+                ],
+                "flow": {
+                    "triggers": [
+                        {
+                            "id": "app_cpu_high",
+                            "title": {
+                                "nl": "Een app gebruikt veel CPU",
+                                "en": "An app uses a lot of CPU"
+                            }
+                        },
+                        {
+                            "id": "app_devices_silent",
+                            "title": {
+                                "nl": "Apparaten van een app zijn stil",
+                                "en": "Devices of one app stopped working"
+                            }
+                        },
+                        {
+                            "id": "battery_low",
+                            "title": {
+                                "nl": "Een batterij is bijna leeg",
+                                "en": "A battery is running low"
+                            }
+                        },
+                        {
+                            "id": "battery_replaced",
+                            "title": {
+                                "nl": "Er is een batterij vervangen",
+                                "en": "A battery was replaced"
+                            }
+                        },
+                        {
+                            "id": "device_added",
+                            "title": {
+                                "nl": "Er is een nieuw apparaat toegevoegd",
+                                "en": "A new device was added"
+                            }
+                        },
+                        {
+                            "id": "device_available",
+                            "title": {
+                                "nl": "Een apparaat is weer bereikbaar",
+                                "en": "A device is available again"
+                            }
+                        },
+                        {
+                            "id": "device_back_online",
+                            "title": {
+                                "nl": "Een apparaat meldt zich weer",
+                                "en": "A device is reporting again"
+                            }
+                        },
+                        {
+                            "id": "device_deleted",
+                            "title": {
+                                "nl": "Een apparaat is verwijderd",
+                                "en": "A device was deleted"
+                            }
+                        },
+                        {
+                            "id": "device_unavailable",
+                            "title": {
+                                "nl": "Een apparaat wordt onbereikbaar",
+                                "en": "A device becomes unavailable"
+                            }
+                        },
+                        {
+                            "id": "device_went_silent",
+                            "title": {
+                                "nl": "Een apparaat meldt niets meer",
+                                "en": "A device stopped reporting"
+                            }
+                        },
+                        {
+                            "id": "health_score_changed",
+                            "title": {
+                                "nl": "De gezondheidsscore is veranderd",
+                                "en": "The health score changed"
+                            }
+                        },
+                        {
+                            "id": "memory_low",
+                            "title": {
+                                "nl": "Homey heeft weinig vrij geheugen",
+                                "en": "Homey is low on memory"
+                            }
+                        },
+                        {
+                            "id": "storage_low",
+                            "title": {
+                                "nl": "Homey heeft weinig vrije opslag",
+                                "en": "Homey is low on storage"
+                            }
+                        },
+                        {
+                            "id": "update_detected",
+                            "title": {
+                                "nl": "Homey of een app is bijgewerkt",
+                                "en": "Homey or an app was updated"
+                            }
+                        }
+                    ],
+                    "conditions": [
+                        {
+                            "id": "app_cpu_above",
+                            "title": {
+                                "nl": "Een app gebruikt meer dan … CPU",
+                                "en": "An app uses more than … CPU"
+                            }
+                        },
+                        {
+                            "id": "device_is_silent",
+                            "title": {
+                                "nl": "Apparaat is stil",
+                                "en": "Device is silent"
+                            }
+                        },
+                        {
+                            "id": "has_silent_devices",
+                            "title": {
+                                "nl": "Er zijn stille apparaten",
+                                "en": "There are silent devices"
+                            }
+                        },
+                        {
+                            "id": "health_score_below",
+                            "title": {
+                                "nl": "De gezondheidsscore is lager dan…",
+                                "en": "The health score is lower than…"
+                            }
+                        },
+                        {
+                            "id": "memory_below",
+                            "title": {
+                                "nl": "Vrij geheugen is lager dan…",
+                                "en": "Free memory is lower than…"
+                            }
+                        },
+                        {
+                            "id": "storage_below",
+                            "title": {
+                                "nl": "Vrije opslag is lager dan…",
+                                "en": "Free storage is lower than…"
+                            }
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "id": "check_health",
+                            "title": {
+                                "nl": "Controleer op stille apparaten en lege batterijen",
+                                "en": "Check for silent devices and low batteries"
+                            }
+                        },
+                        {
+                            "id": "check_health_simple",
+                            "title": {
+                                "nl": "Controleer op stille apparaten en lege batterijen",
+                                "en": "Check for silent devices and low batteries"
+                            }
+                        },
+                        {
+                            "id": "get_system",
+                            "title": {
+                                "nl": "Homey-systeemwaarden ophalen",
+                                "en": "Read Homey system values"
+                            }
+                        },
+                        {
+                            "id": "send_status_report",
+                            "title": {
+                                "nl": "Stuur een statusrapport als melding",
+                                "en": "Send a status report as notification"
+                            }
+                        }
+                    ]
+                },
+                "platforms": [
+                    "local"
+                ],
+                "compatibility": ">=12.3.0",
+                "color": "#2747E8",
+                "homepage": "https://lrvdlinden.app",
+                "support": "https://community.homey.app/t/app-pro-backuptool/163701",
+                "category": "tools",
+                "test": "0.5.5"
+            }
+        },
+        {
+            "id": "homey-flows",
+            "name": "BackupTools Flows",
+            "section": "homey",
+            "status": "beta",
+            "bundleId": "app.lrvdlinden.backuptools.flows",
+            "description": {
+                "nl": "Vindt kapotte Flows en helpt je ze in een paar minuten te repareren.",
+                "en": "Finds broken Flows and helps you repair them in minutes."
+            },
+            "links": {
+                "homey": "https://homey.app/nl-nl/app/app.lrvdlinden.backuptools.flows/BackupTools-Flows/test/",
+                "homeyTest": "https://homey.app/nl-nl/app/app.lrvdlinden.backuptools.flows/BackupTools-Flows/test/"
+            },
+            "history": [
+                {
+                    "version": "0.5.5",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Het statusapparaat is verhuisd naar BackupTools Health: voeg het daar toe. Het oude in BackupTools werkt voorlopig nog en toont een melding. De widget Volgende back-up toont het tijdstip groot en hoe lang het nog duurt klein. De webinterface toont de BackupTools-apps met installatieknoppen.",
+                        "en": "The status device moved to BackupTools Health: add it there. The old one in BackupTools keeps working for now and shows a note. The Next backup widget shows the time big and how long until it small. The web interface shows the BackupTools apps with install buttons."
+                    },
+                    "_src": {
+                        "nl": "Het statusapparaat is verhuisd naar BackupTools Health: voeg het daar toe. Het oude in BackupTools werkt voorlopig nog en toont een melding. De widget Volgende back-up toont het tijdstip groot en hoe lang het nog duurt klein. De webinterface toont de BackupTools-apps met installatieknoppen.",
+                        "en": "The status device moved to BackupTools Health: add it there. The old one in BackupTools keeps working for now and shows a note. The Next backup widget shows the time big and how long until it small. The web interface shows the BackupTools apps with install buttons."
+                    }
+                },
+                {
+                    "version": "0.5.4",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "De app-instellingen tonen installatieknoppen voor BackupTools Health en BackupTools Flows, met hun icoon. Een knop wordt grijs zodra die app is geïnstalleerd.",
+                        "en": "The app settings show install buttons for BackupTools Health and BackupTools Flows, with their icons. A button turns grey once that app is installed."
+                    },
+                    "_src": {
+                        "nl": "De app-instellingen tonen installatieknoppen voor BackupTools Health en BackupTools Flows, met hun icoon. Een knop wordt grijs zodra die app is geïnstalleerd.",
+                        "en": "The app settings show install buttons for BackupTools Health and BackupTools Flows, with their icons. A button turns grey once that app is installed."
+                    }
+                },
+                {
+                    "version": "0.5.3",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Geheugen per taak bij Gezondheid → Systeem toont in welke BackupTools-app elke taak draaide, en toont geen oude taken van vóór de opsplitsing meer. De drie apps overschrijven elkaars cijfers niet meer.",
+                        "en": "Memory per task on Health → System shows which BackupTools app ran each task, and no longer shows old tasks from before the split. The three apps no longer overwrite each other's figures."
+                    },
+                    "_src": {
+                        "nl": "Geheugen per taak bij Gezondheid → Systeem toont in welke BackupTools-app elke taak draaide, en toont geen oude taken van vóór de opsplitsing meer. De drie apps overschrijven elkaars cijfers niet meer.",
+                        "en": "Memory per task on Health → System shows which BackupTools app ran each task, and no longer shows old tasks from before the split. The three apps no longer overwrite each other's figures."
+                    }
+                },
+                {
+                    "version": "0.5.2",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Recente activiteit op het overzicht heeft een knop Alles tonen voor de hele lijst. Een melding over CPU of geheugen zegt nu over welke van de drie BackupTools-apps het ging.",
+                        "en": "Recent activity on the overview has a Show all button for the whole list. A warning about CPU or memory now says which of the three BackupTools apps it was about."
+                    },
+                    "_src": {
+                        "nl": "Recente activiteit op het overzicht heeft een knop Alles tonen voor de hele lijst. Een melding over CPU of geheugen zegt nu over welke van de drie BackupTools-apps het ging.",
+                        "en": "Recent activity on the overview has a Show all button for the whole list. A warning about CPU or memory now says which of the three BackupTools apps it was about."
+                    }
+                },
+                {
+                    "version": "0.5.0",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Eerste versie: het Flow-deel van BackupTools (kapotte Flows, reparatie, verwijzingen, Flow-geschiedenis, sjablonen, variabelen) draait nu in een eigen app, met de Flow-kaarten en widgets daarvan.",
+                        "en": "First version: the Flow part of BackupTools (broken Flows, repair, references, Flow history, templates, variables) now runs in its own app, with its Flow cards and widgets."
+                    },
+                    "_src": {
+                        "nl": "Eerste versie: het Flow-deel van BackupTools (kapotte Flows, reparatie, verwijzingen, Flow-geschiedenis, sjablonen, variabelen) draait nu in een eigen app, met de Flow-kaarten en widgets daarvan.",
+                        "en": "First version: the Flow part of BackupTools (broken Flows, repair, references, Flow history, templates, variables) now runs in its own app, with its Flow cards and widgets."
+                    }
+                }
+            ],
+            "added": "2026-12-27",
+            "icon": "img/homey-flows.svg",
+            "homey": {
+                "widgets": [
+                    {
+                        "id": "broken_flows",
+                        "name": {
+                            "nl": "Kapotte Flows",
+                            "en": "Broken Flows"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/5/66b5248e-e25a-4c44-b8f9-4518087d1037/widgets/broken_flows/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/5/66b5248e-e25a-4c44-b8f9-4518087d1037/widgets/broken_flows/preview-dark.png"
+                    },
+                    {
+                        "id": "changes_today",
+                        "name": {
+                            "nl": "Wijzigingen vandaag",
+                            "en": "Changes today"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/5/66b5248e-e25a-4c44-b8f9-4518087d1037/widgets/changes_today/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/5/66b5248e-e25a-4c44-b8f9-4518087d1037/widgets/changes_today/preview-dark.png"
+                    }
+                ],
+                "flow": {
+                    "triggers": [
+                        {
+                            "id": "broken_flows_found",
+                            "title": {
+                                "nl": "Er zijn kapotte Flows gevonden",
+                                "en": "Broken Flows were found"
+                            }
+                        },
+                        {
+                            "id": "broken_variable_found",
+                            "title": {
+                                "nl": "Een Flow heeft een kapotte variabele",
+                                "en": "A Flow has a broken variable"
+                            }
+                        },
+                        {
+                            "id": "daily_changes",
+                            "title": {
+                                "nl": "Wijzigingen van vandaag gevonden",
+                                "en": "Changes found today"
+                            }
+                        },
+                        {
+                            "id": "flow_became_broken",
+                            "title": {
+                                "nl": "Een Flow is kapot gegaan",
+                                "en": "A Flow became broken"
+                            }
+                        },
+                        {
+                            "id": "flow_changed",
+                            "title": {
+                                "nl": "Een Flow is toegevoegd, gewijzigd of verwijderd",
+                                "en": "A Flow was added, changed or deleted"
+                            }
+                        },
+                        {
+                            "id": "flow_works_again",
+                            "title": {
+                                "nl": "Een Flow werkt weer",
+                                "en": "A Flow works again"
+                            }
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "id": "check_broken_flows",
+                            "title": {
+                                "nl": "Controleer op kapotte Flows",
+                                "en": "Check for broken Flows"
+                            }
+                        },
+                        {
+                            "id": "check_broken_flows_simple",
+                            "title": {
+                                "nl": "Controleer op kapotte Flows",
+                                "en": "Check for broken Flows"
+                            }
+                        },
+                        {
+                            "id": "flow_maintenance",
+                            "title": {
+                                "nl": "Flows controleren op onderhoud",
+                                "en": "Check Flows for maintenance"
+                            }
+                        },
+                        {
+                            "id": "flow_maintenance_simple",
+                            "title": {
+                                "nl": "Flows controleren op onderhoud",
+                                "en": "Check Flows for maintenance"
+                            }
+                        },
+                        {
+                            "id": "report_changes",
+                            "title": {
+                                "nl": "Wijzigingen sinds het laatste dagoverzicht ophalen",
+                                "en": "Get changes since the last daily report"
+                            }
+                        }
+                    ]
+                },
+                "platforms": [
+                    "local"
+                ],
+                "compatibility": ">=12.3.0",
+                "color": "#2747E8",
+                "homepage": "https://lrvdlinden.app",
+                "support": "https://community.homey.app/t/app-pro-backuptool/163701",
+                "category": "tools",
+                "test": "0.5.5"
+            }
+        },
+        {
+            "id": "homey-move",
+            "name": "BackupTools Move",
+            "section": "homey",
+            "status": "beta",
+            "bundleId": "app.lrvdlinden.backuptools.move",
+            "description": {
+                "nl": "Verhuist je Flows, zones en variabelen naar een nieuwe Homey.",
+                "en": "Moves your Flows, zones and variables to a new Homey."
+            },
+            "links": {
+                "homey": "https://homey.app/nl-nl/app/app.lrvdlinden.backuptools.move/BackupTools-Move/test/",
+                "homeyTest": "https://homey.app/nl-nl/app/app.lrvdlinden.backuptools.move/BackupTools-Move/test/"
+            },
+            "history": [
+                {
+                    "version": "0.7.0",
+                    "date": "2026-12-27",
+                    "notes": {
+                        "nl": "Eerste versie: stap voor stap verhuizen naar een nieuwe Homey. Zones, variabelen, Flows en Advanced Flows komen mee uit een back-up, nieuwe apparaten worden aan de oude gekoppeld en Flows gaan vanzelf weer aan.",
+                        "en": "First version: move to a new Homey step by step. Zones, variables, Flows and Advanced Flows come along from a backup, new devices are linked to the old ones and Flows switch on again by themselves."
+                    }
+                }
+            ],
+            "added": "2026-12-27",
+            "icon": "img/homey-move.svg"
         }
     ]
 }
