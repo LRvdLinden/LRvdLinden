@@ -2,6 +2,37 @@
     "_uitleg": "Pas dit bestand aan om apps toe te voegen, platformen te wijzigen of de status te veranderen. status: live | beta | dev. section: ios | homey. featured: true zet een live app bovenaan in 'Nieuw en onderweg'. Makkelijker: open beheer.html.",
     "apps": [
         {
+            "id": "app-lrvdlinden-laadvrij",
+            "name": "Laadvrij",
+            "section": "ios",
+            "status": "dev",
+            "featured": true,
+            "added": "2026-12-30",
+            "category": "utilities",
+            "platforms": [
+                "iPhone",
+                "Apple Watch",
+                "Android",
+                "CarPlay",
+                "Android Car"
+            ],
+            "description": {
+                "nl": "Is je openbare laadpaal bezet? Laadvrij geeft een seintje zodra er een plek vrijkomt. Plan ook je reis met laadstops voor jouw auto. Gratis en zonder reclame.",
+                "en": ""
+            },
+            "links": {
+                "website": "https://laadvrij.lrvdlinden.app/"
+            },
+            "history": [],
+            "icon": "img/app-lrvdlinden-laadvrij.webp",
+            "promo": {
+                "image": {
+                    "nl": "app-content/laadvrij/promo-nl.webp"
+                },
+                "show": true
+            }
+        },
+        {
             "id": "jigglr",
             "name": "Jigglr: Mouse Mover",
             "section": "ios",
@@ -73,7 +104,7 @@
             "size": "2,2 MB",
             "languages": "NL",
             "nlOnly": true,
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -383,7 +414,7 @@
             "nlOnly": true,
             "added": "2026-11-08",
             "size": "38,3 MB",
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 4,
             "featured": true,
             "storeShots": {
@@ -1082,7 +1113,7 @@
                     }
                 }
             ],
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 3,
             "promo": {
                 "image": {
@@ -1344,7 +1375,7 @@
                 "nl": "Evenementen en activiteiten in Park Zuidbroek: kinderevents, festivals, thema-avonden en kerstmarkten in Apeldoorn.",
                 "en": "Events and activities in Park Zuidbroek: kids' events, festivals, theme nights and Christmas markets in Apeldoorn."
             },
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 1,
             "size": "23,1 MB",
             "languages": "EN",
@@ -1402,7 +1433,7 @@
                 "nl": "Doorzoek wereldwijd onderzeese kabels met gedetailleerde netwerk- en providerprofielen.",
                 "en": "Browse submarine cables worldwide with detailed network and provider profiles."
             },
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 16,
             "size": "15,3 MB",
             "languages": "EN",
@@ -2112,7 +2143,11 @@
                 "category": "tools",
                 "live": "1.1.8"
             },
-            "added": "2026-10-30"
+            "added": "2026-10-30",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/25/dd36503a-f610-48b6-8184-02420dd5be99/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.weekdot/25/dd36503a-f610-48b6-8184-02420dd5be99/assets/images/large.png"
+            }
         },
         {
             "id": "vlagdagen-be",
@@ -2163,7 +2198,7 @@
                     "nl": "app-content/vlagdagen-be/promo-nl.webp"
                 }
             },
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 1
         },
         {
@@ -2180,7 +2215,7 @@
                 "nl": "Leer schaken op een eenvoudige manier. Met dark mode en verschillende bordthema's.",
                 "en": "Learn chess the easy way. With dark mode and several board themes."
             },
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 5,
             "size": "1,7 MB",
             "languages": "NL + 3",
@@ -2297,7 +2332,7 @@
             "added": "2026-11-13",
             "size": "2,9 MB",
             "languages": "NL + 1",
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2397,7 +2432,7 @@
                     "genre": "Nieuws"
                 }
             },
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2488,7 +2523,7 @@
                     "nl": "app-content/pasr-zakelijk/promo-nl.webp"
                 }
             },
-            "rating": 5.0,
+            "rating": 5,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2601,7 +2636,7 @@
                 },
                 "show": true
             },
-            "rating": 5.0
+            "rating": 5
         },
         {
             "id": "splitr-bon-delen",
@@ -3216,7 +3251,17 @@
                 "category": "internet",
                 "live": "1.1.1"
             },
-            "added": "2026-10-24"
+            "added": "2026-10-24",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.appstoreconnect/5/a0645811-1fbd-4557-8c81-9a54058d03dd/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.appstoreconnect/5/a0645811-1fbd-4557-8c81-9a54058d03dd/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-app-store-connect/promo-nl.webp",
+                    "en": "app-content/homey-app-store-connect/promo-en.webp"
+                }
+            }
         },
         {
             "id": "homey-p2000",
@@ -3583,7 +3628,16 @@
                 "live": "6.2.8"
             },
             "nlOnly": true,
-            "added": "2026-10-24"
+            "added": "2026-10-24",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/209/58da9d18-aa70-4291-9764-9b845557bcc7/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.p2000/209/58da9d18-aa70-4291-9764-9b845557bcc7/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-p2000/promo-nl.webp"
+                }
+            }
         },
         {
             "id": "homey-nlalert-widget",
@@ -3774,7 +3828,16 @@
                 "live": "1.0.4"
             },
             "nlOnly": true,
-            "added": "2026-10-24"
+            "added": "2026-10-24",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.nlalert-widget/24/5bf7fbe9-5419-4cab-9349-5600ce5c1f6a/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.nlalert-widget/24/5bf7fbe9-5419-4cab-9349-5600ce5c1f6a/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-nl-alert/promo-nl.webp"
+                }
+            }
         },
         {
             "id": "homey-burgernet",
@@ -3874,7 +3937,16 @@
                 "live": "2.0.0"
             },
             "nlOnly": true,
-            "added": "2026-10-24"
+            "added": "2026-10-24",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.burgernet/1/19c04253-9c56-4835-b5a3-14ed0acbcd35/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.burgernet/1/19c04253-9c56-4835-b5a3-14ed0acbcd35/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-burgernet/promo-nl.webp"
+                }
+            }
         },
         {
             "id": "homey-vermist",
@@ -3990,7 +4062,16 @@
                 "live": "2.0.0"
             },
             "nlOnly": true,
-            "added": "2026-10-24"
+            "added": "2026-10-24",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.vermist/1/6e70f210-8a23-4bdc-9df9-e7f5c087f42c/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.vermist/1/6e70f210-8a23-4bdc-9df9-e7f5c087f42c/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-vermiste-personen/promo-nl.webp"
+                }
+            }
         },
         {
             "id": "homey-lifeliner",
@@ -4006,7 +4087,7 @@
             "links": {
                 "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.lifeliner/"
             },
-            "rating": 5.0,
+            "rating": 5,
             "history": [
                 {
                     "version": "6.1.4",
@@ -4329,7 +4410,16 @@
                 "live": "6.1.4"
             },
             "nlOnly": true,
-            "added": "2026-10-24"
+            "added": "2026-10-24",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.lifeliner/105/a1eec722-26ff-4fa3-99b7-919e3b621e8f/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.lifeliner/105/a1eec722-26ff-4fa3-99b7-919e3b621e8f/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-lifeliner/promo-nl.webp"
+                }
+            }
         },
         {
             "id": "homey-knmi-weerwaarschuwing",
@@ -4345,7 +4435,7 @@
             "links": {
                 "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.knmi-weerwaarschuwing/"
             },
-            "rating": 5.0,
+            "rating": 5,
             "history": [
                 {
                     "version": "4.3.8",
@@ -5345,7 +5435,16 @@
                 "live": "4.3.8"
             },
             "nlOnly": true,
-            "added": "2026-10-24"
+            "added": "2026-10-24",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/119/33ca6e79-d97b-4fc5-b308-966efb777f25/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.knmi-weerwaarschuwing/119/33ca6e79-d97b-4fc5-b308-966efb777f25/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-knmi/promo-nl.webp"
+                }
+            }
         },
         {
             "id": "homey-kmi",
@@ -6363,7 +6462,16 @@
                 "live": "3.0.2"
             },
             "nlOnly": true,
-            "added": "2026-10-24"
+            "added": "2026-10-24",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.KMI/42/316f5217-4fd6-416a-9597-d11b85d659be/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-kmi/promo-nl.webp"
+                }
+            }
         },
         {
             "id": "homey-postnl",
@@ -6704,7 +6812,16 @@
                 "live": "1.3.1"
             },
             "nlOnly": true,
-            "added": "2026-10-24"
+            "added": "2026-10-24",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.postnl/49/5682538b-362e-487a-8440-db3060526e63/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.postnl/49/5682538b-362e-487a-8440-db3060526e63/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-postnl/promo-nl.webp"
+                }
+            }
         },
         {
             "id": "homey-birthdays",
@@ -6925,7 +7042,17 @@
                 "category": "tools",
                 "live": "2.1.6"
             },
-            "added": "2026-10-24"
+            "added": "2026-10-24",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.birthdays/56/d71d52d2-630e-46d2-aa34-fd76b9130fbb/assets/images/xlarge.jpg",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.birthdays/56/d71d52d2-630e-46d2-aa34-fd76b9130fbb/assets/images/large.jpg"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-verjaardagen/promo-nl.webp",
+                    "en": "app-content/homey-verjaardagen/promo-en.webp"
+                }
+            }
         },
         {
             "id": "homey-custom-tokens",
@@ -7769,7 +7896,17 @@
                 "live": "2.1.2",
                 "test": "2.2.0"
             },
-            "added": "2026-10-24"
+            "added": "2026-10-24",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.custom-tokens/22/ef3751bf-4f64-4cb9-9ae0-d8e22bf29d97/assets/images/xlarge.jpg",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.custom-tokens/22/ef3751bf-4f64-4cb9-9ae0-d8e22bf29d97/assets/images/large.jpg"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-custom-logic/promo-nl.webp",
+                    "en": "app-content/homey-custom-logic/promo-en.webp"
+                }
+            }
         },
         {
             "id": "homey-rss-feed-reader",
@@ -7939,7 +8076,17 @@
                 "category": "internet",
                 "live": "1.1.3"
             },
-            "added": "2026-10-24"
+            "added": "2026-10-24",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.rss-feed-reader/10/486341c7-5f48-4928-9d66-478f8746491d/assets/images/xlarge.jpg",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.rss-feed-reader/10/486341c7-5f48-4928-9d66-478f8746491d/assets/images/large.jpg"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-rss-feed-reader/promo-nl.webp",
+                    "en": "app-content/homey-rss-feed-reader/promo-en.webp"
+                }
+            }
         },
         {
             "id": "homey-applehealth",
@@ -8576,7 +8723,17 @@
                 "category": "tools",
                 "live": "1.0.5"
             },
-            "added": "2026-10-24"
+            "added": "2026-10-24",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.applehealth/8/0c8813b8-3576-40e2-ac8f-f6a9e83cbccd/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.applehealth/8/0c8813b8-3576-40e2-ac8f-f6a9e83cbccd/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-apple-health/promo-nl.webp",
+                    "en": "app-content/homey-apple-health/promo-en.webp"
+                }
+            }
         },
         {
             "id": "homey-hyxi-cloud",
@@ -8872,7 +9029,17 @@
                 "category": "energy",
                 "live": "1.1.5"
             },
-            "added": "2026-10-24"
+            "added": "2026-10-24",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.hyxi-cloud/13/a927fb8d-455c-4113-b0b8-6c67cf8d13d4/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.hyxi-cloud/13/a927fb8d-455c-4113-b0b8-6c67cf8d13d4/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-hyxi-cloud/promo-nl.webp",
+                    "en": "app-content/homey-hyxi-cloud/promo-en.webp"
+                }
+            }
         },
         {
             "id": "homey-hyves",
@@ -9244,7 +9411,16 @@
                 "live": "1.0.5"
             },
             "nlOnly": true,
-            "added": "2026-10-24"
+            "added": "2026-10-24",
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/nl.lrvdlinden.hyves/24/df4b29ca-4b68-421c-85fd-87338e800433/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/nl.lrvdlinden.hyves/24/df4b29ca-4b68-421c-85fd-87338e800433/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-hyves/promo-nl.webp"
+                }
+            }
         },
         {
             "id": "homey-butlr",
@@ -9530,6 +9706,16 @@
                 "support": "https://community.homey.app/t/app-pro-butlr/163543",
                 "category": "tools",
                 "live": "1.0.2"
+            },
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/app.lrvdlinden.butlr/3/c7063a92-4909-4bc2-8eed-022b8a53d870/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/app.lrvdlinden.butlr/3/c7063a92-4909-4bc2-8eed-022b8a53d870/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-butlr/promo-nl.webp",
+                    "en": "app-content/homey-butlr/promo-en.webp"
+                }
             }
         },
         {
@@ -10100,6 +10286,16 @@
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
                 "test": "0.7.12"
+            },
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-backuptools/promo-nl.webp",
+                    "en": "app-content/homey-backuptools/promo-en.webp"
+                }
             }
         },
         {
@@ -10558,6 +10754,16 @@
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
                 "test": "0.7.13"
+            },
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-backuptools-health/promo-nl.webp",
+                    "en": "app-content/homey-backuptools-health/promo-en.webp"
+                }
             }
         },
         {
@@ -10812,6 +11018,16 @@
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
                 "test": "0.7.13"
+            },
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/25/23ef6ecb-ab82-4d83-aaaa-6d0b4494b4bc/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/25/23ef6ecb-ab82-4d83-aaaa-6d0b4494b4bc/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-backuptools-flows/promo-nl.webp",
+                    "en": "app-content/homey-backuptools-flows/promo-en.webp"
+                }
             }
         },
         {
@@ -11006,6 +11222,16 @@
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
                 "test": "0.7.12"
+            },
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.move/13/5066af76-2f46-4903-a7d3-6d02ff3e6b23/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.move/13/5066af76-2f46-4903-a7d3-6d02ff3e6b23/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-backuptools-move/promo-nl.webp",
+                    "en": "app-content/homey-backuptools-move/promo-en.webp"
+                }
             }
         },
         {
@@ -11023,6 +11249,30 @@
                 "website": "https://laadvrij.lrvdlinden.app/"
             },
             "history": [
+                {
+                    "version": "1.0.1",
+                    "date": "2026-12-30",
+                    "notes": {
+                        "nl": "Nieuw: meerdere palen als groep, Flowkaarten voor prijs, stekkertype en hoe lang de paal vol is, en widgets voor drukte, prijs vandaag, een groep en een kleine tegel.",
+                        "en": "New: group several charge points, Flow cards for price, connector type and how long it is full, and widgets for busy hours, today’s price, a group and a small tile."
+                    },
+                    "_src": {
+                        "nl": "Nieuw: meerdere palen als groep, Flowkaarten voor prijs, stekkertype en hoe lang de paal vol is, en widgets voor drukte, prijs vandaag, een groep en een kleine tegel.",
+                        "en": "New: group several charge points, Flow cards for price, connector type and how long it is full, and widgets for busy hours, today’s price, a group and a small tile."
+                    }
+                },
+                {
+                    "version": "1.0.0",
+                    "date": "2026-12-30",
+                    "notes": {
+                        "nl": "Eerste release: je openbare laadpaal als apparaat, met Flowkaarten, twee widgets en een seintje zodra er een plek vrijkomt.",
+                        "en": "First release: your public charge point as a device, with Flow cards, two widgets and alerts when a spot becomes free."
+                    },
+                    "_src": {
+                        "nl": "Eerste release: je openbare laadpaal als apparaat, met Flowkaarten, twee widgets en een seintje zodra er een plek vrijkomt.",
+                        "en": "First release: your public charge point as a device, with Flow cards, two widgets and alerts when a spot becomes free."
+                    }
+                },
                 {
                     "version": "0.0.2",
                     "date": "2026-12-30",
@@ -11054,25 +11304,72 @@
             "homey": {
                 "drivers": [
                     {
+                        "id": "gebied",
+                        "name": {
+                            "nl": "Laadpalen in de buurt",
+                            "en": "Charge points nearby"
+                        },
+                        "class": "sensor",
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/drivers/gebied/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/drivers/gebied/assets/icon.svg"
+                    },
+                    {
+                        "id": "groep",
+                        "name": {
+                            "nl": "Laadpleingroep",
+                            "en": "Charge point group"
+                        },
+                        "class": "sensor",
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/drivers/groep/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/drivers/groep/assets/icon.svg"
+                    },
+                    {
                         "id": "laadpaal",
                         "name": {
                             "nl": "Laadpaal",
                             "en": "Charge point"
                         },
                         "class": "sensor",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/3/51f23e69-99af-4502-a7fe-e51c4bc01fe3/drivers/laadpaal/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/3/51f23e69-99af-4502-a7fe-e51c4bc01fe3/drivers/laadpaal/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/drivers/laadpaal/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/drivers/laadpaal/assets/icon.svg"
                     }
                 ],
                 "widgets": [
+                    {
+                        "id": "drukte",
+                        "name": {
+                            "nl": "Verwachte drukte",
+                            "en": "Busy hours"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/widgets/drukte/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/widgets/drukte/preview-dark.png"
+                    },
+                    {
+                        "id": "groep",
+                        "name": {
+                            "nl": "Laadpleingroep",
+                            "en": "Charge point group"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/widgets/groep/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/widgets/groep/preview-dark.png"
+                    },
+                    {
+                        "id": "lijst",
+                        "name": {
+                            "nl": "Laadpalenlijst",
+                            "en": "Charge point list"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/widgets/lijst/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/widgets/lijst/preview-dark.png"
+                    },
                     {
                         "id": "mijn_paal",
                         "name": {
                             "nl": "Mijn laadpaal",
                             "en": "My charge point"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/3/51f23e69-99af-4502-a7fe-e51c4bc01fe3/widgets/mijn_paal/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/3/51f23e69-99af-4502-a7fe-e51c4bc01fe3/widgets/mijn_paal/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/widgets/mijn_paal/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/widgets/mijn_paal/preview-dark.png"
                     },
                     {
                         "id": "palen_kaart",
@@ -11080,17 +11377,77 @@
                             "nl": "Laadpalen in de buurt",
                             "en": "Charge points nearby"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/3/51f23e69-99af-4502-a7fe-e51c4bc01fe3/widgets/palen_kaart/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/3/51f23e69-99af-4502-a7fe-e51c4bc01fe3/widgets/palen_kaart/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/widgets/palen_kaart/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/widgets/palen_kaart/preview-dark.png"
+                    },
+                    {
+                        "id": "prijs",
+                        "name": {
+                            "nl": "Prijs vandaag",
+                            "en": "Price today"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/widgets/prijs/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/widgets/prijs/preview-dark.png"
+                    },
+                    {
+                        "id": "tegel",
+                        "name": {
+                            "nl": "Laadpaaltegel",
+                            "en": "Charge point tile"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/widgets/tegel/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/widgets/tegel/preview-dark.png"
                     }
                 ],
                 "flow": {
                     "triggers": [
                         {
+                            "id": "all_free",
+                            "title": {
+                                "nl": "De laadpaal is helemaal vrij",
+                                "en": "The charge point is completely free"
+                            }
+                        },
+                        {
+                            "id": "area_changed",
+                            "title": {
+                                "nl": "Het aantal vrije laadpalen in de buurt is veranderd",
+                                "en": "The number of free charge points nearby changed"
+                            }
+                        },
+                        {
+                            "id": "area_free",
+                            "title": {
+                                "nl": "Er komt een laadpaal in de buurt vrij",
+                                "en": "A charge point nearby became free"
+                            }
+                        },
+                        {
+                            "id": "area_full",
+                            "title": {
+                                "nl": "Alle laadpalen in de buurt zijn vol",
+                                "en": "All charge points nearby are full"
+                            }
+                        },
+                        {
+                            "id": "area_price_below",
+                            "title": {
+                                "nl": "De laagste prijs in de buurt zakt onder een bedrag",
+                                "en": "The lowest price nearby drops below a value"
+                            }
+                        },
+                        {
                             "id": "charger_full",
                             "title": {
                                 "nl": "De laadpaal is vol",
                                 "en": "The charge point is full"
+                            }
+                        },
+                        {
+                            "id": "cheapest_changed",
+                            "title": {
+                                "nl": "De goedkoopste vrije laadpaal is veranderd",
+                                "en": "The cheapest free charge point changed"
                             }
                         },
                         {
@@ -11108,6 +11465,41 @@
                             }
                         },
                         {
+                            "id": "full_for",
+                            "title": {
+                                "nl": "De laadpaal is al een tijd vol",
+                                "en": "The charge point has been full for a while"
+                            }
+                        },
+                        {
+                            "id": "group_free",
+                            "title": {
+                                "nl": "Er is een paal in de groep vrij",
+                                "en": "A charge point in the group became free"
+                            }
+                        },
+                        {
+                            "id": "group_full",
+                            "title": {
+                                "nl": "Alle palen in de groep zijn vol",
+                                "en": "All charge points in the group are full"
+                            }
+                        },
+                        {
+                            "id": "minute_fee_changed",
+                            "title": {
+                                "nl": "De prijs per minuut is veranderd",
+                                "en": "The price per minute changed"
+                            }
+                        },
+                        {
+                            "id": "price_below",
+                            "title": {
+                                "nl": "De prijs per kWh zakt onder een bedrag",
+                                "en": "The price per kWh drops below a value"
+                            }
+                        },
+                        {
                             "id": "price_changed",
                             "title": {
                                 "nl": "De prijs is veranderd",
@@ -11120,9 +11512,58 @@
                                 "nl": "Er komt een plek vrij",
                                 "en": "A spot became free"
                             }
+                        },
+                        {
+                            "id": "start_fee_changed",
+                            "title": {
+                                "nl": "Het starttarief is veranderd",
+                                "en": "The start fee changed"
+                            }
+                        },
+                        {
+                            "id": "type_free",
+                            "title": {
+                                "nl": "Een stekker van een type komt vrij",
+                                "en": "A connector of a type became free"
+                            }
                         }
                     ],
                     "conditions": [
+                        {
+                            "id": "all_free",
+                            "title": {
+                                "nl": "De laadpaal is !{{|niet}} helemaal vrij",
+                                "en": "The charge point !{{is|is not}} completely free"
+                            }
+                        },
+                        {
+                            "id": "area_is_free",
+                            "title": {
+                                "nl": "!{{Minstens|Minder dan}} een aantal laadpalen in de buurt vrij",
+                                "en": "!{{At least|Fewer than}} a number of charge points nearby are free"
+                            }
+                        },
+                        {
+                            "id": "area_price_lower",
+                            "title": {
+                                "nl": "Laagste prijs in de buurt is !{{lager|niet lager}} dan een bedrag",
+                                "en": "Lowest price nearby is !{{lower|not lower}} than a value"
+                            }
+                        },
+                        {
+                            "id": "full_longer",
+                            "title": {
+                                "nl": "De laadpaal is !{{|niet}} al een tijd vol",
+                                "en": "The charge point has !{{|not}} been full for longer than a while"
+                            }
+                        },
+                        {
+                            "id": "group_is_free",
+                            "title": {
+                                "nl": "!{{Minstens|Minder dan}} een aantal palen in de groep vrij",
+                                "en": "!{{At least|Fewer than}} a number of charge points in the group are free"
+                            }
+                        },
                         {
                             "id": "is_free",
                             "title": {
@@ -11138,6 +11579,41 @@
                             }
                         },
                         {
+                            "id": "minute_fee_lower",
+                            "title": {
+                                "nl": "Prijs per minuut is !{{lager|niet lager}} dan een bedrag",
+                                "en": "Price per minute is !{{lower|not lower}} than a value"
+                            }
+                        },
+                        {
+                            "id": "price_lower",
+                            "title": {
+                                "nl": "Prijs per kWh is !{{lager|niet lager}} dan een bedrag",
+                                "en": "Price per kWh is !{{lower|not lower}} than a value"
+                            }
+                        },
+                        {
+                            "id": "price_varies",
+                            "title": {
+                                "nl": "De prijs wisselt !{{|niet}} in de loop van de dag",
+                                "en": "The price !{{changes|does not change}} during the day"
+                            }
+                        },
+                        {
+                            "id": "start_fee_lower",
+                            "title": {
+                                "nl": "Starttarief is !{{lager|niet lager}} dan een bedrag",
+                                "en": "Start fee is !{{lower|not lower}} than a value"
+                            }
+                        },
+                        {
+                            "id": "type_is_free",
+                            "title": {
+                                "nl": "Een stekker van een type is !{{|niet}} vrij",
+                                "en": "A connector of a type !{{is|is not}} free"
+                            }
+                        },
+                        {
                             "id": "usually_quiet",
                             "title": {
                                 "nl": "Het is op dit uur meestal !{{rustig|druk}}",
@@ -11146,6 +11622,13 @@
                         }
                     ],
                     "actions": [
+                        {
+                            "id": "find_cheapest",
+                            "title": {
+                                "nl": "Zoek de goedkoopste vrije laadpaal",
+                                "en": "Find the cheapest free charge point"
+                            }
+                        },
                         {
                             "id": "find_fast",
                             "title": {
@@ -11158,6 +11641,48 @@
                             "title": {
                                 "nl": "Zoek de dichtstbijzijnde vrije laadpaal",
                                 "en": "Find the nearest free charge point"
+                            }
+                        },
+                        {
+                            "id": "list_free",
+                            "title": {
+                                "nl": "Maak een lijst van vrije laadpalen",
+                                "en": "Make a list of free charge points"
+                            }
+                        },
+                        {
+                            "id": "refresh",
+                            "title": {
+                                "nl": "Ververs de laadpaal nu",
+                                "en": "Refresh the charge point now"
+                            }
+                        },
+                        {
+                            "id": "set_coordinates",
+                            "title": {
+                                "nl": "Zoek rond coördinaten",
+                                "en": "Search around coordinates"
+                            }
+                        },
+                        {
+                            "id": "set_home",
+                            "title": {
+                                "nl": "Zoek rond mijn Homey",
+                                "en": "Search around my Homey"
+                            }
+                        },
+                        {
+                            "id": "set_place",
+                            "title": {
+                                "nl": "Zoek rond een adres",
+                                "en": "Search around an address"
+                            }
+                        },
+                        {
+                            "id": "set_radius",
+                            "title": {
+                                "nl": "Stel de zoekafstand in",
+                                "en": "Set the search distance"
                             }
                         },
                         {
@@ -11184,7 +11709,16 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-laadvrij/164258",
                 "category": "energy",
-                "test": "1.0.0"
+                "test": "1.0.2"
+            },
+            "storeImage": {
+                "xlarge": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/5/0557e960-1c14-4318-9af8-d62716c5852d/assets/images/large.png"
+            },
+            "promo": {
+                "image": {
+                    "nl": "app-content/homey-laadvrij/promo-nl.webp"
+                }
             }
         }
     ]
