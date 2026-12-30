@@ -2393,7 +2393,7 @@
             "languages": "NL",
             "chart": {
                 "nl": {
-                    "rank": 2,
+                    "rank": 14,
                     "genre": "Nieuws"
                 }
             },
@@ -10119,6 +10119,18 @@
             },
             "history": [
                 {
+                    "version": "0.7.13",
+                    "date": "2026-12-30",
+                    "notes": {
+                        "nl": "Opgelost: de gezondheidsscore werd in BackupTools Health nooit berekend (\"configured.filter is not a function\"), waardoor het statusapparaat en de Flow-kaart \"De gezondheidsscore is veranderd\" op oude waarden bleven staan.",
+                        "en": "Fixed: the health score was never calculated in BackupTools Health (\"configured.filter is not a function\"), so the status device and the Flow card \"The health score changed\" stayed on old values."
+                    },
+                    "_src": {
+                        "nl": "Opgelost: de gezondheidsscore werd in BackupTools Health nooit berekend (\"configured.filter is not a function\"), waardoor het statusapparaat en de Flow-kaart \"De gezondheidsscore is veranderd\" op oude waarden bleven staan.",
+                        "en": "Fixed: the health score was never calculated in BackupTools Health (\"configured.filter is not a function\"), so the status device and the Flow card \"The health score changed\" stayed on old values."
+                    }
+                },
+                {
                     "version": "0.7.12",
                     "date": "2026-12-29",
                     "notes": {
@@ -10225,18 +10237,6 @@
                         "nl": "Minder CPU-belasting: BackupTools Flows schrijft bij elke controleronde niet meer de hele Flow-geschiedenis opnieuw weg als er geen Flow veranderd is, en verdeelt de Flow-controles over een paar seconden. Webinterface: het tabblad Flow-bestanden (Flows-ZIP downloaden, wachtwoord en naam) werkt weer zonder BackupTools Flows.",
                         "en": "Less CPU load: BackupTools Flows no longer rewrites the whole Flow history every check round when no Flow changed, and spreads the Flow checks over a few seconds. Web interface: the Flow files tab (download the Flows ZIP, its password and name) works again without BackupTools Flows installed."
                     }
-                },
-                {
-                    "version": "0.7.3",
-                    "date": "2026-12-27",
-                    "notes": {
-                        "nl": "Webinterface: een pagina van een BackupTools-app die je niet hebt geïnstalleerd toont nu een duidelijke melding met een installatieknop, in plaats van een foutmelding. Ook verholpen: het app-overzicht en de Android-knop in de webinterface.",
-                        "en": "Web interface: a page of a BackupTools app you have not installed now shows a clear notice with an install button, instead of an error. Also fixed: the app overview and the Android button in the web interface."
-                    },
-                    "_src": {
-                        "nl": "Webinterface: een pagina van een BackupTools-app die je niet hebt geïnstalleerd toont nu een duidelijke melding met een installatieknop, in plaats van een foutmelding. Ook verholpen: het app-overzicht en de Android-knop in de webinterface.",
-                        "en": "Web interface: a page of a BackupTools app you have not installed now shows a clear notice with an install button, instead of an error. Also fixed: the app overview and the Android button in the web interface."
-                    }
                 }
             ],
             "added": "2026-12-27",
@@ -10250,8 +10250,8 @@
                             "en": "BackupTools status"
                         },
                         "class": "sensor",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/24/037f6d1a-fe2e-4775-b061-97fbc57fb922/drivers/status/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/24/037f6d1a-fe2e-4775-b061-97fbc57fb922/drivers/status/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/drivers/status/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/drivers/status/assets/icon.svg"
                     }
                 ],
                 "widgets": [
@@ -10261,8 +10261,8 @@
                             "nl": "Batterijen",
                             "en": "Batteries"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/24/037f6d1a-fe2e-4775-b061-97fbc57fb922/widgets/batteries/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/24/037f6d1a-fe2e-4775-b061-97fbc57fb922/widgets/batteries/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/widgets/batteries/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/widgets/batteries/preview-dark.png"
                     },
                     {
                         "id": "cpu",
@@ -10270,8 +10270,8 @@
                             "nl": "Apps met de meeste CPU",
                             "en": "Apps with the most CPU"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/24/037f6d1a-fe2e-4775-b061-97fbc57fb922/widgets/cpu/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/24/037f6d1a-fe2e-4775-b061-97fbc57fb922/widgets/cpu/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/widgets/cpu/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/widgets/cpu/preview-dark.png"
                     },
                     {
                         "id": "health_list",
@@ -10279,8 +10279,8 @@
                             "nl": "Stille apparaten & batterijen",
                             "en": "Silent devices & batteries"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/24/037f6d1a-fe2e-4775-b061-97fbc57fb922/widgets/health_list/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/24/037f6d1a-fe2e-4775-b061-97fbc57fb922/widgets/health_list/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/widgets/health_list/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/widgets/health_list/preview-dark.png"
                     },
                     {
                         "id": "health_score",
@@ -10288,8 +10288,8 @@
                             "nl": "Gezondheidsscore",
                             "en": "Health score"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/24/037f6d1a-fe2e-4775-b061-97fbc57fb922/widgets/health_score/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/24/037f6d1a-fe2e-4775-b061-97fbc57fb922/widgets/health_score/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/widgets/health_score/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/widgets/health_score/preview-dark.png"
                     },
                     {
                         "id": "new_devices",
@@ -10297,8 +10297,8 @@
                             "nl": "Nieuwe apparaten",
                             "en": "New devices"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/24/037f6d1a-fe2e-4775-b061-97fbc57fb922/widgets/new_devices/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/24/037f6d1a-fe2e-4775-b061-97fbc57fb922/widgets/new_devices/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/widgets/new_devices/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/widgets/new_devices/preview-dark.png"
                     },
                     {
                         "id": "system",
@@ -10306,8 +10306,8 @@
                             "nl": "Geheugen en opslag",
                             "en": "Memory and storage"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/24/037f6d1a-fe2e-4775-b061-97fbc57fb922/widgets/system/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/24/037f6d1a-fe2e-4775-b061-97fbc57fb922/widgets/system/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/widgets/system/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.health/25/01334204-6429-407d-9d95-b32cff25c3ae/widgets/system/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -10557,7 +10557,7 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
-                "test": "0.7.12"
+                "test": "0.7.13"
             }
         },
         {
@@ -10576,6 +10576,18 @@
                 "website": "https://backuptools.lrvdlinden.app"
             },
             "history": [
+                {
+                    "version": "0.7.13",
+                    "date": "2026-12-30",
+                    "notes": {
+                        "nl": "Minder CPU: BackupTools Flows leest en controleert niet meer bij elke controleronde alle Flows, alleen als een Flow veranderd is, apparaten verwijderd zijn of je zelf een controle start, en verder hooguit elke 4 uur. Homey meldde de app na bijna elke ronde voor hoge CPU-belasting.",
+                        "en": "Less CPU: BackupTools Flows no longer reads and checks all Flows in every check round, only when a Flow changed, devices were removed or you start a check yourself, and otherwise at most every 4 hours. Homey flagged the app for high CPU after almost every round."
+                    },
+                    "_src": {
+                        "nl": "Minder CPU: BackupTools Flows leest en controleert niet meer bij elke controleronde alle Flows, alleen als een Flow veranderd is, apparaten verwijderd zijn of je zelf een controle start, en verder hooguit elke 4 uur. Homey meldde de app na bijna elke ronde voor hoge CPU-belasting.",
+                        "en": "Less CPU: BackupTools Flows no longer reads and checks all Flows in every check round, only when a Flow changed, devices were removed or you start a check yourself, and otherwise at most every 4 hours. Homey flagged the app for high CPU after almost every round."
+                    }
+                },
                 {
                     "version": "0.7.12",
                     "date": "2026-12-29",
@@ -10683,18 +10695,6 @@
                         "nl": "Minder CPU-belasting: BackupTools Flows schrijft bij elke controleronde niet meer de hele Flow-geschiedenis opnieuw weg als er geen Flow veranderd is, en verdeelt de Flow-controles over een paar seconden. Webinterface: het tabblad Flow-bestanden (Flows-ZIP downloaden, wachtwoord en naam) werkt weer zonder BackupTools Flows.",
                         "en": "Less CPU load: BackupTools Flows no longer rewrites the whole Flow history every check round when no Flow changed, and spreads the Flow checks over a few seconds. Web interface: the Flow files tab (download the Flows ZIP, its password and name) works again without BackupTools Flows installed."
                     }
-                },
-                {
-                    "version": "0.7.3",
-                    "date": "2026-12-27",
-                    "notes": {
-                        "nl": "Webinterface: een pagina van een BackupTools-app die je niet hebt geïnstalleerd toont nu een duidelijke melding met een installatieknop, in plaats van een foutmelding. Ook verholpen: het app-overzicht en de Android-knop in de webinterface.",
-                        "en": "Web interface: a page of a BackupTools app you have not installed now shows a clear notice with an install button, instead of an error. Also fixed: the app overview and the Android button in the web interface."
-                    },
-                    "_src": {
-                        "nl": "Webinterface: een pagina van een BackupTools-app die je niet hebt geïnstalleerd toont nu een duidelijke melding met een installatieknop, in plaats van een foutmelding. Ook verholpen: het app-overzicht en de Android-knop in de webinterface.",
-                        "en": "Web interface: a page of a BackupTools app you have not installed now shows a clear notice with an install button, instead of an error. Also fixed: the app overview and the Android button in the web interface."
-                    }
                 }
             ],
             "added": "2026-12-27",
@@ -10707,8 +10707,8 @@
                             "nl": "Kapotte Flows",
                             "en": "Broken Flows"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/24/ab5d9012-d991-4ee2-bffb-f1314a4ec158/widgets/broken_flows/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/24/ab5d9012-d991-4ee2-bffb-f1314a4ec158/widgets/broken_flows/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/25/23ef6ecb-ab82-4d83-aaaa-6d0b4494b4bc/widgets/broken_flows/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/25/23ef6ecb-ab82-4d83-aaaa-6d0b4494b4bc/widgets/broken_flows/preview-dark.png"
                     },
                     {
                         "id": "changes_today",
@@ -10716,8 +10716,8 @@
                             "nl": "Wijzigingen vandaag",
                             "en": "Changes today"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/24/ab5d9012-d991-4ee2-bffb-f1314a4ec158/widgets/changes_today/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/24/ab5d9012-d991-4ee2-bffb-f1314a4ec158/widgets/changes_today/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/25/23ef6ecb-ab82-4d83-aaaa-6d0b4494b4bc/widgets/changes_today/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/25/23ef6ecb-ab82-4d83-aaaa-6d0b4494b4bc/widgets/changes_today/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -10811,7 +10811,7 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
-                "test": "0.7.12"
+                "test": "0.7.13"
             }
         },
         {
@@ -11006,6 +11006,185 @@
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
                 "test": "0.7.12"
+            }
+        },
+        {
+            "id": "homey-laadvrij",
+            "name": "Laadvrij",
+            "section": "homey",
+            "status": "beta",
+            "bundleId": "app.lrvdlinden.laadvrij",
+            "description": {
+                "nl": "Zie of jouw openbare laadpaal vrij is"
+            },
+            "links": {
+                "homey": "https://homey.app/nl-nl/app/app.lrvdlinden.laadvrij/Laadvrij/test/",
+                "homeyTest": "https://homey.app/nl-nl/app/app.lrvdlinden.laadvrij/Laadvrij/test/",
+                "website": "https://laadvrij.lrvdlinden.app/"
+            },
+            "history": [
+                {
+                    "version": "0.0.2",
+                    "date": "2026-12-30",
+                    "notes": {
+                        "nl": "Nieuwe widgetvoorbeelden volgens de richtlijnen van Homey.",
+                        "en": "New widget previews that follow Homey’s guidelines."
+                    },
+                    "_src": {
+                        "nl": "Nieuwe widgetvoorbeelden volgens de richtlijnen van Homey.",
+                        "en": "New widget previews that follow Homey’s guidelines."
+                    }
+                },
+                {
+                    "version": "0.0.1",
+                    "date": "2026-12-30",
+                    "notes": {
+                        "nl": "Eerste versie van Laadvrij voor Homey.",
+                        "en": "First version of Laadvrij for Homey."
+                    },
+                    "_src": {
+                        "nl": "Eerste versie van Laadvrij voor Homey.",
+                        "en": "First version of Laadvrij for Homey."
+                    }
+                }
+            ],
+            "added": "2026-12-30",
+            "nlOnly": true,
+            "icon": "img/homey-laadvrij.svg",
+            "homey": {
+                "drivers": [
+                    {
+                        "id": "laadpaal",
+                        "name": {
+                            "nl": "Laadpaal",
+                            "en": "Charge point"
+                        },
+                        "class": "sensor",
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/3/51f23e69-99af-4502-a7fe-e51c4bc01fe3/drivers/laadpaal/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/3/51f23e69-99af-4502-a7fe-e51c4bc01fe3/drivers/laadpaal/assets/icon.svg"
+                    }
+                ],
+                "widgets": [
+                    {
+                        "id": "mijn_paal",
+                        "name": {
+                            "nl": "Mijn laadpaal",
+                            "en": "My charge point"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/3/51f23e69-99af-4502-a7fe-e51c4bc01fe3/widgets/mijn_paal/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/3/51f23e69-99af-4502-a7fe-e51c4bc01fe3/widgets/mijn_paal/preview-dark.png"
+                    },
+                    {
+                        "id": "palen_kaart",
+                        "name": {
+                            "nl": "Laadpalen in de buurt",
+                            "en": "Charge points nearby"
+                        },
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/3/51f23e69-99af-4502-a7fe-e51c4bc01fe3/widgets/palen_kaart/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.laadvrij/3/51f23e69-99af-4502-a7fe-e51c4bc01fe3/widgets/palen_kaart/preview-dark.png"
+                    }
+                ],
+                "flow": {
+                    "triggers": [
+                        {
+                            "id": "charger_full",
+                            "title": {
+                                "nl": "De laadpaal is vol",
+                                "en": "The charge point is full"
+                            }
+                        },
+                        {
+                            "id": "fault_reported",
+                            "title": {
+                                "nl": "Er is een storing gemeld",
+                                "en": "A fault was reported"
+                            }
+                        },
+                        {
+                            "id": "free_changed",
+                            "title": {
+                                "nl": "Het aantal vrije plekken is veranderd",
+                                "en": "The number of free spots changed"
+                            }
+                        },
+                        {
+                            "id": "price_changed",
+                            "title": {
+                                "nl": "De prijs is veranderd",
+                                "en": "The price changed"
+                            }
+                        },
+                        {
+                            "id": "spot_free",
+                            "title": {
+                                "nl": "Er komt een plek vrij",
+                                "en": "A spot became free"
+                            }
+                        }
+                    ],
+                    "conditions": [
+                        {
+                            "id": "is_free",
+                            "title": {
+                                "nl": "De laadpaal is !{{|niet}} vrij",
+                                "en": "The charge point !{{is|is not}} free"
+                            }
+                        },
+                        {
+                            "id": "min_free",
+                            "title": {
+                                "nl": "!{{Minstens|Minder dan}} een aantal plekken vrij",
+                                "en": "!{{At least|Fewer than}} a number of spots are free"
+                            }
+                        },
+                        {
+                            "id": "usually_quiet",
+                            "title": {
+                                "nl": "Het is op dit uur meestal !{{rustig|druk}}",
+                                "en": "It is usually !{{quiet|busy}} at this hour"
+                            }
+                        }
+                    ],
+                    "actions": [
+                        {
+                            "id": "find_fast",
+                            "title": {
+                                "nl": "Zoek een vrije snellader bij een adres",
+                                "en": "Find a free fast charger near an address"
+                            }
+                        },
+                        {
+                            "id": "find_nearest",
+                            "title": {
+                                "nl": "Zoek de dichtstbijzijnde vrije laadpaal",
+                                "en": "Find the nearest free charge point"
+                            }
+                        },
+                        {
+                            "id": "stop_watch",
+                            "title": {
+                                "nl": "Stop met wachten op een plek",
+                                "en": "Stop watching for a free spot"
+                            }
+                        },
+                        {
+                            "id": "watch",
+                            "title": {
+                                "nl": "Waarschuw mij als er een plek vrijkomt",
+                                "en": "Tell me when a spot becomes free"
+                            }
+                        }
+                    ]
+                },
+                "platforms": [
+                    "local"
+                ],
+                "compatibility": ">=12.3.0",
+                "color": "#5B2CC9",
+                "homepage": "https://lrvdlinden.app",
+                "support": "https://community.homey.app/t/app-pro-laadvrij/164258",
+                "category": "energy",
+                "test": "1.0.0"
             }
         }
     ]
