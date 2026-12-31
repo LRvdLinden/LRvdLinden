@@ -30,6 +30,9 @@
                     "nl": "app-content/laadvrij/promo-nl.webp"
                 },
                 "show": true
+            },
+            "subtitle": {
+                "nl": "Zie of je laadpaal vrij is en navigeer er heen!"
             }
         },
         {
@@ -104,7 +107,7 @@
             "size": "2,2 MB",
             "languages": "NL",
             "nlOnly": true,
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -414,7 +417,7 @@
             "nlOnly": true,
             "added": "2026-11-08",
             "size": "38,3 MB",
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 4,
             "featured": true,
             "storeShots": {
@@ -1113,7 +1116,7 @@
                     }
                 }
             ],
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 3,
             "promo": {
                 "image": {
@@ -1375,7 +1378,7 @@
                 "nl": "Evenementen en activiteiten in Park Zuidbroek: kinderevents, festivals, thema-avonden en kerstmarkten in Apeldoorn.",
                 "en": "Events and activities in Park Zuidbroek: kids' events, festivals, theme nights and Christmas markets in Apeldoorn."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "size": "23,1 MB",
             "languages": "EN",
@@ -1433,7 +1436,7 @@
                 "nl": "Doorzoek wereldwijd onderzeese kabels met gedetailleerde netwerk- en providerprofielen.",
                 "en": "Browse submarine cables worldwide with detailed network and provider profiles."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 16,
             "size": "15,3 MB",
             "languages": "EN",
@@ -2198,7 +2201,7 @@
                     "nl": "app-content/vlagdagen-be/promo-nl.webp"
                 }
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1
         },
         {
@@ -2215,7 +2218,7 @@
                 "nl": "Leer schaken op een eenvoudige manier. Met dark mode en verschillende bordthema's.",
                 "en": "Learn chess the easy way. With dark mode and several board themes."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 5,
             "size": "1,7 MB",
             "languages": "NL + 3",
@@ -2332,7 +2335,7 @@
             "added": "2026-11-13",
             "size": "2,9 MB",
             "languages": "NL + 1",
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2432,7 +2435,7 @@
                     "genre": "Nieuws"
                 }
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2523,7 +2526,7 @@
                     "nl": "app-content/pasr-zakelijk/promo-nl.webp"
                 }
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2636,7 +2639,7 @@
                 },
                 "show": true
             },
-            "rating": 5
+            "rating": 5.0
         },
         {
             "id": "splitr-bon-delen",
@@ -4087,7 +4090,7 @@
             "links": {
                 "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.lifeliner/"
             },
-            "rating": 5,
+            "rating": 5.0,
             "history": [
                 {
                     "version": "6.1.4",
@@ -4435,7 +4438,7 @@
             "links": {
                 "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.knmi-weerwaarschuwing/"
             },
-            "rating": 5,
+            "rating": 5.0,
             "history": [
                 {
                     "version": "4.3.8",
