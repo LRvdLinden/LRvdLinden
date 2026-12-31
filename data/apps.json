@@ -608,6 +608,18 @@
             },
             "history": [
                 {
+                    "version": "1.1.5",
+                    "date": "2026-12-30",
+                    "notes": {
+                        "nl": "Nieuw in Weekdot\n\n- Kwartaalweergave: zie de drie maanden van het kwartaal in één oogopslag, met weeknummers en een gekleurd stipje per agenda op drukke dagen. Je kunt hem ook bij de huidige week laten beginnen.\n- Tweede tijdzone: een tweede urenkolom in de dag-, meerdere-dagen- en weekweergave, met een eigen korte naam. Zet je aan onder Instellingen › Weergave.\n- De tijd op de rode tijdlijn loopt nu minuut voor minuut live mee.\n- Afspraak uit een foto of screenshot: kies in Snel toevoegen een foto van een uitnodiging, poster of ticket, en Weekdot maakt er een afspraak van.\n- Weekdot waarschuwt als een nieuwe afspraak over een andere heen valt.\n- Laat belangrijke afspraken afgaan als wekker, per agenda of per afspraak, ook in de stille modus (vanaf iOS 26).\n- Reageer op uitnodigingen: accepteer, weiger of antwoord misschien vanuit de afspraak.\n- Op de Mac: verbind Weekdot met Claude, zodat Claude je agenda kan lezen, vrije tijd kan zoeken en afspraken kan toevoegen.\n- Vandaag valt meer op: de kolom van vandaag krijgt een lichte kleur in de dag-, meerdere-dagen- en weekweergave, en ook het vak van vandaag in de weekweergave als raster en in de maandweergaven.\n- Halfuurlijnen: een dun lijntje op elk half uur maakt het makkelijker om tijden in de agenda af te lezen.\n- De tijdlijn loopt over de hele week door, met de huidige tijd in de urenkolom, zodat je ook bij de komende dagen meteen ziet hoe laat het is.\n- Vandaag-knop: blader je naar een andere week, maand of dag, dan staat er naast de titel een knop om met één tik terug te gaan naar vandaag.\n- Zoeken met één tik: het zoekveld staat meteen klaar en het toetsenbord gaat direct open.\n- iPhone Duo: opengevouwen staan de knoppen in een smalle balk rechts en is de titelbalk lager, zodat je meer van je agenda ziet.\n\nWe werken voortdurend aan Weekdot om het beheren van je agenda makkelijker en prettiger te maken.",
+                        "en": "What's New in Weekdot\n\n- Quarter view: see the three months of the quarter at a glance, with week numbers and a coloured dot per calendar on busy days. You can also start it at the current week.\n- Second time zone: a second hour column in the day, multi-day and week views, with its own short name. Turn it on in Settings › Display.\n- The time on the red time line now follows the clock minute by minute.\n- An event from a photo or screenshot: in Quick Add, pick a photo of an invitation, poster or ticket, and Weekdot turns it into an event.\n- Weekdot warns you when a new event overlaps another one.\n- Let important events ring as an alarm, per calendar or per event, also in Silent mode (iOS 26 and later).\n- Respond to invitations: accept, decline or answer maybe right from the event.\n- On the Mac: connect Weekdot to Claude, so Claude can read your calendar, find free time and add events.\n- Today stands out: today's column gets a light tint in the day, multi-day and week views, and so does today's box in the week grid and the month views.\n- Half-hour lines: a thin line at every half hour makes times easier to read.\n- The time line runs across the whole week, with the current time in the hour column, so you see right away how late it is on the coming days too.\n- Today button: browse to another week, month or day and a button next to the title takes you back to today in one tap.\n- Search in one tap: the search field is ready right away and the keyboard opens straight away.\n- iPhone Duo: when unfolded, the buttons sit in a slim bar on the right and the title bar is lower, so you see more of your calendar.\n\nWe are always working on Weekdot to make managing your calendar easier and more pleasant."
+                    },
+                    "_src": {
+                        "nl": "Nieuw in Weekdot\n\n- Kwartaalweergave: zie de drie maanden van het kwartaal in één oogopslag, met weeknummers en een gekleurd stipje per agenda op drukke dagen. Je kunt hem ook bij de huidige week laten beginnen.\n- Tweede tijdzone: een tweede urenkolom in de dag-, meerdere-dagen- en weekweergave, met een eigen korte naam. Zet je aan onder Instellingen › Weergave.\n- De tijd op de rode tijdlijn loopt nu minuut voor minuut live mee.\n- Afspraak uit een foto of screenshot: kies in Snel toevoegen een foto van een uitnodiging, poster of ticket, en Weekdot maakt er een afspraak van.\n- Weekdot waarschuwt als een nieuwe afspraak over een andere heen valt.\n- Laat belangrijke afspraken afgaan als wekker, per agenda of per afspraak, ook in de stille modus (vanaf iOS 26).\n- Reageer op uitnodigingen: accepteer, weiger of antwoord misschien vanuit de afspraak.\n- Op de Mac: verbind Weekdot met Claude, zodat Claude je agenda kan lezen, vrije tijd kan zoeken en afspraken kan toevoegen.\n- Vandaag valt meer op: de kolom van vandaag krijgt een lichte kleur in de dag-, meerdere-dagen- en weekweergave, en ook het vak van vandaag in de weekweergave als raster en in de maandweergaven.\n- Halfuurlijnen: een dun lijntje op elk half uur maakt het makkelijker om tijden in de agenda af te lezen.\n- De tijdlijn loopt over de hele week door, met de huidige tijd in de urenkolom, zodat je ook bij de komende dagen meteen ziet hoe laat het is.\n- Vandaag-knop: blader je naar een andere week, maand of dag, dan staat er naast de titel een knop om met één tik terug te gaan naar vandaag.\n- Zoeken met één tik: het zoekveld staat meteen klaar en het toetsenbord gaat direct open.\n- iPhone Duo: opengevouwen staan de knoppen in een smalle balk rechts en is de titelbalk lager, zodat je meer van je agenda ziet.\n\nWe werken voortdurend aan Weekdot om het beheren van je agenda makkelijker en prettiger te maken.",
+                        "en": "What's New in Weekdot\n\n- Quarter view: see the three months of the quarter at a glance, with week numbers and a coloured dot per calendar on busy days. You can also start it at the current week.\n- Second time zone: a second hour column in the day, multi-day and week views, with its own short name. Turn it on in Settings › Display.\n- The time on the red time line now follows the clock minute by minute.\n- An event from a photo or screenshot: in Quick Add, pick a photo of an invitation, poster or ticket, and Weekdot turns it into an event.\n- Weekdot warns you when a new event overlaps another one.\n- Let important events ring as an alarm, per calendar or per event, also in Silent mode (iOS 26 and later).\n- Respond to invitations: accept, decline or answer maybe right from the event.\n- On the Mac: connect Weekdot to Claude, so Claude can read your calendar, find free time and add events.\n- Today stands out: today's column gets a light tint in the day, multi-day and week views, and so does today's box in the week grid and the month views.\n- Half-hour lines: a thin line at every half hour makes times easier to read.\n- The time line runs across the whole week, with the current time in the hour column, so you see right away how late it is on the coming days too.\n- Today button: browse to another week, month or day and a button next to the title takes you back to today in one tap.\n- Search in one tap: the search field is ready right away and the keyboard opens straight away.\n- iPhone Duo: when unfolded, the buttons sit in a slim bar on the right and the title bar is lower, so you see more of your calendar.\n\nWe are always working on Weekdot to make managing your calendar easier and more pleasant."
+                    }
+                },
+                {
                     "version": "1.1.4",
                     "date": "2026-12-27",
                     "notes": {
@@ -765,7 +777,7 @@
                 "en": "New"
             },
             "languages": "NL + 32",
-            "size": "38,7 MB",
+            "size": "39,9 MB",
             "reviews": 13,
             "rating": 4.8,
             "added": "2026-10-25",
@@ -791,7 +803,7 @@
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/08/5a/3f085a48-85e7-0ebc-bf7e-dd3498635ce6/07-list.png/1290x2796bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/32/e5/d832e51e-a591-b781-652a-265587248b81/08-week-dark.png/1290x2796bb.jpg"
                 ],
-                "date": "2026-12-27"
+                "date": "2026-12-30"
             },
             "storeText": {
                 "en": "YOUR WEEK, YOUR WAY\n\n• See seven days at once by default, or choose anywhere from one to seven days.\n• Switch between day, week, month, year and list views.\n• Drag events to another day, resize them and copy them in a tap.\n\nMAKE IT YOURS\n\n• Add your own colours and emoji to events.\n• Automatically apply them with title-based rules.\n• Save templates for events you plan often.\n• Create calendar sets to switch between work, family and more.\n\nALL YOUR CALENDARS TOGETHER\n\nUse the calendars already connected to Apple's Calendar app, including iCloud, Google and Outlook. Or create your own Weekdot calendars, synced through your iCloud. Subscribe to public holidays or any .ics calendar.\n\nON ALL YOUR APPLE DEVICES\n\nKeep track with Today, Up Next and Week widgets. On Apple Watch, see today's events, the week ahead and handy watch-face complications. On your Mac, use keyboard shortcuts to plan faster.\n\nWeekdot also includes recurring events, notifications, places with Apple Maps, optional weather, dark mode and more than 30 languages.\n\nNo Weekdot account, ads or tracking. Your calendar remains yours.",
@@ -1117,7 +1129,7 @@
                 }
             ],
             "rating": 5.0,
-            "reviews": 3,
+            "reviews": 4,
             "promo": {
                 "image": {
                     "en": "img/promo-healthsync-en.webp",
@@ -2431,7 +2443,7 @@
             "languages": "NL",
             "chart": {
                 "nl": {
-                    "rank": 14,
+                    "rank": 15,
                     "genre": "Nieuws"
                 }
             },
@@ -6838,7 +6850,8 @@
                 "en": "Set birthday reminders or send birthday wishes."
             },
             "links": {
-                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.birthdays/"
+                "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.birthdays/",
+                "homeyTest": "https://homey.app/nl-nl/app/nl.lrvdlinden.birthdays/Verjaardagen/test/"
             },
             "history": [
                 {
@@ -7043,7 +7056,8 @@
                 "homepage": "https://homey.app/nl-nl/apps/author/5d4da77a2c836a50f6936070/page/0/",
                 "support": "https://community.homey.app/t/app-pro-birthdays-for-homey/93178",
                 "category": "tools",
-                "live": "2.1.6"
+                "live": "2.1.6",
+                "test": "2.1.7"
             },
             "added": "2026-10-24",
             "storeImage": {
@@ -9738,6 +9752,42 @@
             },
             "history": [
                 {
+                    "version": "0.7.16",
+                    "date": "2026-12-31",
+                    "notes": {
+                        "nl": "Flow-editor: bij een kaart toevoegen zie je nu alle apps en apparaten, niet alleen de kaarten van Homey zelf. Blader per app of apparaat, of zoek op kaart, app of apparaat. Nieuw: een kaart vervangen, met behoud van plek en verbindingen. Een getal met een tag van een eerdere kaart staat niet meer als NaN. Op telefoon en tablet staat de vraag om een kaart weg te halen nu bovenop. Duidelijkere namen bij kaartinstellingen en meer ruimte rond het canvas.",
+                        "en": "Flow editor: when you add a card you now see all apps and devices, not only Homey's own cards. Browse per app or device, or search by card, app or device name. New: replace a card, it keeps its place and connections. A number that uses a tag from an earlier card no longer shows as NaN. On a phone and tablet the confirmation for removing a card now shows on top. Clearer names for card settings and more space around the canvas."
+                    },
+                    "_src": {
+                        "nl": "Flow-editor: bij een kaart toevoegen zie je nu alle apps en apparaten, niet alleen de kaarten van Homey zelf. Blader per app of apparaat, of zoek op kaart, app of apparaat. Nieuw: een kaart vervangen, met behoud van plek en verbindingen. Een getal met een tag van een eerdere kaart staat niet meer als NaN. Op telefoon en tablet staat de vraag om een kaart weg te halen nu bovenop. Duidelijkere namen bij kaartinstellingen en meer ruimte rond het canvas.",
+                        "en": "Flow editor: when you add a card you now see all apps and devices, not only Homey's own cards. Browse per app or device, or search by card, app or device name. New: replace a card, it keeps its place and connections. A number that uses a tag from an earlier card no longer shows as NaN. On a phone and tablet the confirmation for removing a card now shows on top. Clearer names for card settings and more space around the canvas."
+                    }
+                },
+                {
+                    "version": "0.7.15",
+                    "date": "2026-12-31",
+                    "notes": {
+                        "nl": "Nieuw: Advanced Flows bewerken, maken en verwijderen op je telefoon en computer, in de web-interface (Flows → Bewerken, met BackupTools Flows). Op de computer zie je de Flow als canvas en sleep je kaarten; op de telefoon als stappen met Als ja / Als nee. Kaarten toevoegen, argumenten wijzigen, verbinden, wachtstappen en notities. Opslaan bewaart eerst de oude versie in Flow-geschiedenis.",
+                        "en": "New: edit, create and delete Advanced Flows on your phone and computer, in the web interface (Flows → Edit, with BackupTools Flows). On a computer you see the Flow as a canvas and drag cards; on a phone as steps with If yes / If no. Add cards, change their arguments, connect them, wait steps and notes. Saving first keeps the old version in Flow history."
+                    },
+                    "_src": {
+                        "nl": "Nieuw: Advanced Flows bewerken, maken en verwijderen op je telefoon en computer, in de web-interface (Flows → Bewerken, met BackupTools Flows). Op de computer zie je de Flow als canvas en sleep je kaarten; op de telefoon als stappen met Als ja / Als nee. Kaarten toevoegen, argumenten wijzigen, verbinden, wachtstappen en notities. Opslaan bewaart eerst de oude versie in Flow-geschiedenis.",
+                        "en": "New: edit, create and delete Advanced Flows on your phone and computer, in the web interface (Flows → Edit, with BackupTools Flows). On a computer you see the Flow as a canvas and drag cards; on a phone as steps with If yes / If no. Add cards, change their arguments, connect them, wait steps and notes. Saving first keeps the old version in Flow history."
+                    }
+                },
+                {
+                    "version": "0.7.14",
+                    "date": "2026-12-31",
+                    "notes": {
+                        "nl": "Minder geheugen na een back-up: de controle direct na de back-up vergelijkt nu het opgeslagen bestand zoals het is, in plaats van de hele back-up opnieuw te downloaden en uit te pakken. Daardoor meldde Homey direct na de back-up weinig geheugen. Een back-up wordt ook nog maar één keer ingepakt voor alle locaties in plaats van per locatie.",
+                        "en": "Less memory after a backup: the check right after the backup now compares the stored file as it is, instead of downloading and unpacking the whole backup again. Homey reported low memory right after the backup because of this. A backup is also compressed once for all locations instead of once per location."
+                    },
+                    "_src": {
+                        "nl": "Minder geheugen na een back-up: de controle direct na de back-up vergelijkt nu het opgeslagen bestand zoals het is, in plaats van de hele back-up opnieuw te downloaden en uit te pakken. Daardoor meldde Homey direct na de back-up weinig geheugen. Een back-up wordt ook nog maar één keer ingepakt voor alle locaties in plaats van per locatie.",
+                        "en": "Less memory after a backup: the check right after the backup now compares the stored file as it is, instead of downloading and unpacking the whole backup again. Homey reported low memory right after the backup because of this. A backup is also compressed once for all locations instead of once per location."
+                    }
+                },
+                {
                     "version": "0.7.12",
                     "date": "2026-12-29",
                     "notes": {
@@ -9820,42 +9870,6 @@
                         "nl": "Nieuw: na elke back-up kan BackupTools een ping-URL van een bewakingsdienst aanroepen, en een andere URL als een back-up mislukt. Homey-schema's kun je nu vergelijken en terugzetten uit een back-up. BackupTools Health: tips voor ‘stil na’ op basis van hoe vaak elk apparaat echt meldt, een optionele controle per meetwaarde, een trigger voor een waarde die niet meer verandert, en Flow-kaarten om één apparaat of de hele bewaking te pauzeren en de apparaten met een probleem op te vragen. Een locatie die 's nachts uit staat, komt niet meer elk kwartier in het log.",
                         "en": "New: after every backup BackupTools can call a ping URL of a monitoring service, and another URL when a backup fails. Homey schedules can now be compared and put back from a backup. BackupTools Health: tips for “silent after” learned from how often each device reports, an optional check per measured value, a trigger for a value that stops changing, and Flow cards to pause one device or the whole watch and to list the devices with a problem. A location that is off at night is no longer logged every 15 minutes."
                     }
-                },
-                {
-                    "version": "0.7.5",
-                    "date": "2026-12-28",
-                    "notes": {
-                        "nl": "Webinterface: op smallere schermen zoals een iPad lopen de tabbladen van een pagina nu door op een tweede rij, in plaats van dat het laatste tabblad buiten de balk valt.",
-                        "en": "Web interface: on narrower screens such as an iPad, the tabs of a page now wrap to a second row instead of the last tab running past the bar."
-                    },
-                    "_src": {
-                        "nl": "Webinterface: op smallere schermen zoals een iPad lopen de tabbladen van een pagina nu door op een tweede rij, in plaats van dat het laatste tabblad buiten de balk valt.",
-                        "en": "Web interface: on narrower screens such as an iPad, the tabs of a page now wrap to a second row instead of the last tab running past the bar."
-                    }
-                },
-                {
-                    "version": "0.7.4",
-                    "date": "2026-12-28",
-                    "notes": {
-                        "nl": "Minder CPU-belasting: BackupTools Flows schrijft bij elke controleronde niet meer de hele Flow-geschiedenis opnieuw weg als er geen Flow veranderd is, en verdeelt de Flow-controles over een paar seconden. Webinterface: het tabblad Flow-bestanden (Flows-ZIP downloaden, wachtwoord en naam) werkt weer zonder BackupTools Flows.",
-                        "en": "Less CPU load: BackupTools Flows no longer rewrites the whole Flow history every check round when no Flow changed, and spreads the Flow checks over a few seconds. Web interface: the Flow files tab (download the Flows ZIP, its password and name) works again without BackupTools Flows installed."
-                    },
-                    "_src": {
-                        "nl": "Minder CPU-belasting: BackupTools Flows schrijft bij elke controleronde niet meer de hele Flow-geschiedenis opnieuw weg als er geen Flow veranderd is, en verdeelt de Flow-controles over een paar seconden. Webinterface: het tabblad Flow-bestanden (Flows-ZIP downloaden, wachtwoord en naam) werkt weer zonder BackupTools Flows.",
-                        "en": "Less CPU load: BackupTools Flows no longer rewrites the whole Flow history every check round when no Flow changed, and spreads the Flow checks over a few seconds. Web interface: the Flow files tab (download the Flows ZIP, its password and name) works again without BackupTools Flows installed."
-                    }
-                },
-                {
-                    "version": "0.7.3",
-                    "date": "2026-12-27",
-                    "notes": {
-                        "nl": "Webinterface: een pagina van een BackupTools-app die je niet hebt geïnstalleerd toont nu een duidelijke melding met een installatieknop, in plaats van een foutmelding. Ook verholpen: het app-overzicht en de Android-knop in de webinterface.",
-                        "en": "Web interface: a page of a BackupTools app you have not installed now shows a clear notice with an install button, instead of an error. Also fixed: the app overview and the Android button in the web interface."
-                    },
-                    "_src": {
-                        "nl": "Webinterface: een pagina van een BackupTools-app die je niet hebt geïnstalleerd toont nu een duidelijke melding met een installatieknop, in plaats van een foutmelding. Ook verholpen: het app-overzicht en de Android-knop in de webinterface.",
-                        "en": "Web interface: a page of a BackupTools app you have not installed now shows a clear notice with an install button, instead of an error. Also fixed: the app overview and the Android button in the web interface."
-                    }
                 }
             ],
             "added": "2026-12-18",
@@ -9869,8 +9883,8 @@
                             "en": "Backup location"
                         },
                         "class": "other",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/drivers/location/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/drivers/location/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/drivers/location/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/drivers/location/assets/icon.svg"
                     },
                     {
                         "id": "status",
@@ -9879,8 +9893,8 @@
                             "en": "BackupTools status"
                         },
                         "class": "sensor",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/drivers/status/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/drivers/status/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/drivers/status/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/drivers/status/assets/icon.svg"
                     }
                 ],
                 "widgets": [
@@ -9890,8 +9904,8 @@
                             "nl": "Back-upstatus",
                             "en": "Backup status"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/backup_status/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/backup_status/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/backup_status/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/backup_status/preview-dark.png"
                     },
                     {
                         "id": "house_check",
@@ -9899,8 +9913,8 @@
                             "nl": "Huis-check",
                             "en": "House check"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/house_check/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/house_check/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/house_check/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/house_check/preview-dark.png"
                     },
                     {
                         "id": "locations",
@@ -9908,8 +9922,8 @@
                             "nl": "Back-uplocaties",
                             "en": "Backup locations"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/locations/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/locations/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/locations/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/locations/preview-dark.png"
                     },
                     {
                         "id": "next_backup",
@@ -9917,8 +9931,8 @@
                             "nl": "Volgende back-up",
                             "en": "Next backup"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/next_backup/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/next_backup/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/next_backup/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/next_backup/preview-dark.png"
                     },
                     {
                         "id": "snapshot_buttons",
@@ -9926,8 +9940,8 @@
                             "nl": "Snapshot-knoppen",
                             "en": "Snapshot buttons"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/snapshot_buttons/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/snapshot_buttons/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/snapshot_buttons/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/snapshot_buttons/preview-dark.png"
                     },
                     {
                         "id": "test_mode",
@@ -9935,8 +9949,8 @@
                             "nl": "Testmodus",
                             "en": "Test mode"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/test_mode/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/test_mode/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/test_mode/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/test_mode/preview-dark.png"
                     },
                     {
                         "id": "timeline",
@@ -9944,8 +9958,8 @@
                             "nl": "Tijdlijn",
                             "en": "Timeline"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/timeline/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/timeline/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/timeline/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/timeline/preview-dark.png"
                     },
                     {
                         "id": "undo",
@@ -9953,8 +9967,8 @@
                             "nl": "Ongedaan maken",
                             "en": "Undo"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/undo/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/widgets/undo/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/undo/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/widgets/undo/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -10288,11 +10302,11 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
-                "test": "0.7.12"
+                "test": "0.7.16"
             },
             "storeImage": {
-                "xlarge": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/assets/images/xlarge.png",
-                "large": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/74/a8a55e30-1897-4ae6-a12d-e40de73fad78/assets/images/large.png"
+                "xlarge": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/77/4802b566-f437-42c7-9c57-f9317ca99fbf/assets/images/large.png"
             },
             "promo": {
                 "image": {
@@ -10786,6 +10800,66 @@
             },
             "history": [
                 {
+                    "version": "0.7.18",
+                    "date": "2026-12-31",
+                    "notes": {
+                        "nl": "Lost een crash op (te weinig geheugen) als je Waar gebruikt → Apparaat-tag koos op een Homey met veel apparaten. De lijst komt nu uit de taglijst van Homey in plaats van alle apparaatgegevens, en gebruikt veel minder geheugen.",
+                        "en": "Fixes a crash (out of memory) when you chose Where is this used? → Device tag on a Homey with many devices. The list now comes from Homey's tag list instead of all device details, and needs much less memory."
+                    },
+                    "_src": {
+                        "nl": "Lost een crash op (te weinig geheugen) als je Waar gebruikt → Apparaat-tag koos op een Homey met veel apparaten. De lijst komt nu uit de taglijst van Homey in plaats van alle apparaatgegevens, en gebruikt veel minder geheugen.",
+                        "en": "Fixes a crash (out of memory) when you chose Where is this used? → Device tag on a Homey with many devices. The list now comes from Homey's tag list instead of all device details, and needs much less memory."
+                    }
+                },
+                {
+                    "version": "0.7.17",
+                    "date": "2026-12-31",
+                    "notes": {
+                        "nl": "Lost een crash op (te weinig geheugen) als je in de webinterface een lijst opende, zoals Waar gebruikt → App, terwijl de Flow-controle liep. Zware taken lopen nu na elkaar, en de lijst met apps in Flows gebruikt veel minder geheugen.",
+                        "en": "Fixes a crash (out of memory) when you opened a list in the web interface, such as Where is this used? → App, while the Flow check was running. Heavy jobs now run one after the other, and the list of apps used in Flows needs much less memory."
+                    },
+                    "_src": {
+                        "nl": "Lost een crash op (te weinig geheugen) als je in de webinterface een lijst opende, zoals Waar gebruikt → App, terwijl de Flow-controle liep. Zware taken lopen nu na elkaar, en de lijst met apps in Flows gebruikt veel minder geheugen.",
+                        "en": "Fixes a crash (out of memory) when you opened a list in the web interface, such as Where is this used? → App, while the Flow check was running. Heavy jobs now run one after the other, and the list of apps used in Flows needs much less memory."
+                    }
+                },
+                {
+                    "version": "0.7.16",
+                    "date": "2026-12-31",
+                    "notes": {
+                        "nl": "Flow-editor: bij een kaart toevoegen zie je nu alle apps en apparaten, niet alleen de kaarten van Homey zelf. Blader per app of apparaat, of zoek op kaart, app of apparaat. Nieuw: een kaart vervangen, met behoud van plek en verbindingen. Een getal met een tag van een eerdere kaart staat niet meer als NaN. Op telefoon en tablet staat de vraag om een kaart weg te halen nu bovenop. Duidelijkere namen bij kaartinstellingen en meer ruimte rond het canvas.",
+                        "en": "Flow editor: when you add a card you now see all apps and devices, not only Homey's own cards. Browse per app or device, or search by card, app or device name. New: replace a card, it keeps its place and connections. A number that uses a tag from an earlier card no longer shows as NaN. On a phone and tablet the confirmation for removing a card now shows on top. Clearer names for card settings and more space around the canvas."
+                    },
+                    "_src": {
+                        "nl": "Flow-editor: bij een kaart toevoegen zie je nu alle apps en apparaten, niet alleen de kaarten van Homey zelf. Blader per app of apparaat, of zoek op kaart, app of apparaat. Nieuw: een kaart vervangen, met behoud van plek en verbindingen. Een getal met een tag van een eerdere kaart staat niet meer als NaN. Op telefoon en tablet staat de vraag om een kaart weg te halen nu bovenop. Duidelijkere namen bij kaartinstellingen en meer ruimte rond het canvas.",
+                        "en": "Flow editor: when you add a card you now see all apps and devices, not only Homey's own cards. Browse per app or device, or search by card, app or device name. New: replace a card, it keeps its place and connections. A number that uses a tag from an earlier card no longer shows as NaN. On a phone and tablet the confirmation for removing a card now shows on top. Clearer names for card settings and more space around the canvas."
+                    }
+                },
+                {
+                    "version": "0.7.15",
+                    "date": "2026-12-31",
+                    "notes": {
+                        "nl": "Nieuw: Advanced Flows bewerken, maken en verwijderen op je telefoon en computer, in de web-interface (Flows → Bewerken, met BackupTools Flows). Op de computer zie je de Flow als canvas en sleep je kaarten; op de telefoon als stappen met Als ja / Als nee. Kaarten toevoegen, argumenten wijzigen, verbinden, wachtstappen en notities. Opslaan bewaart eerst de oude versie in Flow-geschiedenis.",
+                        "en": "New: edit, create and delete Advanced Flows on your phone and computer, in the web interface (Flows → Edit, with BackupTools Flows). On a computer you see the Flow as a canvas and drag cards; on a phone as steps with If yes / If no. Add cards, change their arguments, connect them, wait steps and notes. Saving first keeps the old version in Flow history."
+                    },
+                    "_src": {
+                        "nl": "Nieuw: Advanced Flows bewerken, maken en verwijderen op je telefoon en computer, in de web-interface (Flows → Bewerken, met BackupTools Flows). Op de computer zie je de Flow als canvas en sleep je kaarten; op de telefoon als stappen met Als ja / Als nee. Kaarten toevoegen, argumenten wijzigen, verbinden, wachtstappen en notities. Opslaan bewaart eerst de oude versie in Flow-geschiedenis.",
+                        "en": "New: edit, create and delete Advanced Flows on your phone and computer, in the web interface (Flows → Edit, with BackupTools Flows). On a computer you see the Flow as a canvas and drag cards; on a phone as steps with If yes / If no. Add cards, change their arguments, connect them, wait steps and notes. Saving first keeps the old version in Flow history."
+                    }
+                },
+                {
+                    "version": "0.7.14",
+                    "date": "2026-12-31",
+                    "notes": {
+                        "nl": "Nog minder CPU: BackupTools Flows doet de volledige controle van alle Flows nu hooguit elke 12 uur (was 4). Na een gewijzigde Flow, verwijderde apparaten of een controle die je zelf start, draait hij nog steeds meteen.",
+                        "en": "Even less CPU: BackupTools Flows now does its full check of all Flows at most every 12 hours (was 4). After a change to a Flow, removed devices or a check you start yourself it still runs right away."
+                    },
+                    "_src": {
+                        "nl": "Nog minder CPU: BackupTools Flows doet de volledige controle van alle Flows nu hooguit elke 12 uur (was 4). Na een gewijzigde Flow, verwijderde apparaten of een controle die je zelf start, draait hij nog steeds meteen.",
+                        "en": "Even less CPU: BackupTools Flows now does its full check of all Flows at most every 12 hours (was 4). After a change to a Flow, removed devices or a check you start yourself it still runs right away."
+                    }
+                },
+                {
                     "version": "0.7.13",
                     "date": "2026-12-30",
                     "notes": {
@@ -10844,66 +10918,6 @@
                         "nl": "Verbeterd: de vaste controleronde van BackupTools Flows gebruikt minder CPU. Hij kopieert niet meer elk apparaat volledig om ontbrekende apparaten te vinden, vergelijkt Flows met één vingerafdruk in plaats van drie kopieën en pauzeert kort tijdens het werk, zodat Homey minder vaak een hoge CPU-belasting meldt. Het diagnoserapport laat nu zien hoeveel geheugen de app gebruikt vóór en na een back-up en elk uur. Opgelost: twee onnodige foutmeldingen in het logboek na het starten van Homey.",
                         "en": "Improved: the regular check round of BackupTools Flows uses less CPU. It no longer copies every device in full to find missing devices, it compares Flows with one fingerprint instead of three copies, and it pauses briefly while it works, so Homey should report high CPU less often. The diagnostic report now shows how much memory the app uses before and after a backup and once an hour. Fixed: two needless errors in the log after Homey starts."
                     }
-                },
-                {
-                    "version": "0.7.8",
-                    "date": "2026-12-28",
-                    "notes": {
-                        "nl": "Verbeterd: BackupTools gebruikt na een back-up veel minder geheugen. Bij een groot huis bleef de app op 120–160 MB staan; nu zakt hij naar ongeveer 95–110 MB. Netwerkverzoeken (WebDAV, GitHub, pings) laden geen zware extra webmodule meer, de Flow-geschiedenis wordt losgelaten als hij niet gebruikt wordt, en de Flows-ZIP na een back-up wordt niet meer gekopieerd in het geheugen.",
-                        "en": "Improved: BackupTools uses much less memory after a backup. With a large home it stayed at 120–160 MB; it now settles around 95–110 MB. Network calls (WebDAV, GitHub, pings) no longer load a heavy extra web module, the Flow history is let go when it is not used, and the Flows ZIP after a backup is no longer copied in memory."
-                    },
-                    "_src": {
-                        "nl": "Verbeterd: BackupTools gebruikt na een back-up veel minder geheugen. Bij een groot huis bleef de app op 120–160 MB staan; nu zakt hij naar ongeveer 95–110 MB. Netwerkverzoeken (WebDAV, GitHub, pings) laden geen zware extra webmodule meer, de Flow-geschiedenis wordt losgelaten als hij niet gebruikt wordt, en de Flows-ZIP na een back-up wordt niet meer gekopieerd in het geheugen.",
-                        "en": "Improved: BackupTools uses much less memory after a backup. With a large home it stayed at 120–160 MB; it now settles around 95–110 MB. Network calls (WebDAV, GitHub, pings) no longer load a heavy extra web module, the Flow history is let go when it is not used, and the Flows ZIP after a backup is no longer copied in memory."
-                    }
-                },
-                {
-                    "version": "0.7.7",
-                    "date": "2026-12-28",
-                    "notes": {
-                        "nl": "Opgelost: na een update kon de Flows-ZIP van de automatische back-up mislukken met ‘WebDAV 401’ of ‘FTP 530’, terwijl de back-up zelf gewoon was opgeslagen. Een back-up die BackupTools Health start, loopt nu helemaal in BackupTools. Nieuw: de activiteit meldt het als een locatie die eerder mislukte weer werkt.",
-                        "en": "Fixed: after an update, the Flows ZIP of the automatic backup could fail with “WebDAV 401” or “FTP 530” while the backup itself was saved fine. A backup started by BackupTools Health now runs completely in BackupTools. New: the activity says when a location that failed before works again."
-                    },
-                    "_src": {
-                        "nl": "Opgelost: na een update kon de Flows-ZIP van de automatische back-up mislukken met ‘WebDAV 401’ of ‘FTP 530’, terwijl de back-up zelf gewoon was opgeslagen. Een back-up die BackupTools Health start, loopt nu helemaal in BackupTools. Nieuw: de activiteit meldt het als een locatie die eerder mislukte weer werkt.",
-                        "en": "Fixed: after an update, the Flows ZIP of the automatic backup could fail with “WebDAV 401” or “FTP 530” while the backup itself was saved fine. A backup started by BackupTools Health now runs completely in BackupTools. New: the activity says when a location that failed before works again."
-                    }
-                },
-                {
-                    "version": "0.7.6",
-                    "date": "2026-12-28",
-                    "notes": {
-                        "nl": "Nieuw: na elke back-up kan BackupTools een ping-URL van een bewakingsdienst aanroepen, en een andere URL als een back-up mislukt. Homey-schema's kun je nu vergelijken en terugzetten uit een back-up. BackupTools Health: tips voor ‘stil na’ op basis van hoe vaak elk apparaat echt meldt, een optionele controle per meetwaarde, een trigger voor een waarde die niet meer verandert, en Flow-kaarten om één apparaat of de hele bewaking te pauzeren en de apparaten met een probleem op te vragen. Een locatie die 's nachts uit staat, komt niet meer elk kwartier in het log.",
-                        "en": "New: after every backup BackupTools can call a ping URL of a monitoring service, and another URL when a backup fails. Homey schedules can now be compared and put back from a backup. BackupTools Health: tips for “silent after” learned from how often each device reports, an optional check per measured value, a trigger for a value that stops changing, and Flow cards to pause one device or the whole watch and to list the devices with a problem. A location that is off at night is no longer logged every 15 minutes."
-                    },
-                    "_src": {
-                        "nl": "Nieuw: na elke back-up kan BackupTools een ping-URL van een bewakingsdienst aanroepen, en een andere URL als een back-up mislukt. Homey-schema's kun je nu vergelijken en terugzetten uit een back-up. BackupTools Health: tips voor ‘stil na’ op basis van hoe vaak elk apparaat echt meldt, een optionele controle per meetwaarde, een trigger voor een waarde die niet meer verandert, en Flow-kaarten om één apparaat of de hele bewaking te pauzeren en de apparaten met een probleem op te vragen. Een locatie die 's nachts uit staat, komt niet meer elk kwartier in het log.",
-                        "en": "New: after every backup BackupTools can call a ping URL of a monitoring service, and another URL when a backup fails. Homey schedules can now be compared and put back from a backup. BackupTools Health: tips for “silent after” learned from how often each device reports, an optional check per measured value, a trigger for a value that stops changing, and Flow cards to pause one device or the whole watch and to list the devices with a problem. A location that is off at night is no longer logged every 15 minutes."
-                    }
-                },
-                {
-                    "version": "0.7.5",
-                    "date": "2026-12-28",
-                    "notes": {
-                        "nl": "Webinterface: op smallere schermen zoals een iPad lopen de tabbladen van een pagina nu door op een tweede rij, in plaats van dat het laatste tabblad buiten de balk valt.",
-                        "en": "Web interface: on narrower screens such as an iPad, the tabs of a page now wrap to a second row instead of the last tab running past the bar."
-                    },
-                    "_src": {
-                        "nl": "Webinterface: op smallere schermen zoals een iPad lopen de tabbladen van een pagina nu door op een tweede rij, in plaats van dat het laatste tabblad buiten de balk valt.",
-                        "en": "Web interface: on narrower screens such as an iPad, the tabs of a page now wrap to a second row instead of the last tab running past the bar."
-                    }
-                },
-                {
-                    "version": "0.7.4",
-                    "date": "2026-12-28",
-                    "notes": {
-                        "nl": "Minder CPU-belasting: BackupTools Flows schrijft bij elke controleronde niet meer de hele Flow-geschiedenis opnieuw weg als er geen Flow veranderd is, en verdeelt de Flow-controles over een paar seconden. Webinterface: het tabblad Flow-bestanden (Flows-ZIP downloaden, wachtwoord en naam) werkt weer zonder BackupTools Flows.",
-                        "en": "Less CPU load: BackupTools Flows no longer rewrites the whole Flow history every check round when no Flow changed, and spreads the Flow checks over a few seconds. Web interface: the Flow files tab (download the Flows ZIP, its password and name) works again without BackupTools Flows installed."
-                    },
-                    "_src": {
-                        "nl": "Minder CPU-belasting: BackupTools Flows schrijft bij elke controleronde niet meer de hele Flow-geschiedenis opnieuw weg als er geen Flow veranderd is, en verdeelt de Flow-controles over een paar seconden. Webinterface: het tabblad Flow-bestanden (Flows-ZIP downloaden, wachtwoord en naam) werkt weer zonder BackupTools Flows.",
-                        "en": "Less CPU load: BackupTools Flows no longer rewrites the whole Flow history every check round when no Flow changed, and spreads the Flow checks over a few seconds. Web interface: the Flow files tab (download the Flows ZIP, its password and name) works again without BackupTools Flows installed."
-                    }
                 }
             ],
             "added": "2026-12-27",
@@ -10916,8 +10930,8 @@
                             "nl": "Kapotte Flows",
                             "en": "Broken Flows"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/25/23ef6ecb-ab82-4d83-aaaa-6d0b4494b4bc/widgets/broken_flows/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/25/23ef6ecb-ab82-4d83-aaaa-6d0b4494b4bc/widgets/broken_flows/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/30/2340b529-4755-4cb0-b1d6-3b1ebebe661e/widgets/broken_flows/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/30/2340b529-4755-4cb0-b1d6-3b1ebebe661e/widgets/broken_flows/preview-dark.png"
                     },
                     {
                         "id": "changes_today",
@@ -10925,8 +10939,8 @@
                             "nl": "Wijzigingen vandaag",
                             "en": "Changes today"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/25/23ef6ecb-ab82-4d83-aaaa-6d0b4494b4bc/widgets/changes_today/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/25/23ef6ecb-ab82-4d83-aaaa-6d0b4494b4bc/widgets/changes_today/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/30/2340b529-4755-4cb0-b1d6-3b1ebebe661e/widgets/changes_today/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/30/2340b529-4755-4cb0-b1d6-3b1ebebe661e/widgets/changes_today/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -11020,11 +11034,11 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
-                "test": "0.7.13"
+                "test": "0.7.18"
             },
             "storeImage": {
-                "xlarge": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/25/23ef6ecb-ab82-4d83-aaaa-6d0b4494b4bc/assets/images/xlarge.png",
-                "large": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/25/23ef6ecb-ab82-4d83-aaaa-6d0b4494b4bc/assets/images/large.png"
+                "xlarge": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/30/2340b529-4755-4cb0-b1d6-3b1ebebe661e/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/30/2340b529-4755-4cb0-b1d6-3b1ebebe661e/assets/images/large.png"
             },
             "promo": {
                 "image": {
