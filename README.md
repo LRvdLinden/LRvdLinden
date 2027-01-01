@@ -7,7 +7,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-apps-dark.svg"><img alt="ls ~/apps" src="assets/h-apps-light.svg" width="100%"></picture>
 
-<a href="https://laadvrij.lrvdlinden.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-app-lrvdlinden-laadvrij-dark.svg"><img alt="Laadvrij — Zie of je laadpaal vrij is en navigeer er heen!" src="assets/app-app-lrvdlinden-laadvrij-light.svg" width="49%"></picture></a>
+<a href="https://routevrij.lrvdlinden.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-routevrij-dark.svg"><img alt="Routevrij — Navigation app" src="assets/app-routevrij-light.svg" width="49%"></picture></a>
+<a href="https://testflight.apple.com/join/1DHeY1nk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-app-lrvdlinden-laadvrij-dark.svg"><img alt="Laadvrij — Zie of je laadpaal vrij is en navigeer er heen!" src="assets/app-app-lrvdlinden-laadvrij-light.svg" width="49%"></picture></a>
 <a href="https://apps.apple.com/nl/app/standr/id6846155903"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-standr-dark.svg"><img alt="Standr — Energy and cost tracker" src="assets/app-standr-light.svg" width="49%"></picture></a>
 <a href="https://apps.apple.com/us/app/docr-document-scanning/id6844955220"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-docr-document-scanning-dark.svg"><img alt="Docr: Document Scanning — Document Scanner" src="assets/app-docr-document-scanning-light.svg" width="49%"></picture></a>
 <a href="https://apps.apple.com/nl/app/splitr-bon-delen/id6843274771"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-splitr-bon-delen-dark.svg"><img alt="Splitr: Bon delen — Bonnen-splitser" src="assets/app-splitr-bon-delen-light.svg" width="49%"></picture></a>
