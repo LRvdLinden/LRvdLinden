@@ -110,7 +110,7 @@
             "size": "2,2 MB",
             "languages": "NL",
             "nlOnly": true,
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -420,7 +420,7 @@
             "nlOnly": true,
             "added": "2026-11-08",
             "size": "38,3 MB",
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 4,
             "featured": true,
             "storeShots": {
@@ -439,12 +439,6 @@
             "storeText": {
                 "nl": "A-Alerts laat live zien wat er gebeurt in de gemeente Apeldoorn en Teuge: meldingen van brandweer, ambulance, politie en traumahelikopter, samen met NL-Alert, Burgernet, AMBER Alert, Vermist Kind Alert, VNOG-incidenten, KNMI-weerwaarschuwingen, het verkeer en het laatste nieuws.\n\nLIVE PAGER\n• Alle P2000-meldingen van 26 plaatsen en buurtschappen, per dag gegroepeerd\n• NL-Alert, Burgernet en VNOG-incidenten tussen de meldingen, met de tijd van de melding\n• KNMI-waarschuwing (code geel, oranje of rood) als balk bovenaan zolang hij geldt\n• Alle waarschuwingen van de laatste 30 dagen terug te lezen\n• Verberg meldingen die je al hebt gezien: ben je overal bij, dan zie je ‘Je bent helemaal bij’\n\nNIEUWS\n• Politieberichten over Apeldoorn, de dorpen en buurtschappen (bron politie.nl)\n• 112 Nieuws per plaats, met een link naar het volledige artikel\n• Liveblogs bij Burgernet, AMBER Alert, Vermist Kind Alert, NL-Alert en VNOG: een tijdlijn met het nieuwste bericht bovenaan\n\nAMBER ALERT EN VERMIST KIND ALERT\n• De oproepen van de politie bij een vermist kind, met foto en signalement zolang de oproep loopt\n• Eigen pushmelding, een balk bovenaan en een knop om direct te bellen\n• Na afloop verdwijnen foto en beschrijving automatisch\n\nVERKEER\n• Files, ongevallen, afsluitingen, werkzaamheden en vaste flitsers: op de A1, de A50 en in de dorpen\n• Met richting, traject en vertraging, elke minuut bijgewerkt\n\nVNOG-INCIDENTEN\n• Grote incidenten waarover de Veiligheidsregio Noord- en Oost-Gelderland bericht, met elke update, de GRIP en de afsluiting\n• Op de kaart gekoppeld aan de P2000-meldingen van het incident\n\nKAART MET LAGEN EN FILTERS\n• Filter met één tik op brandweer, ambulance, politie, traumaheli, Burgernet, NL-Alert en VNOG\n• Zet zelf aan of uit: verkeer, flitsers, KNMI-gebieden, grens werkgebied, kazernes, ziekenhuizen en vliegbases\n• Lifeliners, Medic 01, politiehelikopters, kustwacht en Nederlandse militaire toestellen live, met koers, hoogte en snelheid\n\nHELIKOPTERS EN VLIEGTUIGEN\n• Routespoor van deze vlucht, de laatste 30 minuten of 2 uur\n• Waarschijnlijke bestemming: het ziekenhuis of de basis waar hij naartoe vliegt, met aankomsttijd\n• Vluchten terugspelen op 30× tot 300× snelheid\n• Pushmelding wanneer een Lifeliner opstijgt voor een melding in Apeldoorn\n\nALLES OVER DE MELDING\n• Grote kaart met Look Around en 3D\n• Gealarmeerde kazernes met hun route en een geschatte aankomsttijd\n• De Lifeliner van de melding live op de kaart, met zijn route\n• Verloop: alle meldingen van hetzelfde incident als tijdlijn, de nieuwste bovenaan\n• Capcodes, voertuigen en het weer op het moment van de melding\n• Route via Apple Kaarten of Google Maps, en delen met één tik\n• Stookwijzer\n\nWAARSCHUWINGEN\n• Dezelfde detailpagina voor NL-Alert, Burgernet, VNOG en KNMI: kaart met gebied of plek, het bericht en het weer\n• KNMI zoals op knmi.nl: kop, omschrijving, risico's en advies, en het verloop per code\n• Het weer live bij een weercode; opgeheven waarschuwingen tonen code groen, met de code die gold\n\nPUSHMELDINGEN\n• Tot vijf meldingsprofielen met eigen plaatsen, disciplines, prioriteiten, waarschuwingen en tijden\n• Volg een capcode met een ster, bijvoorbeeld je eigen kazerne, ook buiten je plaatsen en straal\n• KNMI: ook een melding een uur voordat de code ingaat en als hij wordt opgeheven\n• Pushmelding met een kaartje van de plek en knoppen voor Bewaar en Apple Kaarten\n• Mijn buurt: alleen meldingen binnen een straal rond jou\n\nOVERAL\n• iPhone, iPad, Mac, Apple Watch en Apple TV (meldkamerweergave)\n• Widgets, iCloud-synchronisatie van je instellingen en Face ID-vergrendeling\n• Status van alle onderdelen in Instellingen en op a-alerts.nl/status\n\nGeen account nodig, geen advertenties en geen tracking.\n\nA-Alerts is onafhankelijk en geen officiële dienst van hulpdiensten of overheid. Niet alle meldingen gaan via P2000. Bel bij nood altijd 112.\n\nGemaakt door PixelForges. Meer apps van de ontwikkelaar vind je in de app onder Instellingen.",
                 "promo_nl": "Alle P2000-meldingen van Apeldoorn, met NL-Alert, Burgernet, KNMI en live Lifeliners met route en bestemming. Op de kaart, als pushmelding en op al je Apple-apparaten."
-            },
-            "chart": {
-                "nl": {
-                    "rank": 158,
-                    "genre": "Nieuws"
-                }
             }
         },
         {
@@ -1150,7 +1144,7 @@
                     }
                 }
             ],
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 5,
             "promo": {
                 "image": {
@@ -1412,7 +1406,7 @@
                 "nl": "Evenementen en activiteiten in Park Zuidbroek: kinderevents, festivals, thema-avonden en kerstmarkten in Apeldoorn.",
                 "en": "Events and activities in Park Zuidbroek: kids' events, festivals, theme nights and Christmas markets in Apeldoorn."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "size": "23,1 MB",
             "languages": "EN",
@@ -1470,7 +1464,7 @@
                 "nl": "Doorzoek wereldwijd onderzeese kabels met gedetailleerde netwerk- en providerprofielen.",
                 "en": "Browse submarine cables worldwide with detailed network and provider profiles."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 16,
             "size": "15,3 MB",
             "languages": "EN",
@@ -2235,7 +2229,7 @@
                     "nl": "app-content/vlagdagen-be/promo-nl.webp"
                 }
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1
         },
         {
@@ -2252,7 +2246,7 @@
                 "nl": "Leer schaken op een eenvoudige manier. Met dark mode en verschillende bordthema's.",
                 "en": "Learn chess the easy way. With dark mode and several board themes."
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 5,
             "size": "1,7 MB",
             "languages": "NL + 3",
@@ -2369,7 +2363,7 @@
             "added": "2026-11-13",
             "size": "2,9 MB",
             "languages": "NL + 1",
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2469,7 +2463,7 @@
                     "genre": "Nieuws"
                 }
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2560,7 +2554,7 @@
                     "nl": "app-content/pasr-zakelijk/promo-nl.webp"
                 }
             },
-            "rating": 5,
+            "rating": 5.0,
             "reviews": 1,
             "storeShots": {
                 "nl": [
@@ -2674,7 +2668,7 @@
                 },
                 "show": true
             },
-            "rating": 5
+            "rating": 5.0
         },
         {
             "id": "splitr-bon-delen",
@@ -4154,7 +4148,7 @@
             "links": {
                 "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.lifeliner/"
             },
-            "rating": 5,
+            "rating": 5.0,
             "history": [
                 {
                     "version": "6.1.4",
@@ -4502,7 +4496,7 @@
             "links": {
                 "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.knmi-weerwaarschuwing/"
             },
-            "rating": 5,
+            "rating": 5.0,
             "history": [
                 {
                     "version": "4.3.8",
@@ -7140,6 +7134,18 @@
             },
             "history": [
                 {
+                    "version": "2.2.0",
+                    "date": "2026-12-29",
+                    "notes": {
+                        "nl": "Nieuw: 23 kaarten. Stuur signalen met een waarde tussen Flows, wacht op een rustperiode, reageer alleen als iets net omsloeg of genoeg veranderde, zet waarden om en rond ze af, laat overgangen geleidelijk lopen, gebruik waarden die vanzelf vervallen, zie de vorige waarde van een token, vul tekstsjablonen in, gebruik extra teksthulpmiddelen en exporteer of importeer je gegevens als JSON of CSV.",
+                        "en": "New: 23 cards. Send signals with a value between Flows, wait for a quiet period, react only when something just switched or changed enough, map and round values, run gradual transitions, use values that expire by themselves, see the previous value of a token, fill in text templates, use extra text tools, and export or import your data as JSON or CSV."
+                    },
+                    "_src": {
+                        "nl": "Nieuw: 23 kaarten. Stuur signalen met een waarde tussen Flows, wacht op een rustperiode, reageer alleen als iets net omsloeg of genoeg veranderde, zet waarden om en rond ze af, laat overgangen geleidelijk lopen, gebruik waarden die vanzelf vervallen, zie de vorige waarde van een token, vul tekstsjablonen in, gebruik extra teksthulpmiddelen en exporteer of importeer je gegevens als JSON of CSV.",
+                        "en": "New: 23 cards. Send signals with a value between Flows, wait for a quiet period, react only when something just switched or changed enough, map and round values, run gradual transitions, use values that expire by themselves, see the previous value of a token, fill in text templates, use extra text tools, and export or import your data as JSON or CSV."
+                    }
+                },
+                {
                     "version": "2.1.4",
                     "date": "2026-12-26",
                     "notes": {
@@ -7241,17 +7247,6 @@
                     },
                     "_src": {
                         "en": "Changing brand color and move all day cards to a upcoming app Better Days"
-                    }
-                },
-                {
-                    "version": "1.0.3",
-                    "date": "2023-10-22",
-                    "notes": {
-                        "en": "New: 5 condition card: Dutch Public Holiday, Dutch Flag Day, Today is a..., Today is a working day and today is a weekendday",
-                        "nl": "Nieuw: 5 voorwaardekaarten: Nederlandse feestdag, Nederlandse vlaggendag, Vandaag is een..., Vandaag is een werkdag en vandaag is een weekenddag"
-                    },
-                    "_src": {
-                        "en": "New: 5 condition card: Dutch Public Holiday, Dutch Flag Day, Today is a..., Today is a working day and today is a weekendday"
                     }
                 }
             ],
@@ -7963,7 +7958,7 @@
                 "support": "https://community.homey.app/t/app-pro-custom-tokens/92450",
                 "category": "tools",
                 "live": "2.1.2",
-                "test": "2.2.0"
+                "test": "2.3.0"
             },
             "added": "2026-10-24",
             "storeImage": {
@@ -8170,9 +8165,22 @@
             },
             "links": {
                 "homey": "https://homey.app/nl-nl/app/nl.lrvdlinden.applehealth/",
-                "website": "https://healthlink.lrvdlinden.app/"
+                "website": "https://healthlink.lrvdlinden.app/",
+                "homeyTest": "https://homey.app/nl-nl/app/nl.lrvdlinden.applehealth/Apple-Health/test/"
             },
             "history": [
+                {
+                    "version": "1.0.6",
+                    "date": "2027-01-01",
+                    "notes": {
+                        "nl": "Widget Huishouden: nieuwe instelling Weergave. Kies Naast elkaar om de activiteitsringen van iedereen naast elkaar te tonen, met daaronder naam, stappen, hartslag en slaap. De lijst blijft de standaard.",
+                        "en": "Household widget: new Layout setting. Choose Side by side to show everyone's activity rings next to each other, with name, steps, heart rate and sleep below. The list stays the default."
+                    },
+                    "_src": {
+                        "nl": "Widget Huishouden: nieuwe instelling Weergave. Kies Naast elkaar om de activiteitsringen van iedereen naast elkaar te tonen, met daaronder naam, stappen, hartslag en slaap. De lijst blijft de standaard.",
+                        "en": "Household widget: new Layout setting. Choose Side by side to show everyone's activity rings next to each other, with name, steps, heart rate and sleep below. The list stays the default."
+                    }
+                },
                 {
                     "version": "1.0.5",
                     "date": "2026-12-08",
@@ -8791,7 +8799,8 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-apple-health/160608",
                 "category": "tools",
-                "live": "1.0.5"
+                "live": "1.0.5",
+                "test": "1.0.7"
             },
             "added": "2026-10-24",
             "storeImage": {
@@ -9805,6 +9814,30 @@
             },
             "history": [
                 {
+                    "version": "0.7.20",
+                    "date": "2027-01-01",
+                    "notes": {
+                        "nl": "Flow-editor: de kaartenlijst is ingedeeld zoals de editor van Homey zelf, met zones en subzones en hun apparaten; een tijdkiezer, een datumkiezer en een lijst met dagen in plaats van vrije tekst; waarden worden voor het opslaan gecontroleerd, met een duidelijke melding; kaarten Een van en Alle voeg je toe onder Samenvoegen.",
+                        "en": "Flow editor: the card list is sorted like Homey's own editor, with zones and sub-zones holding their devices; a time picker, a date picker and a list of days instead of free text; values are checked before saving, with a clear message; Any and All cards can be added under Combine."
+                    },
+                    "_src": {
+                        "nl": "Flow-editor: de kaartenlijst is ingedeeld zoals de editor van Homey zelf, met zones en subzones en hun apparaten; een tijdkiezer, een datumkiezer en een lijst met dagen in plaats van vrije tekst; waarden worden voor het opslaan gecontroleerd, met een duidelijke melding; kaarten Een van en Alle voeg je toe onder Samenvoegen.",
+                        "en": "Flow editor: the card list is sorted like Homey's own editor, with zones and sub-zones holding their devices; a time picker, a date picker and a list of days instead of free text; values are checked before saving, with a clear message; Any and All cards can be added under Combine."
+                    }
+                },
+                {
+                    "version": "0.7.19",
+                    "date": "2027-01-01",
+                    "notes": {
+                        "nl": "Waar gebruikt: de keuzelijst zegt nu per soort wat je kiest (een variabele, een zone, een app enzovoort). Flow-editor: lange Flow-namen in de lijst lopen niet meer over elkaar heen.",
+                        "en": "Where is this used?: the choose list now says what to choose for each type (a variable, a zone, an app and so on). Flow editor: long Flow names in the list no longer run over each other."
+                    },
+                    "_src": {
+                        "nl": "Waar gebruikt: de keuzelijst zegt nu per soort wat je kiest (een variabele, een zone, een app enzovoort). Flow-editor: lange Flow-namen in de lijst lopen niet meer over elkaar heen.",
+                        "en": "Where is this used?: the choose list now says what to choose for each type (a variable, a zone, an app and so on). Flow editor: long Flow names in the list no longer run over each other."
+                    }
+                },
+                {
                     "version": "0.7.18",
                     "date": "2027-01-01",
                     "notes": {
@@ -9899,30 +9932,6 @@
                         "nl": "Opgelost: het BackupTools-statusapparaat kon dagenlang oude waarden houden. Als Homey net hoog geheugen- of CPU-gebruik had gemeld, werd de controleronde overgeslagen en pas bij de volgende ronde opnieuw geprobeerd. Nu loopt hij zodra de pauze voorbij is, wordt het statusapparaat toch bijgewerkt en slaat een mislukte controle het niet meer over. De gezondheidsscore wordt elke ronde gezet, zodat de tijd erbij laat zien hoe vers de waarden zijn.",
                         "en": "Fixed: the BackupTools status device could keep old values for days. When Homey had just reported high memory or CPU, the check round was skipped and only tried again at the next round. It now runs as soon as the pause is over, the status device is still brought up to date, and a check that fails no longer skips it. The health score is set every round, so its time shows how fresh the values are."
                     }
-                },
-                {
-                    "version": "0.7.9",
-                    "date": "2026-12-29",
-                    "notes": {
-                        "nl": "Verbeterd: de vaste controleronde van BackupTools Flows gebruikt minder CPU. Hij kopieert niet meer elk apparaat volledig om ontbrekende apparaten te vinden, vergelijkt Flows met één vingerafdruk in plaats van drie kopieën en pauzeert kort tijdens het werk, zodat Homey minder vaak een hoge CPU-belasting meldt. Het diagnoserapport laat nu zien hoeveel geheugen de app gebruikt vóór en na een back-up en elk uur. Opgelost: twee onnodige foutmeldingen in het logboek na het starten van Homey.",
-                        "en": "Improved: the regular check round of BackupTools Flows uses less CPU. It no longer copies every device in full to find missing devices, it compares Flows with one fingerprint instead of three copies, and it pauses briefly while it works, so Homey should report high CPU less often. The diagnostic report now shows how much memory the app uses before and after a backup and once an hour. Fixed: two needless errors in the log after Homey starts."
-                    },
-                    "_src": {
-                        "nl": "Verbeterd: de vaste controleronde van BackupTools Flows gebruikt minder CPU. Hij kopieert niet meer elk apparaat volledig om ontbrekende apparaten te vinden, vergelijkt Flows met één vingerafdruk in plaats van drie kopieën en pauzeert kort tijdens het werk, zodat Homey minder vaak een hoge CPU-belasting meldt. Het diagnoserapport laat nu zien hoeveel geheugen de app gebruikt vóór en na een back-up en elk uur. Opgelost: twee onnodige foutmeldingen in het logboek na het starten van Homey.",
-                        "en": "Improved: the regular check round of BackupTools Flows uses less CPU. It no longer copies every device in full to find missing devices, it compares Flows with one fingerprint instead of three copies, and it pauses briefly while it works, so Homey should report high CPU less often. The diagnostic report now shows how much memory the app uses before and after a backup and once an hour. Fixed: two needless errors in the log after Homey starts."
-                    }
-                },
-                {
-                    "version": "0.7.8",
-                    "date": "2026-12-28",
-                    "notes": {
-                        "nl": "Verbeterd: BackupTools gebruikt na een back-up veel minder geheugen. Bij een groot huis bleef de app op 120–160 MB staan; nu zakt hij naar ongeveer 95–110 MB. Netwerkverzoeken (WebDAV, GitHub, pings) laden geen zware extra webmodule meer, de Flow-geschiedenis wordt losgelaten als hij niet gebruikt wordt, en de Flows-ZIP na een back-up wordt niet meer gekopieerd in het geheugen.",
-                        "en": "Improved: BackupTools uses much less memory after a backup. With a large home it stayed at 120–160 MB; it now settles around 95–110 MB. Network calls (WebDAV, GitHub, pings) no longer load a heavy extra web module, the Flow history is let go when it is not used, and the Flows ZIP after a backup is no longer copied in memory."
-                    },
-                    "_src": {
-                        "nl": "Verbeterd: BackupTools gebruikt na een back-up veel minder geheugen. Bij een groot huis bleef de app op 120–160 MB staan; nu zakt hij naar ongeveer 95–110 MB. Netwerkverzoeken (WebDAV, GitHub, pings) laden geen zware extra webmodule meer, de Flow-geschiedenis wordt losgelaten als hij niet gebruikt wordt, en de Flows-ZIP na een back-up wordt niet meer gekopieerd in het geheugen.",
-                        "en": "Improved: BackupTools uses much less memory after a backup. With a large home it stayed at 120–160 MB; it now settles around 95–110 MB. Network calls (WebDAV, GitHub, pings) no longer load a heavy extra web module, the Flow history is let go when it is not used, and the Flows ZIP after a backup is no longer copied in memory."
-                    }
                 }
             ],
             "added": "2026-12-18",
@@ -9936,8 +9945,8 @@
                             "en": "Backup location"
                         },
                         "class": "other",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/drivers/location/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/drivers/location/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/drivers/location/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/drivers/location/assets/icon.svg"
                     },
                     {
                         "id": "status",
@@ -9946,8 +9955,8 @@
                             "en": "BackupTools status"
                         },
                         "class": "sensor",
-                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/drivers/status/assets/images/small.png",
-                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/drivers/status/assets/icon.svg"
+                        "image": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/drivers/status/assets/images/small.png",
+                        "icon": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/drivers/status/assets/icon.svg"
                     }
                 ],
                 "widgets": [
@@ -9957,8 +9966,8 @@
                             "nl": "Back-upstatus",
                             "en": "Backup status"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/backup_status/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/backup_status/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/backup_status/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/backup_status/preview-dark.png"
                     },
                     {
                         "id": "house_check",
@@ -9966,8 +9975,8 @@
                             "nl": "Huis-check",
                             "en": "House check"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/house_check/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/house_check/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/house_check/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/house_check/preview-dark.png"
                     },
                     {
                         "id": "locations",
@@ -9975,8 +9984,8 @@
                             "nl": "Back-uplocaties",
                             "en": "Backup locations"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/locations/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/locations/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/locations/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/locations/preview-dark.png"
                     },
                     {
                         "id": "next_backup",
@@ -9984,8 +9993,8 @@
                             "nl": "Volgende back-up",
                             "en": "Next backup"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/next_backup/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/next_backup/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/next_backup/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/next_backup/preview-dark.png"
                     },
                     {
                         "id": "snapshot_buttons",
@@ -9993,8 +10002,8 @@
                             "nl": "Snapshot-knoppen",
                             "en": "Snapshot buttons"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/snapshot_buttons/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/snapshot_buttons/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/snapshot_buttons/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/snapshot_buttons/preview-dark.png"
                     },
                     {
                         "id": "test_mode",
@@ -10002,8 +10011,8 @@
                             "nl": "Testmodus",
                             "en": "Test mode"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/test_mode/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/test_mode/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/test_mode/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/test_mode/preview-dark.png"
                     },
                     {
                         "id": "timeline",
@@ -10011,8 +10020,8 @@
                             "nl": "Tijdlijn",
                             "en": "Timeline"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/timeline/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/timeline/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/timeline/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/timeline/preview-dark.png"
                     },
                     {
                         "id": "undo",
@@ -10020,8 +10029,8 @@
                             "nl": "Ongedaan maken",
                             "en": "Undo"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/undo/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/widgets/undo/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/undo/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/widgets/undo/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -10355,11 +10364,11 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
-                "test": "0.7.18"
+                "test": "0.7.20"
             },
             "storeImage": {
-                "xlarge": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/assets/images/xlarge.png",
-                "large": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/79/5ac64fb4-0575-4a9e-a140-42a8c09a51f5/assets/images/large.png"
+                "xlarge": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools/81/e25cd240-90cb-4284-a494-eefe128f820c/assets/images/large.png"
             },
             "promo": {
                 "image": {
@@ -10853,6 +10862,30 @@
             },
             "history": [
                 {
+                    "version": "0.7.22",
+                    "date": "2027-01-01",
+                    "notes": {
+                        "nl": "Flow-editor: zonekaarten tonen nu de naam van de zone in plaats van een technische id en staan in een eigen groep Zones; de groepen van Homey zelf zijn vertaald (Cron heet nu Datum & tijd).",
+                        "en": "Flow editor: zone cards now show the zone name instead of a technical id and have their own Zones group; Homey's own card groups are translated (Cron is now Date & Time)."
+                    },
+                    "_src": {
+                        "nl": "Flow-editor: zonekaarten tonen nu de naam van de zone in plaats van een technische id en staan in een eigen groep Zones; de groepen van Homey zelf zijn vertaald (Cron heet nu Datum & tijd).",
+                        "en": "Flow editor: zone cards now show the zone name instead of a technical id and have their own Zones group; Homey's own card groups are translated (Cron is now Date & Time)."
+                    }
+                },
+                {
+                    "version": "0.7.21",
+                    "date": "2027-01-01",
+                    "notes": {
+                        "nl": "Flow-onderhoud leest alle Flows één keer in plaats van drie keer, en het tabblad Herstellen wacht nu in dezelfde rij als Waar gebruikt en de andere Flow-hulpmiddelen, zodat ze niet meer tegelijk lopen. Lost een geheugentekort op grote Homeys op. Geen stroom \"FlowToken.uriObj is deprecated\"-regels meer in het log.",
+                        "en": "Flow maintenance reads all Flows once instead of three times, and the Repair tab now waits in the same queue as Where is this used? and the other Flow tools, so they no longer run at the same time. Fixes running out of memory on big Homeys. No more flood of \"FlowToken.uriObj is deprecated\" lines in the log."
+                    },
+                    "_src": {
+                        "nl": "Flow-onderhoud leest alle Flows één keer in plaats van drie keer, en het tabblad Herstellen wacht nu in dezelfde rij als Waar gebruikt en de andere Flow-hulpmiddelen, zodat ze niet meer tegelijk lopen. Lost een geheugentekort op grote Homeys op. Geen stroom \"FlowToken.uriObj is deprecated\"-regels meer in het log.",
+                        "en": "Flow maintenance reads all Flows once instead of three times, and the Repair tab now waits in the same queue as Where is this used? and the other Flow tools, so they no longer run at the same time. Fixes running out of memory on big Homeys. No more flood of \"FlowToken.uriObj is deprecated\" lines in the log."
+                    }
+                },
+                {
                     "version": "0.7.20",
                     "date": "2027-01-01",
                     "notes": {
@@ -10947,30 +10980,6 @@
                         "nl": "Minder CPU: BackupTools Flows leest en controleert niet meer bij elke controleronde alle Flows, alleen als een Flow veranderd is, apparaten verwijderd zijn of je zelf een controle start, en verder hooguit elke 4 uur. Homey meldde de app na bijna elke ronde voor hoge CPU-belasting.",
                         "en": "Less CPU: BackupTools Flows no longer reads and checks all Flows in every check round, only when a Flow changed, devices were removed or you start a check yourself, and otherwise at most every 4 hours. Homey flagged the app for high CPU after almost every round."
                     }
-                },
-                {
-                    "version": "0.7.12",
-                    "date": "2026-12-29",
-                    "notes": {
-                        "nl": "Verbeterd: het opruimen van Inzichten in BackupTools Health vindt nu ook de CPU- en RAM-logboeken die Homey per app bijhoudt, als die app niet meer is geïnstalleerd. Ze staan in de lijst met de oude app-naam en zijn net als de andere verweesde logboeken te verwijderen.",
-                        "en": "Improved: Insights clean-up in BackupTools Health now also finds the CPU and RAM logs that Homey keeps for every app, when that app is no longer installed. They are listed with the old app name and can be removed like the other orphaned logs."
-                    },
-                    "_src": {
-                        "nl": "Verbeterd: het opruimen van Inzichten in BackupTools Health vindt nu ook de CPU- en RAM-logboeken die Homey per app bijhoudt, als die app niet meer is geïnstalleerd. Ze staan in de lijst met de oude app-naam en zijn net als de andere verweesde logboeken te verwijderen.",
-                        "en": "Improved: Insights clean-up in BackupTools Health now also finds the CPU and RAM logs that Homey keeps for every app, when that app is no longer installed. They are listed with the old app name and can be removed like the other orphaned logs."
-                    }
-                },
-                {
-                    "version": "0.7.11",
-                    "date": "2026-12-29",
-                    "notes": {
-                        "nl": "Opgelost: BackupTools Flows kon zonder geheugen komen en herstarten terwijl je in de Flows-schermen werkte. Bij het klein houden van de Flow-geschiedenis werd voor elke oude versie die wegging de hele geschiedenis opnieuw als tekst geschreven; dat gebeurt nu één keer. Het geschiedenisbestand is beperkt tot 3 MB, de oudste versies gaan eerst. Schermen en het opruimen die tegelijk alle Flows nodig hebben, delen nu één keer lezen. De geheugencijfers in het diagnoserapport werken nu op Homey, en de hulp-apps vullen het logboek bij het starten niet meer met API-meldingen.",
-                        "en": "Fixed: BackupTools Flows could run out of memory and restart while you worked in the Flows screens. Keeping the Flow history small wrote the whole history to text again for every old version it dropped; that now happens once. The history file is limited to 3 MB, the oldest versions go first. Screens and the cleanup that need all Flows at the same moment now share one read. The memory figures in the diagnostic report now work on Homey, and the helper apps no longer fill the log with API messages at start."
-                    },
-                    "_src": {
-                        "nl": "Opgelost: BackupTools Flows kon zonder geheugen komen en herstarten terwijl je in de Flows-schermen werkte. Bij het klein houden van de Flow-geschiedenis werd voor elke oude versie die wegging de hele geschiedenis opnieuw als tekst geschreven; dat gebeurt nu één keer. Het geschiedenisbestand is beperkt tot 3 MB, de oudste versies gaan eerst. Schermen en het opruimen die tegelijk alle Flows nodig hebben, delen nu één keer lezen. De geheugencijfers in het diagnoserapport werken nu op Homey, en de hulp-apps vullen het logboek bij het starten niet meer met API-meldingen.",
-                        "en": "Fixed: BackupTools Flows could run out of memory and restart while you worked in the Flows screens. Keeping the Flow history small wrote the whole history to text again for every old version it dropped; that now happens once. The history file is limited to 3 MB, the oldest versions go first. Screens and the cleanup that need all Flows at the same moment now share one read. The memory figures in the diagnostic report now work on Homey, and the helper apps no longer fill the log with API messages at start."
-                    }
                 }
             ],
             "added": "2026-12-27",
@@ -10983,8 +10992,8 @@
                             "nl": "Kapotte Flows",
                             "en": "Broken Flows"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/32/3109d3fa-1c58-4305-805e-c4e7fa4a7835/widgets/broken_flows/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/32/3109d3fa-1c58-4305-805e-c4e7fa4a7835/widgets/broken_flows/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/34/7b3067fe-8337-4994-b3bc-7a409c9897d6/widgets/broken_flows/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/34/7b3067fe-8337-4994-b3bc-7a409c9897d6/widgets/broken_flows/preview-dark.png"
                     },
                     {
                         "id": "changes_today",
@@ -10992,8 +11001,8 @@
                             "nl": "Wijzigingen vandaag",
                             "en": "Changes today"
                         },
-                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/32/3109d3fa-1c58-4305-805e-c4e7fa4a7835/widgets/changes_today/preview-light.png",
-                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/32/3109d3fa-1c58-4305-805e-c4e7fa4a7835/widgets/changes_today/preview-dark.png"
+                        "light": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/34/7b3067fe-8337-4994-b3bc-7a409c9897d6/widgets/changes_today/preview-light.png",
+                        "dark": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/34/7b3067fe-8337-4994-b3bc-7a409c9897d6/widgets/changes_today/preview-dark.png"
                     }
                 ],
                 "flow": {
@@ -11087,11 +11096,11 @@
                 "homepage": "https://lrvdlinden.app",
                 "support": "https://community.homey.app/t/app-pro-backuptool/163701",
                 "category": "tools",
-                "test": "0.7.20"
+                "test": "0.7.22"
             },
             "storeImage": {
-                "xlarge": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/32/3109d3fa-1c58-4305-805e-c4e7fa4a7835/assets/images/xlarge.png",
-                "large": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/32/3109d3fa-1c58-4305-805e-c4e7fa4a7835/assets/images/large.png"
+                "xlarge": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/34/7b3067fe-8337-4994-b3bc-7a409c9897d6/assets/images/xlarge.png",
+                "large": "https://apps.homeycdn.net/app/app.lrvdlinden.backuptools.flows/34/7b3067fe-8337-4994-b3bc-7a409c9897d6/assets/images/large.png"
             },
             "promo": {
                 "image": {
